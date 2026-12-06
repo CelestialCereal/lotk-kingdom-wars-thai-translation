@@ -1,6 +1,6 @@
-# military_order_cards — คำแปลไทย (Thai Translation)
+# military_order_deck — คำแปลไทย (Thai Translation)
 
-Military Order cards from the **military_order_cards** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
+Military Order cards from the **military_order_deck** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
 These cards have no printed name — each is a single order effect drawn when a player executes a [Military Order].
 Order text stays in English convention terms; effect text translated to Thai. English original kept as quote.
 
@@ -10,7 +10,7 @@ Order text stays in English convention terms; effect text translated to Thai. En
 
 ![](../images/military_order_cards/card2800__2800.jpg)
 
-ในเทิร์นนี้: คุณไม่สามารถใช้/เล่นไพ่ใน hand ได้ ทักษะทั้งหมดของคุณที่ไม่ใช่ Enforced Skill จะถูกลบล้าง
+ในเทิร์นนี้: คุณไม่สามารถใช้/เล่นไพ่ในมือได้ ทักษะทั้งหมดของคุณที่ไม่ใช่ Enforced Skill จะถูกลบล้าง
 
 > This turn: You cannot use/play hand cards. All of your non-Enforced skills are nullified.
 
@@ -50,7 +50,7 @@ Order text stays in English convention terms; effect text translated to Thai. En
 
 ![](../images/military_order_cards/card2804__2804.jpg)
 
-ทิ้งไพ่ทั้งหมดของคุณ ยกเว้นไพ่ใน hand 1 ใบและไพ่ Equipment 1 ใบที่คุณเลือก
+ทิ้งไพ่ทั้งหมดของคุณ ยกเว้นไพ่ในมือ 1 ใบและไพ่ Equipment 1 ใบที่คุณเลือก
 
 > Discard all of your cards except for 1 hand card and 1 equipment card of your choosing.
 

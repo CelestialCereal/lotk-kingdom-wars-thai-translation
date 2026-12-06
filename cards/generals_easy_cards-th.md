@@ -1,6 +1,6 @@
-# generals_easy_cards — คำแปลไทย (Thai Translation)
+# easy_generals_deck — คำแปลไทย (Thai Translation)
 
-General cards from the **generals_easy_cards** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
+General cards from the **easy_generals_deck** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
 Skill names and rules keywords stay in English (matching the physical cards); ability text is translated to Thai.
 OCR-verified against card images (embedded below each entry); all skill names confirmed.
 
@@ -58,7 +58,7 @@ Enforced Skill เมื่อคุณตาย ให้เลือก Genera
 
 **Barricade** — แนวป้องกัน
 
-End Phase: คุณสามารถเลือกที่จะจั่วไพ่ X ใบ (X = จำนวนฝ่ายที่ยังมีชีวิต) แล้วทิ้งไพ่ใน hand 1 ใบ หากคุณทิ้งไพ่ Equipment ด้วยวิธีนี้ คุณสามารถเลือกที่จะใช้มันแทน จากนั้น หากคุณจั่วไพ่ได้ 3 ใบขึ้นไปในครั้งเดียวด้วยวิธีนี้ ให้ซ้อน General Card ของตน
+End Phase: คุณสามารถเลือกที่จะจั่วไพ่ X ใบ (X = จำนวนฝ่ายที่ยังมีชีวิต) แล้วทิ้งไพ่ในมือ 1 ใบ หากคุณทิ้งไพ่ Equipment ด้วยวิธีนี้ คุณสามารถเลือกที่จะใช้มันแทน จากนั้น หากคุณจั่วไพ่ได้ 3 ใบขึ้นไปในครั้งเดียวด้วยวิธีนี้ ให้ซ้อน General Card ของตน
 
 > End Phase: You may draw X cards (X = The # of factions alive), then discard 1 hand card. If you discard an equipment card this way, you may use it instead. Then, if you've drawn 3 or more cards at once this way, stack your heroes.
 
@@ -241,7 +241,7 @@ Enforced Skill Scroll Card ของคุณมีระยะไม่จำ�
 
 **Fearsome Archer** — นักธนูผู้น่าเกรงขาม
 
-เมื่อเล็งผู้เล่นที่มีไพ่ใน hand ไม่น้อยกว่าของคุณ [Strike] ของคุณจะมีระยะไม่จำกัด
+เมื่อเล็งผู้เล่นที่มีไพ่ในมือไม่น้อยกว่าของคุณ [Strike] ของคุณจะมีระยะไม่จำกัด
 
 หลังจากที่คุณเล็งผู้เล่นด้วย [Strike] หาก HP ของเป้าหมายไม่ต่ำกว่าของคุณ คุณสามารถเลือก:
 
@@ -328,13 +328,13 @@ Enforced Skill หาก protection zone ของคุณว่างเปล
 
 **Strategic Arson** — วางเพลิงเชิงกลยุทธ์
 
-คุณสามารถเลือกที่จะใช้ไพ่ใน hand สีแดงใดก็ได้เป็น [Blaze]
+คุณสามารถเลือกที่จะใช้ไพ่ในมือสีแดงใดก็ได้เป็น [Blaze]
 
 > You may use any red hand card as [Blaze].
 
 **Insight** — การหยั่งรู้
 
-คุณสามารถเลือกที่จะใช้ไพ่ใน hand สีดำใดก็ได้เป็น [Ward]
+คุณสามารถเลือกที่จะใช้ไพ่ในมือสีดำใดก็ได้เป็น [Ward]
 
 > You may use any black hand card as [Ward].
 
@@ -364,13 +364,13 @@ Enforced Skill เมื่อคุณได้รับ DMG หากผู้
 
 **Prudent Kindness** — ความเมตตาอันรอบคอบ
 
-เมื่อคุณฟื้นฟู HP 1 หน่วย คุณสามารถเลือกที่จะสั่งให้ผู้เล่นอีกคนจั่วไพ่ 1 ใบ หากพวกเขาไม่มีไพ่ใน hand พวกเขาจะจั่วไพ่ 2 ใบแทน
+เมื่อคุณฟื้นฟู HP 1 หน่วย คุณสามารถเลือกที่จะสั่งให้ผู้เล่นอีกคนจั่วไพ่ 1 ใบ หากพวกเขาไม่มีไพ่ในมือพวกเขาจะจั่วไพ่ 2 ใบแทน
 
 > When you heal 1 HP, you may order another player to draw 1 card. If they had no hand cards, they draw 2 cards instead.
 
 **Theosophy** — ปรัชญาเทพวิทยา
 
-Preparation Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใน hand ทั้งหมด หากจำนวนไพ่ที่ถูกทิ้งไม่ต่ำกว่า HP ปัจจุบันของคุณ ให้ฟื้นฟู HP 1 หน่วย
+Preparation Phase: คุณสามารถเลือกที่จะทิ้งไพ่ในมือทั้งหมด หากจำนวนไพ่ที่ถูกทิ้งไม่ต่ำกว่า HP ปัจจุบันของคุณ ให้ฟื้นฟู HP 1 หน่วย
 
 > Preparation Phase: You may discard all hand cards. If the # of cards discarded is not lower than your current HP, heal 1 HP.
 
@@ -388,7 +388,7 @@ Enforced Skill เมื่อถูก [Strike] เล็ง ผู้ใช้
 
 **Delegation** — การมอบหมาย
 
-คุณสามารถเลือกที่จะข้าม Action Phase หากทำเช่นนั้น ให้ทิ้งไพ่ใน hand 1 ใบในช่วงท้ายเทิร์นนี้ แล้วสั่งให้ผู้เล่นอีกคนมีเทิร์นถัดจากเทิร์นของคุณทันที
+คุณสามารถเลือกที่จะข้าม Action Phase หากทำเช่นนั้น ให้ทิ้งไพ่ในมือ 1 ใบในช่วงท้ายเทิร์นนี้ แล้วสั่งให้ผู้เล่นอีกคนมีเทิร์นถัดจากเทิร์นของคุณทันที
 
 > You may skip an Action Phase, if you do, discard 1 hand card at the end of this turn, then order another player to have a turn right after yours.
 
@@ -416,7 +416,7 @@ Referred Skill เมื่อคุณเล็งผู้เล่นด้�
 
 **Self-Discipline** — วินัยตนเอง · Enforced Skill
 
-ช่วงเริ่มต้น Discard Phase: หากคุณไม่ได้ใช้ไพ่ 2 ใบที่มีสีต่างกันในเทิร์นนี้ ให้เพิ่มขนาด hand สูงสุดของคุณขึ้น 4 จนจบเทิร์น
+ช่วงเริ่มต้น Discard Phase: หากคุณไม่ได้ใช้ไพ่ 2 ใบที่มีสีต่างกันในเทิร์นนี้ ให้เพิ่มจำนวนไพ่ในมือสูงสุดของคุณขึ้น 4 จนจบเทิร์น
 
 > Start of Discard Phase: If you haven't used 2 cards with different colors this turn, increase your max hand size by 4 until the end of the turn.
 
@@ -434,13 +434,13 @@ End Phase: หากคุณได้ใช้ไพ่จาก 3 ประเ
 
 **Altruism** — ความเมตตา
 
-Draw Phase: คุณสามารถเลือกที่จะจั่วไพ่เพิ่มอีก 2 ใบ หากทำเช่นนั้น เมื่อจบช่วงนี้ หากคุณมีไพ่ใน hand มากกว่า 5 ใบ ให้มอบไพ่ใน hand ครึ่งหนึ่งของคุณ (ปัดเศษลง) ให้ผู้เล่นอีกคนที่มีไพ่ใน hand น้อยที่สุด
+Draw Phase: คุณสามารถเลือกที่จะจั่วไพ่เพิ่มอีก 2 ใบ หากทำเช่นนั้น เมื่อจบช่วงนี้ หากคุณมีไพ่ในมือมากกว่า 5 ใบ ให้มอบไพ่ในมือครึ่งหนึ่งของคุณ (ปัดเศษลง) ให้ผู้เล่นอีกคนที่มีไพ่ในมือน้อยที่สุด
 
 > Draw Phase: You may draw 2 additional cards. If you do, at the end of this phase, if you have more than 5 hand cards, give half your hand cards (rounded down) to another player with the least hand cards.
 
 **Cultivate Alliance** — เพาะพันธมิตร
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอีก 2 คน แล้วทิ้งไพ่ X ใบ (X = ผลต่างของจำนวนไพ่ใน hand ของเป้าหมาย) เพื่อบังคับให้เป้าหมายสลับไพ่ใน hand กัน
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอีก 2 คน แล้วทิ้งไพ่ X ใบ (X = ผลต่างของจำนวนไพ่ในมือของเป้าหมาย) เพื่อบังคับให้เป้าหมายสลับไพ่ในมือกัน
 
 > Once per Action Phase: You may target 2 other players, then discard X cards (X is the difference between the targets' # of hand cards) to force the targets to swap their hand cards with each other.
 
@@ -527,7 +527,7 @@ Enforced Skill เมื่อคุณกลายเป็นเป้าห�
 
 **Berserker's Axe** — ขวานเบอร์เซิร์ก
 
-หลังจากที่คุณเลือกเป้าหมายด้วย [Strike] คุณสามารถเลือกที่จะรับไพ่ Equipment 1 ใบจาก play area ของเป้าหมายหนึ่งคน หากทำเช่นนั้น หลังจากที่ [Strike] นี้สรุปผลแล้ว หากมันไม่ได้สร้าง DMG ให้คุณทิ้งไพ่ใน hand 2 ใบ
+หลังจากที่คุณเลือกเป้าหมายด้วย [Strike] คุณสามารถเลือกที่จะรับไพ่ Equipment 1 ใบจาก play area ของเป้าหมายหนึ่งคน หากทำเช่นนั้น หลังจากที่ [Strike] นี้สรุปผลแล้ว หากมันไม่ได้สร้าง DMG ให้คุณทิ้งไพ่ในมือ 2 ใบ
 
 > After you choose target(s) with [Strike], you may obtain 1 equipment card from one of the targets' play area. If you do, after this [Strike] resolves, if it dealt no DMG, you discard 2 hand cards.
 
@@ -557,7 +557,7 @@ Enforced Skill คุณถือว่าผู้เล่นคนอื่�
 
 **Shackles** — โซ่ตรวน
 
-Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ใน hand ดอกจิกใดก็ได้เป็น [Chains] หรือทิ้งมันเพื่อจั่วไพ่ 1 ใบ
+Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ในมือดอกจิกใดก็ได้เป็น [Chains] หรือทิ้งมันเพื่อจั่วไพ่ 1 ใบ
 
 > Action Phase: You may use any ♣ hand card as [Chains], or discard it to draw 1 card.
 
@@ -611,7 +611,7 @@ Preparation Phase: คุณสามารถเลือกที่จะเ�
 
 **Marriage** — การสมรส
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใน hand 2 ใบเพื่อเล็งผู้เล่นชายที่ได้รับบาดเจ็บอีกคน จากนั้น คุณและเป้าหมายต่างฟื้นฟู HP 1 หน่วย
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ในมือ 2 ใบเพื่อเล็งผู้เล่นชายที่ได้รับบาดเจ็บอีกคน จากนั้น คุณและเป้าหมายต่างฟื้นฟู HP 1 หน่วย
 
 > Once per Action Phase: You may discard 2 hand cards to target another wounded male player. Then, you and the target each heal 1 HP.
 
@@ -651,7 +651,7 @@ Preparation Phase: คุณสามารถเลือกที่จะเ�
 
 **Fatal Guidance** — การนำทางสู่ความตาย
 
-เมื่อคุณเสียไพ่ใน hand ใบสุดท้าย คุณสามารถเลือกที่จะทิ้งไพ่ของผู้เล่นอีกคนหนึ่ง 1 ใบ
+เมื่อคุณเสียไพ่ในมือใบสุดท้าย คุณสามารถเลือกที่จะทิ้งไพ่ของผู้เล่นอีกคนหนึ่ง 1 ใบ
 
 > When you lose your last hand card, you may discard 1 card of another player.
 
@@ -732,7 +732,7 @@ Enforced Skill เมื่อคุณใช้ไพ่ ให้คุณถ�
 
 **Heavenly Scent** — กลิ่นหอมสวรรค์
 
-สองครั้งต่อเทิร์นของผู้เล่นใดก็ได้: เมื่อคุณได้รับ DMG คุณสามารถเลือกที่จะทิ้งไพ่ใน hand โพแดง 1 ใบเพื่อเล็งผู้เล่นอีกคนหนึ่ง แล้วเลือกผลที่คุณยังไม่ได้เลือกในเทิร์นนี้:
+สองครั้งต่อเทิร์นของผู้เล่นใดก็ได้: เมื่อคุณได้รับ DMG คุณสามารถเลือกที่จะทิ้งไพ่ในมือโพแดง 1 ใบเพื่อเล็งผู้เล่นอีกคนหนึ่ง แล้วเลือกผลที่คุณยังไม่ได้เลือกในเทิร์นนี้:
 
 1. เป้าหมายได้รับ DMG 1 หน่วยจากผู้ที่ทำให้เกิด DMG แล้วจั่วไพ่ X ใบ (X = HP ที่ขาดไปของพวกเขา)
 2. เป้าหมายเสีย HP 1 หน่วย แล้วได้รับไพ่ที่ถูกทิ้ง
@@ -741,7 +741,7 @@ Enforced Skill เมื่อคุณใช้ไพ่ ให้คุณถ�
 
 **Youthful Beauty** — ความงามวัยเยาว์ · Enforced Skill
 
-Enforced Skill ไพ่โพดำของคุณและ Judgement card จะถูกถือว่าเป็นโพแดง หากคุณมีไพ่โพแดงใน Equipment Zone ของคุณ ให้เพิ่มขนาด hand สูงสุดของคุณขึ้น 1
+Enforced Skill ไพ่โพดำของคุณและ Judgement card จะถูกถือว่าเป็นโพแดง หากคุณมีไพ่โพแดงใน Equipment Zone ของคุณ ให้เพิ่มจำนวนไพ่ในมือสูงสุดของคุณขึ้น 1
 
 > Enforced Skill: Your ♠ cards and judgement cards are treated as ♥. If you have a ♥ card in your equipment zone, increase your max hand size by 1.
 
@@ -784,7 +784,7 @@ Enforced Skill ไพ่โพดำของคุณและ Judgement card �
 
 **Eternal Loyalty** — ความภักดีนิรันดร์
 
-หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะสั่งให้ผู้เล่นจั่วไพ่จนกว่าพวกเขาจะมีไพ่ใน hand เท่ากับ HP สูงสุดของพวกเขา (สูงสุด 5 ใบ)
+หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะสั่งให้ผู้เล่นจั่วไพ่จนกว่าพวกเขาจะมีไพ่ในมือเท่ากับ HP สูงสุดของพวกเขา (สูงสุด 5 ใบ)
 
 > After you take DMG, you may order a player to draw until they have as many hand cards as their max HP (max. 5).
 
@@ -796,7 +796,7 @@ Enforced Skill ไพ่โพดำของคุณและ Judgement card �
 
 **Dual Heroes** — วีรบุรุษคู่
 
-Draw Phase: คุณสามารถเลือกที่จะทำ Judgement แทนการจั่วไพ่ แล้วได้รับ Judgement card นั้น ตลอดเทิร์นนี้ คุณสามารถเลือกที่จะใช้ไพ่ใน hand ใดก็ได้ที่มีสีต่างจาก Judgement card นั้นเป็น [Duel]
+Draw Phase: คุณสามารถเลือกที่จะทำ Judgement แทนการจั่วไพ่ แล้วได้รับ Judgement card นั้น ตลอดเทิร์นนี้ คุณสามารถเลือกที่จะใช้ไพ่ในมือใดก็ได้ที่มีสีต่างจาก Judgement card นั้นเป็น [Duel]
 
 > Draw Phase: You may, instead of drawing cards, perform a judgement, then obtain the judgement card. During this turn, you may use any hand card with a different color than that judgement card as [Duel].
 
@@ -808,7 +808,7 @@ Draw Phase: คุณสามารถเลือกที่จะทำ Judg
 
 **Chaotic Assault** — การบุกโกลาหล
 
-Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ใน hand ใดก็ได้ 2 ใบเป็น [Thousand Arrows] เมื่อพันธมิตรอีกคนตอบโต้ [Thousand Arrows] นี้ด้วย [Dodge] พวกเขาสามารถเลือกที่จะจั่วไพ่ 1 ใบ ไพ่ทั้งหมดที่มีดอกเดียวกับไพ่ที่ใช้สำหรับ <Chaotic Assault> ไม่สามารถใช้สำหรับ <Chaotic Assault> ได้จนจบเทิร์น
+Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ในมือใดก็ได้ 2 ใบเป็น [Thousand Arrows] เมื่อพันธมิตรอีกคนตอบโต้ [Thousand Arrows] นี้ด้วย [Dodge] พวกเขาสามารถเลือกที่จะจั่วไพ่ 1 ใบ ไพ่ทั้งหมดที่มีดอกเดียวกับไพ่ที่ใช้สำหรับ <Chaotic Assault> ไม่สามารถใช้สำหรับ <Chaotic Assault> ได้จนจบเทิร์น
 
 > Action Phase: You may use any 2 hand cards as [Thousand Arrows]. When another ally responds to this [Thousand Arrows] with a [Dodge], they may draw 1 card. All cards with the same suit(s) as the cards used for <Chaotic Assault> cannot be used for <Chaotic Assault> until the end of the turn.
 
@@ -849,7 +849,7 @@ Enforced Skill [Strike] ที่คุณใช้จะไม่ถูกจ�
 
 คุณสามารถเลือกที่จะทิ้งไพ่ 1 ใบเพื่อข้ามช่วงใดก็ได้ในเทิร์นของคุณ ยกเว้น Preparation Phase และ End Phase จากนั้น หากช่วงที่คุณข้ามคือ:
 
-- Draw Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอื่นได้สูงสุด 2 คนด้วยไพ่ใน hand แล้วรับไพ่ใน hand 1 ใบจากเป้าหมายแต่ละคน
+- Draw Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอื่นได้สูงสุด 2 คนด้วยไพ่ในมือแล้วรับไพ่ในมือ 1 ใบจากเป้าหมายแต่ละคน
 - Action Phase: คุณสามารถเลือกที่จะย้ายไพ่ 1 ใบจาก Equipment Zone หรือ Judgement Zone ของผู้เล่นใดก็ได้ไปยัง zone ที่เหมาะสมใน play area ของผู้เล่นที่ไม่ใช่พวกเขา
 
 > You may discard 1 card to skip any phase during your turn, except for the Preparation Phase and the End Phase. Then, if the phase you skipped is the: - Draw Phase: You may target up to 2 other players with hand cards, then obtain 1 hand card from each target. - Action Phase: You may move 1 card from any player's equipment or judgement zone to a viable zone in the play area of a player other than them.
@@ -862,7 +862,7 @@ Enforced Skill [Strike] ที่คุณใช้จะไม่ถูกจ�
 
 **Sudden Strike** — โจมตีฉับพลัน
 
-Draw Phase: คุณสามารถเลือกที่จะจั่วไพ่ให้น้อยลง X ใบ หากทำเช่นนั้น เล็งผู้เล่นอื่น X คน แล้วรับไพ่ใน hand 1 ใบจากเป้าหมายแต่ละคน
+Draw Phase: คุณสามารถเลือกที่จะจั่วไพ่ให้น้อยลง X ใบ หากทำเช่นนั้น เล็งผู้เล่นอื่น X คน แล้วรับไพ่ในมือ 1 ใบจากเป้าหมายแต่ละคน
 
 > Draw Phase: You may draw X less cards. If you do, target X other players. Obtain 1 hand card of each target.
 
@@ -874,7 +874,7 @@ Draw Phase: คุณสามารถเลือกที่จะจั่�
 
 **Blunt Advice** — คำตักเตือนตรงไปตรงมา
 
-Action Phase: คุณสามารถเลือกที่จะวางไพ่ใน hand ที่เป็นไพ่ Equipment ลงใน Equipment Zone ของผู้เล่นอีกคนหนึ่ง แล้วจั่วไพ่ 1 ใบ
+Action Phase: คุณสามารถเลือกที่จะวางไพ่ในมือที่เป็นไพ่ Equipment ลงใน Equipment Zone ของผู้เล่นอีกคนหนึ่ง แล้วจั่วไพ่ 1 ใบ
 
 > Action Phase: You may place an equipment hand card in another player's equipment zone, then draw 1 card.
 
@@ -912,7 +912,7 @@ Preparation Phase: คุณสามารถเลือกที่จะท�
 
 **Impetus for War** — แรงจูงใจสู่สงคราม
 
-คุณสามารถเลือกที่จะใช้ไพ่ใน hand สีดำใดก็ได้เป็น [Dodge]
+คุณสามารถเลือกที่จะใช้ไพ่ในมือสีดำใดก็ได้เป็น [Dodge]
 
 > You may use any black hand card as [Dodge].
 
@@ -930,7 +930,7 @@ Enforced Skill เมื่อคุณเข้าสู่ Death's Door ให
 
 **Embolden** — เสริมพลัง
 
-End Phase ของผู้เล่นใดก็ได้: หากพวกเขาไม่มีไพ่ใน hand คุณสามารถเลือกที่จะสั่งให้พวกเขาจั่วไพ่ 2 ใบ แล้วคุณเสีย HP 1 หน่วย
+End Phase ของผู้เล่นใดก็ได้: หากพวกเขาไม่มีไพ่ในมือคุณสามารถเลือกที่จะสั่งให้พวกเขาจั่วไพ่ 2 ใบ แล้วคุณเสีย HP 1 หน่วย
 
 > Any player's End Phase: If they have no hand cards, you may order them to draw 2 cards, then you lose 1 HP.
 
@@ -942,15 +942,15 @@ End Phase ของผู้เล่นใดก็ได้: หากพว�
 
 **Dashing Hero** — วีรบุรุษผู้ห้าวหาญ · Enforced Skill
 
-Enforced Skill ขนาด hand สูงสุดพื้นฐานของคุณเท่ากับ HP สูงสุดของคุณ (แทนที่จะเป็น HP ปัจจุบัน) Draw Phase: จั่วไพ่เพิ่มอีก 1 ใบ
+Enforced Skill จำนวนไพ่ในมือสูงสุดพื้นฐานของคุณเท่ากับ HP สูงสุดของคุณ (แทนที่จะเป็น HP ปัจจุบัน) Draw Phase: จั่วไพ่เพิ่มอีก 1 ใบ
 
 > Enforced Skill Your base max hand size is equal to your max HP (instead of current HP). Draw Phase: Draw 1 additional card.
 
 **Sow Dissension** — หว่านความแตกแยก
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ใน hand 1 ใบ แล้วมอบให้ผู้เล่นอีกคน หากทำเช่นนั้น บังคับให้พวกเขาเลือก:
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือ 1 ใบ แล้วมอบให้ผู้เล่นอีกคน หากทำเช่นนั้น บังคับให้พวกเขาเลือก:
 
-1. เปิดเผยไพ่ใน hand ของพวกเขา แล้วพวกเขาทิ้งไพ่ทั้งหมดที่มีดอกเดียวกับไพ่ที่มอบให้ใน play area ของพวกเขา
+1. เปิดเผยไพ่ในมือของพวกเขา แล้วพวกเขาทิ้งไพ่ทั้งหมดที่มีดอกเดียวกับไพ่ที่มอบให้ใน play area ของพวกเขา
 2. เสีย HP 1 หน่วย
 
 > Once per Action Phase: You may reveal 1 hand card, then give it to another player. If you do, force them to choose: 1) Reveal their hand, then they discard all cards with the same suit as the given card in their play area. 2) Lose 1 HP.
@@ -969,7 +969,7 @@ Preparation Phase: คุณสามารถเลือกที่จะด�
 
 **Empty Town** — เมืองร้าง · Enforced Skill
 
-Enforced Skill ขณะที่คุณไม่มีไพ่ใน hand เมื่อคุณกลายเป็นเป้าหมายของ [Strike] หรือ [Duel] ให้นำตัวเองออกจากการเป็นเป้าหมาย เมื่อคุณได้รับไพ่นอกเทิร์นของคุณ หากคุณไม่มีไพ่ใน hand ให้วางพวกมันบน General Card ใบนี้เป็นไพ่ [Guqin] ช่วงเริ่มต้น Draw Phase: รับไพ่ [Guqin] ทั้งหมดบน General Card ใบนี้
+Enforced Skill ขณะที่คุณไม่มีไพ่ในมือเมื่อคุณกลายเป็นเป้าหมายของ [Strike] หรือ [Duel] ให้นำตัวเองออกจากการเป็นเป้าหมาย เมื่อคุณได้รับไพ่นอกเทิร์นของคุณ หากคุณไม่มีไพ่ในมือให้วางพวกมันบน General Card ใบนี้เป็นไพ่ [Guqin] ช่วงเริ่มต้น Draw Phase: รับไพ่ [Guqin] ทั้งหมดบน General Card ใบนี้
 
 > Enforced Skill While you have no hand cards, when you become a target of [Strike] or [Duel], remove yourself as a target. When you receive cards outside your turn, if you have no hand cards, place them on this hero as [Guqin] cards. Start of Draw Phase: Obtain all [Guqin] cards on this hero.
 

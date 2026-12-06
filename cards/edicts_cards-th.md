@@ -1,13 +1,13 @@
-# edicts_cards — คำแปลไทย (Thai Translation)
+# edicts_deck — คำแปลไทย (Thai Translation)
 
-Edict cards from the **edicts_cards** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
+Edict cards from the **edicts_deck** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
 Card names and rules keywords stay in English; ability text translated to Thai. English original kept as quote.
 
 ---
 
 ## Imperial Edict (กฤษฎีกาจักรพรรดิ) — Equipment | Relic
 
-![](../images/edicts_cards/Imperial_Edict__10100.jpg)
+![](../../card-images/central_deck/Imperial_Edict__10100.jpg)
 
 หนึ่งครั้งต่อ Action Phase ของพันธมิตรใดก็ได้: หากผู้เล่นปัจจุบันมีฝ่าย พวกเขาสามารถเลือกที่จะวางไพ่ 1 ใบบนไพ่ใบนี้เป็นไพ่ [Edict] หากพวกเขาอยู่ในฝ่ายรอง พวกเขาสามารถเลือกที่จะวางได้สูงสุด 2 ใบแทน
 
@@ -59,7 +59,7 @@ Card names and rules keywords stay in English; ability text translated to Thai. 
 ระยะ: Unlimited
 เป้าหมาย: ตัวคุณเอง
 
-จั่วไพ่ 8 ใบ แล้วทิ้งไพ่ใน hand อย่างน้อย 6 ใบ หากฝ่ายของคุณเป็นอู๋ คุณสามารถเลือกที่จะมอบไพ่ให้พันธมิตรคนอื่นๆ คนละสูงสุด 2 ใบจากไพ่ที่ทิ้งเหล่านั้น
+จั่วไพ่ 8 ใบ แล้วทิ้งไพ่ในมืออย่างน้อย 6 ใบ หากฝ่ายของคุณเป็นอู๋ คุณสามารถเลือกที่จะมอบไพ่ให้พันธมิตรคนอื่นๆ คนละสูงสุด 2 ใบจากไพ่ที่ทิ้งเหล่านั้น
 
 > Use Time: Action Phase / Range: Unlimited / Target: Yourself / Draw 8 cards, then discard at least 6 hand cards. If your faction is Wu, you may give each other ally up to 2 cards amongst those discarded.
 

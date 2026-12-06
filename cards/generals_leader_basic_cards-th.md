@@ -1,6 +1,6 @@
-# generals_leader_basic_cards — คำแปลไทย (Thai Translation)
+# basic_leader_generals_deck — คำแปลไทย (Thai Translation)
 
-General cards from the **generals_leader_basic_cards** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
+General cards from the **basic_leader_generals_deck** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
 Skill names and rules keywords stay in English (matching the physical cards); ability text is translated to Thai.
 Faction banners verified against card images; OCR cross-checked between Surya and Windows OCR.
 
@@ -24,7 +24,7 @@ Faction banners verified against card images; OCR cross-checked between Surya an
 
 **Benevolence** — ความเมตตากรุณา
 
-Action Phase: คุณสามารถเลือกที่จะมอบไพ่ใน hand จำนวนเท่าใดก็ได้ให้ผู้เล่นอีกคนที่ยังไม่เคยได้รับไพ่ด้วยวิธีนี้ในช่วงนี้ เมื่อคุณมอบไพ่ใบที่ 2 ด้วยวิธีนี้ในช่วงหนึ่ง คุณสามารถเลือกที่จะถือว่าเป็นการที่คุณใช้ Basic Card ใดก็ได้ตามที่คุณเลือก ([Strike] ที่ใช้ด้วยวิธีนี้ไม่ได้ไม่จำกัดการใช้ และยังคงนับรวมในจำนวนการใช้)
+Action Phase: คุณสามารถเลือกที่จะมอบไพ่ในมือจำนวนเท่าใดก็ได้ให้ผู้เล่นอีกคนที่ยังไม่เคยได้รับไพ่ด้วยวิธีนี้ในช่วงนี้ เมื่อคุณมอบไพ่ใบที่ 2 ด้วยวิธีนี้ในช่วงหนึ่ง คุณสามารถเลือกที่จะถือว่าเป็นการที่คุณใช้ Basic Card ใดก็ได้ตามที่คุณเลือก ([Strike] ที่ใช้ด้วยวิธีนี้ไม่ได้ไม่จำกัดการใช้ และยังคงนับรวมในจำนวนการใช้)
 
 > Action Phase: You may give any # of hand cards to another player who hasn't been given cards this way during this phase. When you give the 2nd card this way during a phase, you may treat this as you using any basic card of your choosing. ([Strike]s used this way don't ignore use limit and still count towards use limit).
 

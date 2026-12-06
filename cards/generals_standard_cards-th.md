@@ -1,6 +1,6 @@
-# generals_standard_cards — คำแปลไทย (Thai Translation)
+# standard_generals_deck — คำแปลไทย (Thai Translation)
 
-General cards from the **generals_standard_cards** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
+General cards from the **standard_generals_deck** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
 Skill names and rules keywords stay in English (matching the physical cards); ability text is translated to Thai.
 Faction banners verified against card images; OCR cross-checked between Surya and Windows OCR. Uncertain skill names and inline icons are logged in `FLAGS.md`.
 
@@ -84,7 +84,7 @@ End Phase: หากคุณอยู่ในสถานะ Chained คุณ
 
 **Welcome** — ต้อนรับ · Limited Skill
 
-Limited Skill คุณสามารถเลือกที่จะใช้ไพ่ใน hand ทั้งหมดเป็น [Puppet Emperor] (โดยไม่สนเงื่อนไขฝ่ายหลัก) แล้วสั่งให้พันธมิตรทั้งหมดจั่วไพ่จนเท่ากับ HP สูงสุดของตน
+Limited Skill คุณสามารถเลือกที่จะใช้ไพ่ในมือทั้งหมดเป็น [Puppet Emperor] (โดยไม่สนเงื่อนไขฝ่ายหลัก) แล้วสั่งให้พันธมิตรทั้งหมดจั่วไพ่จนเท่ากับ HP สูงสุดของตน
 
 > Limited Skill You may use all hand cards as [Puppet Emperor] (ignoring the major faction condition), then order all allies to draw to their max HP.
 
@@ -132,7 +132,7 @@ End Phase ของผู้เล่นใดก็ได้: หากคุ�
 
 **Overtaxation** — รีดภาษีหนัก
 
-ช่วงเริ่มต้น Draw Phase: หาก HP ของคุณเป็น 1 หรือคุณไม่มีไพ่ใน hand คุณสามารถเลือกที่จะรับไพ่ 1 ใบจาก play area ของผู้เล่นอื่นแต่ละคนแทนการจั่วไพ่
+ช่วงเริ่มต้น Draw Phase: หาก HP ของคุณเป็น 1 หรือคุณไม่มีไพ่ในมือคุณสามารถเลือกที่จะรับไพ่ 1 ใบจาก play area ของผู้เล่นอื่นแต่ละคนแทนการจั่วไพ่
 
 > Start of Draw Phase: If your HP is 1 or if you have no hand cards, you may obtain 1 card from each other players' play area instead of drawing cards.
 
@@ -177,7 +177,7 @@ Enforced Skill เมื่อศัตรูใช้ไพ่ Equipment ให
 
 **Poisoned Wine** — สุราพิษ
 
-ช่วงเริ่มต้น Action Phase ของผู้เล่นอีกคน: คุณสามารถเลือกที่จะทิ้งไพ่ใน hand 1 ใบ หากทำเช่นนั้น ผู้เล่นปัจจุบันจะถูกถือว่าเป็นการใช้ [Wine] จากนั้น คุณสร้าง DMG 1 หน่วยให้พวกเขา
+ช่วงเริ่มต้น Action Phase ของผู้เล่นอีกคน: คุณสามารถเลือกที่จะทิ้งไพ่ในมือ 1 ใบ หากทำเช่นนั้น ผู้เล่นปัจจุบันจะถูกถือว่าเป็นการใช้ [Wine] จากนั้น คุณสร้าง DMG 1 หน่วยให้พวกเขา
 
 > Start of another player's Action Phase: You may discard 1 hand card. If you do, the current player is treated as using a [Wine]. Then, you deal 1 DMG to them.
 
@@ -197,13 +197,13 @@ Enforced Skill เมื่อศัตรูใช้ไพ่ Equipment ให
 
 Enforced Skill หลังจากที่คุณกลายเป็นเป้าหมายของ [Peach] หากผู้ใช้ไม่ใช่คุณ พวกเขาจั่วไพ่ 1 ใบ
 
-หลังจากที่คุณได้รับ DMG ผู้ที่ทำให้เกิด DMG ต้องเลือกมอบไพ่ใน hand 1 ใบให้คุณ หรือเสีย HP 1 หน่วย
+หลังจากที่คุณได้รับ DMG ผู้ที่ทำให้เกิด DMG ต้องเลือกมอบไพ่ในมือ 1 ใบให้คุณ หรือเสีย HP 1 หน่วย
 
 > Enforced Skill After you become a target of [Peach], if the user isn't you, they draw 1 card. / After you take DMG, the DMG dealer must choose to give you 1 hand card or lose 1 HP.
 
 **Deception** — กลลวง
 
-หนึ่งครั้งต่อ Action Phase ของพันธมิตรอีกคน: พวกเขาสามารถเลือกที่จะมอบไพ่ใน hand 1 ใบให้คุณ แล้วทิ้งไพ่ 1 ใบ จากนั้นเลือกที่จะได้รับทักษะ 1 อย่างต่อไปนี้จนจบเทิร์น:
+หนึ่งครั้งต่อ Action Phase ของพันธมิตรอีกคน: พวกเขาสามารถเลือกที่จะมอบไพ่ในมือ 1 ใบให้คุณ แล้วทิ้งไพ่ 1 ใบ จากนั้นเลือกที่จะได้รับทักษะ 1 อย่างต่อไปนี้จนจบเทิร์น:
 
 - <Warrior Saint> (กวนอู)
 - <Warcry> (เตียวหุย)
@@ -253,7 +253,7 @@ Action Phase: หลังจากที่ไพ่ใบที่ X ที่
 
 **Demonic Sorcery** — มนตร์ดำ
 
-คุณสามารถเลือกที่จะใช้ไพ่ใน hand โพดำใดก็ได้เป็น [Know Thy Enemy] หรือ [Alliance] คุณไม่สามารถใช้ไพ่โพดำเป็นไพ่ชื่อเดียวกันสองครั้งติดต่อกันในเทิร์นเดียวกันด้วยวิธีนี้
+คุณสามารถเลือกที่จะใช้ไพ่ในมือโพดำใดก็ได้เป็น [Know Thy Enemy] หรือ [Alliance] คุณไม่สามารถใช้ไพ่โพดำเป็นไพ่ชื่อเดียวกันสองครั้งติดต่อกันในเทิร์นเดียวกันด้วยวิธีนี้
 
 > You may use any ♠ hand card as [Know Thy Enemy] or [Alliance]. You cannot use ♠ cards as the same card twice in a row during the same turn this way.
 
@@ -307,7 +307,7 @@ Limited Skill เมื่อคุณเข้าสู่ Death's Door คุ�
 
 **Righteousness** — ความชอบธรรม
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะสั่งให้ผู้เล่นอีกคนดูไพ่ใน hand ทั้งหมดของคุณ จากนั้นคุณเลือกว่าจะดูไพ่ใน hand ทั้งหมดของพวกเขาแล้วทิ้งไพ่สีดำ 1 ใบจากในนั้น หรือดู General Card ที่ซ่อนอยู่ทั้งหมดของพวกเขา
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะสั่งให้ผู้เล่นอีกคนดูไพ่ในมือทั้งหมดของคุณ จากนั้นคุณเลือกว่าจะดูไพ่ในมือทั้งหมดของพวกเขาแล้วทิ้งไพ่สีดำ 1 ใบจากในนั้น หรือดู General Card ที่ซ่อนอยู่ทั้งหมดของพวกเขา
 
 > Once per Action Phase: You may order another player to look at all of your hand cards, then you choose to look at all of their hand cards then discard a black card amongst them, or look at all of their hidden heroes.
 
@@ -331,7 +331,7 @@ Tactical Skill เมื่อคุณหรือพันธมิตรท�
 
 **Humble Wish** — ความปรารถนาอันถ่อมตน · Enforced Skill
 
-Enforced Skill ช่วงเริ่มต้น Discard Phase ของพันธมิตรใดก็ได้: หากพวกเขาไม่ได้ใช้ไพ่ใดที่เล็งผู้เล่นอื่นนอกจากตัวเองในเทิร์นนี้ ขนาด hand สูงสุดของพวกเขาจะเท่ากับ HP สูงสุดของพวกเขาในช่วงนี้
+Enforced Skill ช่วงเริ่มต้น Discard Phase ของพันธมิตรใดก็ได้: หากพวกเขาไม่ได้ใช้ไพ่ใดที่เล็งผู้เล่นอื่นนอกจากตัวเองในเทิร์นนี้ จำนวนไพ่ในมือสูงสุดของพวกเขาจะเท่ากับ HP สูงสุดของพวกเขาในช่วงนี้
 
 > Enforced Skill Start of any ally's Discard Phase: If they haven't used any card that targets player(s) other than themselves this turn, their max hand size becomes equal to their max HP this phase.
 
@@ -385,7 +385,7 @@ Action Phase: คุณสามารถเลือกที่จะลบ Ge
 
 **Calculated Brutality** — โหดเหี้ยมอย่างมีแผน · Limited Skill
 
-Limited Skill Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใน hand 1 ใบและเล็งพันธมิตรคนหนึ่ง สร้าง DMG 1 หน่วยให้พวกเขา หากทำเช่นนั้น จั่วไพ่ 3 ใบ แล้วเลือก Limited Skill ที่ถูกใช้ไปแล้ว 1 ทักษะของ General Card ของพวกเขา เมื่อจบเทิร์นนี้ ทักษะที่เลือกจะถูกถือว่ายังไม่ถูกใช้
+Limited Skill Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ในมือ 1 ใบและเล็งพันธมิตรคนหนึ่ง สร้าง DMG 1 หน่วยให้พวกเขา หากทำเช่นนั้น จั่วไพ่ 3 ใบ แล้วเลือก Limited Skill ที่ถูกใช้ไปแล้ว 1 ทักษะของ General Card ของพวกเขา เมื่อจบเทิร์นนี้ ทักษะที่เลือกจะถูกถือว่ายังไม่ถูกใช้
 
 > Limited Skill Action Phase: You may discard 1 hand card and target an ally, deal 1 DMG to them. If you do, draw 3 cards, then choose a used Limited skill of one of their heroes. At the end of this turn, the chosen skill is treated as unused.
 
@@ -461,7 +461,7 @@ Limited Skill Action Phase: คุณสามารถเลือกที่�
 
 **Elimination Plan** — แผนการกำจัด
 
-หลังจากที่เลือกเป้าหมายด้วยไพ่ที่ไม่ใช่ไพ่ Equipment คุณสามารถเลือกที่จะเปิดเผยไพ่ใน hand ของคุณ หากทำเช่นนั้นและคุณไม่มี Basic Card ใน hand ให้จั่วไพ่เท่ากับจำนวนเป้าหมายของไพ่นั้น
+หลังจากที่เลือกเป้าหมายด้วยไพ่ที่ไม่ใช่ไพ่ Equipment คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือของคุณ หากทำเช่นนั้นและคุณไม่มี Basic Card ในมือให้จั่วไพ่เท่ากับจำนวนเป้าหมายของไพ่นั้น
 
 > After choosing target(s) with a non-equipment card, you may reveal your hand. If you do, and you have no basic cards in hand, draw cards equal to the # of targets of that card.
 
@@ -489,7 +489,7 @@ Action Phase: คุณสามารถเลือกที่จะใช้
 
 **Manage Assets** — บริหารทรัพย์สิน
 
-ช่วงท้าย Action Phase ของผู้เล่นอีกคน: หากคุณเสียไพ่อย่างน้อย X ใบในช่วงนี้ คุณสามารถเลือกที่จะจั่วไพ่จนมีไพ่ใน hand เท่ากับ HP สูงสุดของคุณ จากนั้น คุณสามารถเลือกที่จะเปลี่ยน Deputy ของคุณ (X = HP ปัจจุบันของคุณ ขั้นต่ำ 1)
+ช่วงท้าย Action Phase ของผู้เล่นอีกคน: หากคุณเสียไพ่อย่างน้อย X ใบในช่วงนี้ คุณสามารถเลือกที่จะจั่วไพ่จนมีไพ่ในมือเท่ากับ HP สูงสุดของคุณ จากนั้น คุณสามารถเลือกที่จะเปลี่ยน Deputy ของคุณ (X = HP ปัจจุบันของคุณ ขั้นต่ำ 1)
 
 > End of another player's Action Phase: If you've lost at least X cards this phase, you may draw until you have as many hand cards as your max HP. Then, you may change your deputy. (X = Your current HP, min. 1)
 
@@ -507,7 +507,7 @@ Action Phase: คุณสามารถเลือกที่จะใช้
 
 **Form The Siege** — ตั้งวงล้อม
 
-หลังจากที่ Judgement card ของคุณมีผล หากมันเป็นไพ่ที่มีผลสามารถสร้าง DMG ได้ คุณสามารถเลือกที่จะรับมัน แล้วสั่งให้ผู้เล่นปัจจุบันได้รับขนาด hand สูงสุดเพิ่ม 1 และจำนวนการใช้ [Strike] เพิ่ม 1 จนจบเทิร์นนี้
+หลังจากที่ Judgement card ของคุณมีผล หากมันเป็นไพ่ที่มีผลสามารถสร้าง DMG ได้ คุณสามารถเลือกที่จะรับมัน แล้วสั่งให้ผู้เล่นปัจจุบันได้รับจำนวนไพ่ในมือสูงสุดเพิ่ม 1 และจำนวนการใช้ [Strike] เพิ่ม 1 จนจบเทิร์นนี้
 
 > After one of your judgement cards takes effect, if it's a card with an effect that can deal DMG, you may obtain it, then order the current player to gain 1 max hand size & [Strike] use limit until the end of this turn.
 
@@ -525,7 +525,7 @@ Enforced Skill คุณมองผู้เล่นอื่นว่าอ�
 
 **Sneak Attack** — ลอบโจมตี
 
-Preparation Phase: คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ แล้วทิ้งไพ่ 1 ใบและเล็งผู้เล่นที่อยู่ในระยะห่าง 1 จากคุณ พวกเขาไม่สามารถใช้/เล่นไพ่ใน hand ที่มีสีเดียวกับไพ่ที่คุณทิ้งได้ในเทิร์นนี้
+Preparation Phase: คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ แล้วทิ้งไพ่ 1 ใบและเล็งผู้เล่นที่อยู่ในระยะห่าง 1 จากคุณ พวกเขาไม่สามารถใช้/เล่นไพ่ในมือที่มีสีเดียวกับไพ่ที่คุณทิ้งได้ในเทิร์นนี้
 
 > Preparation Phase: You may draw 1 card, then discard 1 card and target a player at distance 1 from you, they cannot use/play hand cards with the same color as the card you discarded this turn.
 
@@ -564,7 +564,7 @@ Preparation Phase: คุณสามารถเลือกที่จะจ�
 
 **Newlyweds** — คู่บ่าวสาวใหม่
 
-หนึ่งครั้งต่อ Action Phase ของพันธมิตรอีกคน: หลังจากที่ผู้เล่นปัจจุบันเสียไพ่ใน hand ใบสุดท้าย คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ แล้วสั่งให้พวกเขาจั่วไพ่ 1 ใบ
+หนึ่งครั้งต่อ Action Phase ของพันธมิตรอีกคน: หลังจากที่ผู้เล่นปัจจุบันเสียไพ่ในมือใบสุดท้าย คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ แล้วสั่งให้พวกเขาจั่วไพ่ 1 ใบ
 
 > Once per another ally's Action Phase: After the current player loses their last hand card, you may draw 1 card, then order them to draw 1 card.
 
@@ -637,13 +637,13 @@ Enforced Skill เมื่อผู้เล่นอีกคนจะทิ�
 
 **Unorthodox Policy** — นโยบายนอกกรอบ
 
-สามครั้งต่อเทิร์น: เมื่อคุณใช้ไพ่ที่ไม่ใช่ไพ่ Equipment คุณสามารถเลือกที่จะเล็งผู้เล่นที่ไม่ได้เป็นเป้าหมายของไพ่นั้น ทิ้งไพ่ของพวกเขา 1 ใบ แล้วสั่งให้พวกเขาจั่วไพ่ 1 ใบ หากพวกเขาไม่ใช่พันธมิตร คุณสามารถทิ้งได้เฉพาะไพ่ใน hand ด้วยวิธีนี้
+สามครั้งต่อเทิร์น: เมื่อคุณใช้ไพ่ที่ไม่ใช่ไพ่ Equipment คุณสามารถเลือกที่จะเล็งผู้เล่นที่ไม่ได้เป็นเป้าหมายของไพ่นั้น ทิ้งไพ่ของพวกเขา 1 ใบ แล้วสั่งให้พวกเขาจั่วไพ่ 1 ใบ หากพวกเขาไม่ใช่พันธมิตร คุณสามารถทิ้งได้เฉพาะไพ่ในมือด้วยวิธีนี้
 
 > Thrice per turn: When you use a non-equipment card, you may target a player who's not a target of that card, discard 1 of their cards, then order them to draw 1 card. If they're not an ally, you can only discard hand cards this way.
 
 **Advancement** — รุกคืบ
 
-End Phase: คุณสามารถเลือกที่จะจั่วไพ่ 2 ใบ จากนั้น ทิ้งไพ่ใน hand จนกว่าคุณจะมีไพ่ใน hand ไม่เกิน X ใบ (X = จำนวนครั้งที่คุณเปิดใช้งาน <Unorthodox Policy> ในเทิร์นนี้)
+End Phase: คุณสามารถเลือกที่จะจั่วไพ่ 2 ใบ จากนั้น ทิ้งไพ่ในมือจนกว่าคุณจะมีไพ่ในมือไม่เกิน X ใบ (X = จำนวนครั้งที่คุณเปิดใช้งาน <Unorthodox Policy> ในเทิร์นนี้)
 
 > End Phase: You may draw 2 cards. Then, discard hand cards until you have at most X hand cards. (X = The # of times you've activated <Unorthodox Policy> this turn).
 
@@ -697,7 +697,7 @@ Limited Skill Action Phase: คุณสามารถเลือกที่�
 
 **Survey** — สำรวจตรวจสอบ
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ใน hand ของคุณ หากไพ่ที่เปิดเผยทั้งหมดมีดอกต่างกัน ให้จั่วไพ่ 2 ใบ แล้วเปิดเผยไพ่ใน hand ของคุณอีกครั้ง หาก hand ของคุณมีครบทั้ง 4 ดอกจากการจั่วด้วยวิธีนี้ (โดยที่ก่อนหน้านี้ยังไม่มี) ให้ข้าม Discard Phase ของคุณในเทิร์นนี้
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือของคุณ หากไพ่ที่เปิดเผยทั้งหมดมีดอกต่างกัน ให้จั่วไพ่ 2 ใบ แล้วเปิดเผยไพ่ในมือของคุณอีกครั้ง หาก มือของคุณมีครบทั้ง 4 ดอกจากการจั่วด้วยวิธีนี้ (โดยที่ก่อนหน้านี้ยังไม่มี) ให้ข้าม Discard Phase ของคุณในเทิร์นนี้
 
 > Once per Action Phase: You may reveal your hand. If all revealed cards are of different suits, draw 2 cards, then reveal your hand again. If your hand now contains all 4 suits due to drawing this way (while it didn't before), skip your Discard Phase this turn.
 
@@ -751,13 +751,13 @@ End Phase: คุณสามารถเลือกที่จะทิ้ง
 
 **Elaborate Scheme** — แผนการอันแยบยล
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ใน hand ทั้งหมดเป็น Scroll Card มาตรฐานที่มีจำนวนเป้าหมายสูงสุดไม่เกินจำนวนไพ่ที่คุณใช้แปลงเป็นมัน จากนั้น คุณสามารถเลือกที่จะเปลี่ยน Deputy ของคุณ
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ในมือทั้งหมดเป็น Scroll Card มาตรฐานที่มีจำนวนเป้าหมายสูงสุดไม่เกินจำนวนไพ่ที่คุณใช้แปลงเป็นมัน จากนั้น คุณสามารถเลือกที่จะเปลี่ยน Deputy ของคุณ
 
 > Once per Action Phase: You may use all hand cards as a standard scroll card whose maximum # of targets is not higher than the # of cards you used to convert into it. Then, you may change your deputy.
 
 **Playing Dumb** — แสร้งทำเป็นโง่
 
-หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ แล้วเปิดเผยไพ่ใน hand ทั้งหมดของคุณ จากนั้น หากไพ่ที่เปิดเผยทั้งหมดเป็นสีเดียวกัน ให้บังคับผู้ที่ทำให้เกิด DMG ทิ้งไพ่ใน hand 1 ใบ
+หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ แล้วเปิดเผยไพ่ในมือทั้งหมดของคุณ จากนั้น หากไพ่ที่เปิดเผยทั้งหมดเป็นสีเดียวกัน ให้บังคับผู้ที่ทำให้เกิด DMG ทิ้งไพ่ในมือ 1 ใบ
 
 > After you take DMG, you may draw 1 card, then reveal all of your hand cards. Then, if all cards revealed are the same color, force the DMG dealer to discard 1 hand card.
 
@@ -787,7 +787,7 @@ End Phase: คุณสามารถเลือกที่จะทิ้ง
 
 **A Thousand Illusions** — พันภาพลวงตา
 
-หลังจากที่พันธมิตรได้รับ DMG คุณสามารถเลือกที่จะวางไพ่ใน hand 1 ใบบน General Card ใบนี้เป็นไพ่ [Illusion] (ไม่สามารถมีไพ่ [Illusion] 2 ใบที่มีดอกเดียวกันได้)
+หลังจากที่พันธมิตรได้รับ DMG คุณสามารถเลือกที่จะวางไพ่ในมือ 1 ใบบน General Card ใบนี้เป็นไพ่ [Illusion] (ไม่สามารถมีไพ่ [Illusion] 2 ใบที่มีดอกเดียวกันได้)
 
 เมื่อพันธมิตรถูกเล็งด้วย Basic Card หรือ Scroll Card หากพวกเขาเป็นเป้าหมายเพียงคนเดียว คุณสามารถเลือกที่จะลบไพ่ [Illusion] 1 ใบเพื่อนำพันธมิตรคนนั้นออกจากการเป็นเป้าหมาย
 
@@ -801,7 +801,7 @@ End Phase: คุณสามารถเลือกที่จะทิ้ง
 
 **Hammer & Tally** — ค้อนและตราอาญาสิทธิ์
 
-Preparation Phase: คุณสามารถเลือกที่จะมอบไพ่ใน hand 1 ใบให้ผู้เล่นอีกคนที่ไม่มีฝ่ายหรือไม่ได้อยู่ฝ่ายเว่ย จากนั้นปฏิบัติ [Military Order] และขอให้พวกเขาทำตาม หากพวกเขาทำ ให้จั่วไพ่ 1 ใบ; มิฉะนั้น ให้จั่วไพ่เพิ่ม 3 ใบใน Draw Phase ของคุณในเทิร์นนี้
+Preparation Phase: คุณสามารถเลือกที่จะมอบไพ่ในมือ 1 ใบให้ผู้เล่นอีกคนที่ไม่มีฝ่ายหรือไม่ได้อยู่ฝ่ายเว่ย จากนั้นปฏิบัติ [Military Order] และขอให้พวกเขาทำตาม หากพวกเขาทำ ให้จั่วไพ่ 1 ใบ; มิฉะนั้น ให้จั่วไพ่เพิ่ม 3 ใบใน Draw Phase ของคุณในเทิร์นนี้
 
 > Preparation Phase: You may give 1 hand card to another player who's factionless or whose faction is not Wei, then execute a [Military Order] and request them to follow it. If they do, draw 1 card; else, draw 3 additional cards during your Draw Phase this turn.
 
@@ -813,13 +813,13 @@ Preparation Phase: คุณสามารถเลือกที่จะม�
 
 **False Emperor** — จักรพรรดิกำมะลอ
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอีกคนที่ได้รับไพ่จาก Deck ในเทิร์นนี้ ปฏิบัติ [Military Order] และขอให้พวกเขาทำตาม หากพวกเขาไม่ทำ คุณจะได้รับไพ่ใน hand ทั้งหมดของพวกเขา แล้วมอบไพ่คืนให้พวกเขาในจำนวนเท่ากัน
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอีกคนที่ได้รับไพ่จาก Deck ในเทิร์นนี้ ปฏิบัติ [Military Order] และขอให้พวกเขาทำตาม หากพวกเขาไม่ทำ คุณจะได้รับไพ่ในมือทั้งหมดของพวกเขา แล้วมอบไพ่คืนให้พวกเขาในจำนวนเท่ากัน
 
 > Once per Action Phase: You may target another player who has obtained card(s) from the deck this turn, execute a [Military Order] and request them to follow it. If they don't, you obtain all of their hand cards, then give them an equal # of cards.
 
 **Exposed Incompetence** — เผยความไร้สามารถ · Enforced Skill
 
-Enforced Skill หาก [Jade Seal] ไม่ได้อยู่ในเกมและ relic zone ของคุณว่างเปล่า คุณจะถูกถือว่ามี [Jade Seal] สวมใส่อยู่ เมื่อคุณกลายเป็นเป้าหมายของ [Know Thy Enemy] ให้เปิดเผยไพ่ใน hand ทั้งหมดของคุณ
+Enforced Skill หาก [Jade Seal] ไม่ได้อยู่ในเกมและ relic zone ของคุณว่างเปล่า คุณจะถูกถือว่ามี [Jade Seal] สวมใส่อยู่ เมื่อคุณกลายเป็นเป้าหมายของ [Know Thy Enemy] ให้เปิดเผยไพ่ในมือทั้งหมดของคุณ
 
 > Enforced Skill If [Jade Seal] is not in play and your relic zone is empty, you are treated as having [Jade Seal] equipped. When you become a target of [Know Thy Enemy], reveal all of your hand cards.
 
@@ -831,7 +831,7 @@ Enforced Skill หาก [Jade Seal] ไม่ได้อยู่ในเก�
 
 **Cross The River** — ข้ามแม่น้ำ
 
-หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะบังคับให้ผู้เล่นปัจจุบันลดขนาด hand สูงสุดลง X ใบในเทิร์นนี้ (X = จำนวนไพ่ใน Equipment Zone ของพวกเขา ขั้นต่ำ 1) หากทำเช่นนั้น เมื่อจบเทิร์นนี้ หากผู้เล่นปัจจุบันไม่ได้ทิ้งไพ่ใดๆ ใน Discard Phase ให้จั่วไพ่จนมีไพ่ใน hand เท่ากับ HP สูงสุดของคุณ
+หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะบังคับให้ผู้เล่นปัจจุบันลดจำนวนไพ่ในมือสูงสุดลง X ใบในเทิร์นนี้ (X = จำนวนไพ่ใน Equipment Zone ของพวกเขา ขั้นต่ำ 1) หากทำเช่นนั้น เมื่อจบเทิร์นนี้ หากผู้เล่นปัจจุบันไม่ได้ทิ้งไพ่ใดๆ ใน Discard Phase ให้จั่วไพ่จนมีไพ่ในมือเท่ากับ HP สูงสุดของคุณ
 
 > After you take DMG, you may force the current player to lose X max hand size this turn. (X = The # of cards in their equipment zone, min. 1) If you do, at the end of this turn, if the current player discarded no cards during the Discard Phase, draw until you have as many hand cards as your max HP.
 
@@ -849,7 +849,7 @@ Enforced Skill หาก [Jade Seal] ไม่ได้อยู่ในเก�
 
 **Lethal Wound** — บาดแผลฉกรรจ์
 
-หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะทิ้งไพ่ 1 ใบหรือมอบไพ่ใน hand X ใบให้ผู้เล่นอีกคน หากทำเช่นนั้น ให้จั่วไพ่ X ใบ (X = HP ที่ขาดไปของคุณ)
+หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะทิ้งไพ่ 1 ใบหรือมอบไพ่ในมือ X ใบให้ผู้เล่นอีกคน หากทำเช่นนั้น ให้จั่วไพ่ X ใบ (X = HP ที่ขาดไปของคุณ)
 
 > After you take DMG, you may discard 1 card or give X hand cards to another player. If you do, draw X cards. (X = Your missing HP)
 
@@ -888,7 +888,7 @@ End Phase: หากคุณไม่ได้สร้าง DMG ในเท�
 
 **Absolute Defense** — การป้องกันอันสมบูรณ์แบบ
 
-เมื่อพันธมิตรเสียไพ่ใน hand ใบสุดท้ายนอกเทิร์นของตน คุณสามารถเลือกที่จะสั่งให้พวกเขาจั่วไพ่ 1 ใบ
+เมื่อพันธมิตรเสียไพ่ในมือใบสุดท้ายนอกเทิร์นของตน คุณสามารถเลือกที่จะสั่งให้พวกเขาจั่วไพ่ 1 ใบ
 
 > When an ally loses their last hand card outside of their turn, you may order them to draw 1 card.
 
@@ -900,7 +900,7 @@ End Phase: หากคุณไม่ได้สร้าง DMG ในเท�
 
 **Serve The Enemy** — รับใช้ศัตรู
 
-หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะมอบไพ่ใน hand 1 ใบให้ผู้ที่ทำให้เกิด DMG แล้วสร้าง DMG 1 หน่วยให้ผู้เล่นที่มี HP สูงสุดในฝ่ายของผู้ที่ทำให้เกิด DMG ซึ่งมี HP ไม่ต่ำกว่าของคุณ
+หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะมอบไพ่ในมือ 1 ใบให้ผู้ที่ทำให้เกิด DMG แล้วสร้าง DMG 1 หน่วยให้ผู้เล่นที่มี HP สูงสุดในฝ่ายของผู้ที่ทำให้เกิด DMG ซึ่งมี HP ไม่ต่ำกว่าของคุณ
 
 > After you take DMG, you may give 1 hand card to the DMG dealer, then deal 1 DMG to a player with the highest HP in the DMG dealer's faction whose HP is not lower than yours.
 
@@ -926,7 +926,7 @@ Action Phase ของผู้เล่นใดก็ได้: หลัง�
 
 **End All Sorrows** — ยุติความโศกเศร้าทั้งปวง
 
-ช่วงท้าย Action Phase: หากคุณมีไพ่ใน hand คุณสามารถเลือกที่จะทิ้งไพ่ใน hand ทั้งหมด แล้วจั่วไพ่จนมีไพ่ใน hand เท่ากับ HP สูงสุดของคุณ
+ช่วงท้าย Action Phase: หากคุณมีไพ่ในมือคุณสามารถเลือกที่จะทิ้งไพ่ในมือทั้งหมด แล้วจั่วไพ่จนมีไพ่ในมือเท่ากับ HP สูงสุดของคุณ
 
 > End of Action Phase: If you have hand card(s), you may discard all hand cards, then draw until you have as many hand cards as your max HP.
 
@@ -952,8 +952,8 @@ Enforced Skill เมื่อคุณทำ DMG ธาตุไฟ ให้�
 
 หลังจากที่คุณสร้าง DMG ให้ผู้เล่นอีกคน คุณสามารถเลือก:
 
-- บังคับให้พันธมิตรของผู้เล่นที่ได้รับ DMG ทิ้งไพ่ใน hand (สูงสุด 5 ใบ) จนกว่าพวกเขาจะมีไพ่ใน hand เท่ากับ HP ปัจจุบันของตน
-- สั่งให้พันธมิตรจั่วไพ่จนกว่าพวกเขาจะมีไพ่ใน hand เท่ากับ HP สูงสุดของตน
+- บังคับให้พันธมิตรของผู้เล่นที่ได้รับ DMG ทิ้งไพ่ในมือ (สูงสุด 5 ใบ) จนกว่าพวกเขาจะมีไพ่ในมือเท่ากับ HP ปัจจุบันของตน
+- สั่งให้พันธมิตรจั่วไพ่จนกว่าพวกเขาจะมีไพ่ในมือเท่ากับ HP สูงสุดของตน
 
 แต่ละผลสามารถเลือกได้เพียงครั้งเดียวต่อเทิร์นของผู้เล่นใดก็ได้
 
@@ -967,7 +967,7 @@ Enforced Skill เมื่อคุณทำ DMG ธาตุไฟ ให้�
 
 **Courageous Guardian** — ผู้พิทักษ์ผู้กล้าหาญ
 
-ช่วงเริ่มต้น Preparation Phase ของผู้เล่นใดก็ได้: คุณสามารถเลือกที่จะทิ้งไพ่ทั้งหมดใน play area ของคุณ หากทำเช่นนั้น เมื่อเริ่มต้นทุกช่วงของเทิร์นนี้ (ยกเว้น Preparation Phase และ End Phase) หากคุณมีไพ่ใน hand น้อยกว่าจำนวนไพ่ที่ทิ้งไปด้วยวิธีนี้ ให้เลือกว่าจะจั่วไพ่ 1 ใบ หรือเพิ่มจำนวนไพ่ที่จั่วด้วยวิธีนี้ขึ้น 1 ใบในเทิร์นนี้
+ช่วงเริ่มต้น Preparation Phase ของผู้เล่นใดก็ได้: คุณสามารถเลือกที่จะทิ้งไพ่ทั้งหมดใน play area ของคุณ หากทำเช่นนั้น เมื่อเริ่มต้นทุกช่วงของเทิร์นนี้ (ยกเว้น Preparation Phase และ End Phase) หากคุณมีไพ่ในมือน้อยกว่าจำนวนไพ่ที่ทิ้งไปด้วยวิธีนี้ ให้เลือกว่าจะจั่วไพ่ 1 ใบ หรือเพิ่มจำนวนไพ่ที่จั่วด้วยวิธีนี้ขึ้น 1 ใบในเทิร์นนี้
 
 หากคุณจั่วไพ่ 4 ใบในครั้งเดียวด้วยวิธีนี้ คุณสามารถเลือกที่จะสร้าง DMG 1 หน่วยให้ผู้เล่นปัจจุบัน
 
@@ -1007,7 +1007,7 @@ Enforced Skill เมื่อคุณทำ DMG ธาตุไฟ ให้�
 
 เมื่อคุณจั่วไพ่จากผลของ Unity Seal คุณสามารถเลือกที่จะสั่งให้พันธมิตรอีกคนจั่วแทนคุณ
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ใน hand 1 ใบ ในช่วงนี้ ตราบใดที่ไพ่ใบนั้นอยู่ใน hand ของคุณ มันจะถูกถือว่ามี Unity Seal
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือ 1 ใบ ในช่วงนี้ ตราบใดที่ไพ่ใบนั้นอยู่ในมือของคุณ มันจะถูกถือว่ามี Unity Seal
 
 > When you draw card(s) due to the effect of a "Unity" seal, you may order another ally to draw instead of you. / Once per Action Phase: You may reveal 1 hand card. This phase, while that card is in your hand, it's treated as having a "Unity" seal.
 

@@ -90,7 +90,7 @@ Variants (5): 6 of Spades, 9 of Clubs, 9 of Clubs, 9 of Diamonds, 9 of Spades
 ใช้เวลา: Action Phase หรือเมื่อคุณอยู่ที่ Death's Door
 เป้าหมาย: ตัวคุณเอง
 ผล: เมื่อใช้ใน Action Phase จะเสริมพลัง [Strike] ครั้งถัดไปของคุณ โดยเพิ่ม DMG 1 หน่วย (สามารถใช้ได้เพียงครั้งเดียวต่อเทิร์น) เมื่อใช้ที่ Death's Door จะฟื้นฟู HP 1 หน่วย (ไม่สามารถใช้กับผู้เล่นคนอื่นได้)
-หมายเหตุ: Unity Seal — หนึ่งครั้งต่อ Action Phase ของผู้เล่นใดก็ได้ หากผู้เล่นมีฝ่าย พวกเขาสามารถเลือกที่จะมอบไพ่ใน hand ที่มี Unity Seal ให้ผู้เล่นที่ไม่ใช่พันธมิตรได้สูงสุด 3 ใบ หากผู้เล่นคนนั้นเป็นศัตรู ผู้เล่นปัจจุบันจั่วไพ่เท่ากับจำนวนไพ่ที่พวกเขามอบให้
+หมายเหตุ: Unity Seal — หนึ่งครั้งต่อ Action Phase ของผู้เล่นใดก็ได้ หากผู้เล่นมีฝ่าย พวกเขาสามารถเลือกที่จะมอบไพ่ในมือที่มี Unity Seal ให้ผู้เล่นที่ไม่ใช่พันธมิตรได้สูงสุด 3 ใบ หากผู้เล่นคนนั้นเป็นศัตรู ผู้เล่นปัจจุบันจั่วไพ่เท่ากับจำนวนไพ่ที่พวกเขามอบให้
 
 > Timing: Action Phase or when you are at Death's Door / Target: Yourself / Effect: When used during the Action Phase, strengthens your next [Strike] by adding +1 to the DMG (can only be used once per turn). When used on Death's Door, recovers 1HP (cannot be used on other players). / Notes: Unity Seal — once per any Player's Action Phase, if the player has a Faction, they may give up to 3 hand cards with a 'Unity' Seal to another player who is not an Ally. If that player is an Enemy, the current player draws cards equal to the number of cards they gave away.
 
@@ -180,8 +180,8 @@ Variants (2): 2 of Hearts, 3 of Hearts
 
 ใช้เวลา: Action Phase
 ระยะ: Unlimited
-เป้าหมาย: ผู้เล่นใดก็ได้ที่มีไพ่ใน hand
-บังคับให้เป้าหมายเปิดเผยไพ่ใน hand 1 ใบ จากนั้น คุณสามารถเลือกที่จะทิ้งไพ่ใน hand 1 ใบที่มีดอกเดียวกับไพ่ที่เปิดเผยเพื่อสร้าง DMG 1 หน่วยให้เป้าหมาย
+เป้าหมาย: ผู้เล่นใดก็ได้ที่มีไพ่ในมือ
+บังคับให้เป้าหมายเปิดเผยไพ่ในมือ 1 ใบ จากนั้น คุณสามารถเลือกที่จะทิ้งไพ่ในมือ 1 ใบที่มีดอกเดียวกับไพ่ที่เปิดเผยเพื่อสร้าง DMG 1 หน่วยให้เป้าหมาย
 
 > Use Time: Action Phase / Range: Unlimited / Target: Any player with hand card(s) / Force the target to reveal 1 hand card. Then, you may discard 1 hand card of the same suit as the revealed card to deal 1 DMG to the target.
 
@@ -349,7 +349,7 @@ Variants (2): 3 of Clubs, 4 of Clubs
 ใช้เวลา: Action Phase
 ระยะ: Unlimited
 เป้าหมาย: ผู้เล่นอีกคน
-เลือกที่จะดู General Card ซ่อนอยู่ 1 ใบของเป้าหมายหรือดูไพ่ใน hand ทั้งหมดของพวกเขา
+เลือกที่จะดู General Card ซ่อนอยู่ 1 ใบของเป้าหมายหรือดูไพ่ในมือทั้งหมดของพวกเขา
 <Reforge> Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใบนี้ แล้วจั่วไพ่ 1 ใบ
 
 > Use Time: Action Phase / Range: Unlimited / Target: Another player / Choose to look at 1 of the target's hidden heroes or look at all of their hand cards. / <Reforge> Action Phase: You may discard this card, then draw 1 card.
@@ -395,7 +395,7 @@ Variants (3): 4 of Diamonds, Ace of Diamonds, Ace of Spades
 ใช้เวลา: Action Phase
 ระยะ: Unlimited
 เป้าหมาย: ตัวคุณเอง หากคุณอยู่ในฝ่ายหลัก
-จบ Action Phase ของคุณ หากทำเช่นนั้น เมื่อจบ Discard Phase ของเทิร์นนี้ คุณสามารถเลือกที่จะทิ้งไพ่ใน hand 1 ใบเพื่อได้เทิร์นหลังจากนี้อีกหนึ่งเทิร์น
+จบ Action Phase ของคุณ หากทำเช่นนั้น เมื่อจบ Discard Phase ของเทิร์นนี้ คุณสามารถเลือกที่จะทิ้งไพ่ในมือ 1 ใบเพื่อได้เทิร์นหลังจากนี้อีกหนึ่งเทิร์น
 
 > Use Time: Action Phase / Range: Unlimited / Target: Yourself, if you're in a major faction. / End your Action Phase. If you do, at the end of this turn's Discard Phase, you may discard 1 hand card to take a turn after this one.
 
@@ -534,7 +534,7 @@ Enforced Skill หลังจากเลือกเป้าหมายด�
 Attack Range: 3
 
 - หลังจากเลือกเป้าหมายด้วย [Strike] คุณสามารถเลือกที่จะบังคับให้เป้าหมายแต่ละคนทิ้งไพ่ 1 ใบ
-- เมื่อผู้เล่นเข้าสู่ Death's Door หากเป็นเพราะ DMG จาก [Strike] ของคุณ คุณสามารถเลือกที่จะรับไพ่ใน hand ของพวกเขา 1 ใบ
+- เมื่อผู้เล่นเข้าสู่ Death's Door หากเป็นเพราะ DMG จาก [Strike] ของคุณ คุณสามารถเลือกที่จะรับไพ่ในมือของพวกเขา 1 ใบ
 
 > Attack Range: 3 / - After choosing target(s) with [Strike], you may force each target to discard 1 card. - When a player enters death's door, if it's due to DMG from your [Strike], you may obtain 1 of their hand cards.
 
@@ -548,7 +548,7 @@ Attack Range: 2
 
 หลังจากเลือกเป้าหมายสำหรับ [Strike] คุณสามารถเลือกที่จะบังคับให้เป้าหมายแต่ละคนที่มีเพศตรงข้ามเลือก:
 
-1. ทิ้งไพ่ใน hand 1 ใบ
+1. ทิ้งไพ่ในมือ 1 ใบ
 2. สั่งให้คุณจั่วไพ่ 1 ใบ
 
 > Attack Range: 2 / After choosing target(s) for [Strike], you may force each target of the opposite gender to choose: 1) Discard 1 hand card. 2) Order you to draw 1 card.
@@ -695,7 +695,7 @@ Enforced Skill เมื่อคุณกลายเป็นเป้าห�
 
 Attack Range: 3
 
-หลังจากที่เป้าหมายของ [Strike] ของคุณใช้ [Dodge] เพื่อตอบโต้ [Strike] ของคุณ คุณสามารถเลือกที่จะทิ้งไพ่ใน hand 2 ใบเพื่อลบล้าง [Dodge] นั้น
+หลังจากที่เป้าหมายของ [Strike] ของคุณใช้ [Dodge] เพื่อตอบโต้ [Strike] ของคุณ คุณสามารถเลือกที่จะทิ้งไพ่ในมือ 2 ใบเพื่อลบล้าง [Dodge] นั้น
 
 > Attack Range: 3 / After the target of your [Strike] uses a [Dodge] in response to your [Strike], you may discard 2 hand cards to nullify that [Dodge].
 
@@ -717,7 +717,7 @@ Attack Range: 3
 
 Attack Range: 3
 
-คุณสามารถเลือกที่จะใช้/เล่นไพ่ใน hand ใดก็ได้ 2 ใบเป็น [Strike]
+คุณสามารถเลือกที่จะใช้/เล่นไพ่ในมือใดก็ได้ 2 ใบเป็น [Strike]
 
 > Attack Range: 3 / You may use/play any 2 hand cards as [Strike].
 
@@ -783,7 +783,7 @@ Attack Range: 4
 Enforced Skill
 
 - เมื่อคุณได้รับ DMG ธาตุ ให้ป้องกัน DMG นี้
-- ได้รับขนาด hand สูงสุดเพิ่ม 1 สำหรับพันธมิตรที่ยังมีชีวิตแต่ละคน
+- ได้รับจำนวนไพ่ในมือสูงสุดเพิ่ม 1 สำหรับพันธมิตรที่ยังมีชีวิตแต่ละคน
 - หลังจากที่ไพ่ใบนี้ออกจาก Equipment Zone ของคุณ ให้จั่วไพ่ 2 ใบ จากนั้น หาก HP ของคุณสูงกว่า 1 ให้เสีย HP 1 หน่วย
 
 > Enforced Skill - When you take elemental DMG, prevent this DMG. - Gain 1 max hand size for each ally alive. - After this card leaves your equipment zone, draw 2 cards. Then, if your HP is higher than 1, lose 1 HP.
@@ -826,7 +826,7 @@ Enforced Skill
 
 Attack Range: 3
 
-หลังจากที่คุณสร้าง DMG ให้ผู้เล่นด้วย [Strike] คุณสามารถเลือกที่จะทิ้งไพ่ใน hand 1 ใบเพื่อสร้าง DMG 1 หน่วยให้ผู้เล่นอื่นที่อยู่ในระยะ 1 จากพวกเขา
+หลังจากที่คุณสร้าง DMG ให้ผู้เล่นด้วย [Strike] คุณสามารถเลือกที่จะทิ้งไพ่ในมือ 1 ใบเพื่อสร้าง DMG 1 หน่วยให้ผู้เล่นอื่นที่อยู่ในระยะ 1 จากพวกเขา
 
 > Attack Range: 3 / After you deal DMG to a player with [Strike], you may discard 1 hand card to deal 1 DMG to a player other than them within range 1 of them.
 
@@ -859,9 +859,9 @@ Enforced Skill
 
 ![](../images/central_cards/Wooden_Cow__244.jpg)
 
-หนึ่งครั้งต่อ Action Phase: หากมีไพ่บนไพ่ใบนี้น้อยกว่า 5 ใบ คุณสามารถเลือกที่จะวางไพ่ใน hand 1 ใบลงบนไพ่ใบนี้ จากนั้น คุณสามารถเลือกที่จะย้ายไพ่ใบนี้ไปยัง relic zone ที่ว่างแห่งอื่น
+หนึ่งครั้งต่อ Action Phase: หากมีไพ่บนไพ่ใบนี้น้อยกว่า 5 ใบ คุณสามารถเลือกที่จะวางไพ่ในมือ 1 ใบลงบนไพ่ใบนี้ จากนั้น คุณสามารถเลือกที่จะย้ายไพ่ใบนี้ไปยัง relic zone ที่ว่างแห่งอื่น
 
-- คุณสามารถใช้/เล่นไพ่บนไพ่ใบนี้ราวกับว่าเป็นไพ่ใน hand
+- คุณสามารถใช้/เล่นไพ่บนไพ่ใบนี้ราวกับว่าเป็นไพ่ในมือ
 - หลังจากที่ไพ่ใบนี้ออกจาก Equipment Zone ของคุณ เว้นแต่จะถูกย้ายไปยัง relic zone ที่ว่างแห่งอื่น ให้ทิ้งไพ่ทั้งหมดบนไพ่ใบนี้
 
 > Once per Action Phase: If there's less than 5 cards on this card, you may place 1 hand card on this card, then you may move this card to another empty relic zone. - You may use/play cards on this card as if they're hand cards. - After this card leaves your equipment zone, unless it is moved to another empty relic zone, discard all cards on this card.

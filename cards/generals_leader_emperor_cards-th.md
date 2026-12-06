@@ -1,6 +1,6 @@
-# generals_leader_emperor_cards — คำแปลไทย (Thai Translation)
+# emperor_generals_deck — คำแปลไทย (Thai Translation)
 
-General cards from the **generals_leader_emperor_cards** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
+General cards from the **emperor_generals_deck** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
 Skill names and rules keywords stay in English (matching the physical cards); ability text is translated to Thai.
 Faction banners verified against card images; OCR cross-checked between Surya and Windows OCR. Includes the 4 State-2 Masterpiece artifact cards (7400–7403) below.
 
@@ -48,7 +48,7 @@ Emperor Skill Enforced Skill คุณมี [Great Ensign of The Tiger Quintet]
 
 **Royal Proclamation** — พระราชโองการ · Limited Skill
 
-Limited Skill เมื่อคุณเข้าสู่ Death's Door คุณสามารถเลือกที่จะจั่วไพ่จนมีไพ่ใน hand เท่ากับ HP สูงสุดของคุณ ฟื้นฟูให้ HP กลับมาเป็น 2 หน่วย จากนั้นสูญเสียทักษะ <Grant Weaponry> และได้รับทักษะ <Benevolence> (เล่าปี่)
+Limited Skill เมื่อคุณเข้าสู่ Death's Door คุณสามารถเลือกที่จะจั่วไพ่จนมีไพ่ในมือเท่ากับ HP สูงสุดของคุณ ฟื้นฟูให้ HP กลับมาเป็น 2 หน่วย จากนั้นสูญเสียทักษะ <Grant Weaponry> และได้รับทักษะ <Benevolence> (เล่าปี่)
 
 > Limited Skill When you enter death's door, you may draw until you have as many hand cards as your max HP, heal to 2 HP, then lose the skill <Grant Weaponry> and gain the skill <Benevolence> (Liu Bei).
 
@@ -66,7 +66,7 @@ Emperor Skill Enforced Skill คุณมี [Beacon Map to The River of Fate]
 
 **Acquire Wealth** — สะสมความมั่งคั่ง
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใน hand 1 ใบเพื่อเปิดเผยไพ่ X ใบบนสุดของ Deck จากนั้นรับไพ่ที่เปิดเผยทั้งหมดที่มีประเภทเดียวกับไพ่ที่ทิ้ง แล้วส่งไพ่ที่เหลือไปยัง discard pile จากนั้น หากคุณได้รับไพ่มากกว่า 3 ใบในครั้งเดียวด้วยวิธีนี้ ให้สูญเสียทักษะนี้และได้รับทักษะ <Balance of Power> (ซุนกวน) (X = จำนวนไพ่ [Beacon Fire] + จำนวนไพ่ทั้งหมดใน Equipment Zone ของพันธมิตรทุกคน)
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ในมือ 1 ใบเพื่อเปิดเผยไพ่ X ใบบนสุดของ Deck จากนั้นรับไพ่ที่เปิดเผยทั้งหมดที่มีประเภทเดียวกับไพ่ที่ทิ้ง แล้วส่งไพ่ที่เหลือไปยัง discard pile จากนั้น หากคุณได้รับไพ่มากกว่า 3 ใบในครั้งเดียวด้วยวิธีนี้ ให้สูญเสียทักษะนี้และได้รับทักษะ <Balance of Power> (ซุนกวน) (X = จำนวนไพ่ [Beacon Fire] + จำนวนไพ่ทั้งหมดใน Equipment Zone ของพันธมิตรทุกคน)
 
 > Once per Action Phase: You may discard 1 hand card to reveal X cards from the top of the deck, then obtain all revealed cards of the same type as the discarded card, then send the rest to the discard pile. Then, if you obtained more than 3 cards at once this way, lose this skill and gain the skill <Balance of Power> (Sun Quan). (X = The # of [Beacon Fire] cards + The total # of cards in all allies' equipment zones)
 

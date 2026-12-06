@@ -1,6 +1,6 @@
-# generals_advance_cards — คำแปลไทย (Thai Translation)
+# advance_generals_deck — คำแปลไทย (Thai Translation)
 
-General cards from the **generals_advance_cards** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
+General cards from the **advance_generals_deck** (TTS: Legends of the Three Kingdoms: Kingdom Wars).
 Skill names and rules keywords stay in English (matching the physical cards); ability text is translated to Thai.
 OCR-verified against card images (embedded below each entry).
 
@@ -102,7 +102,7 @@ Discard Phase: เมื่อไพ่เข้าสู่ discard pile ให
 
 **Loyal Follower** — สาวกผู้ภักดี
 
-ช่วงท้าย Action Phase ของพันธมิตรใดก็ได้: หากพวกเขาไม่ได้สร้าง DMG ใน phase นี้ พวกเขาสามารถเลือกที่จะมอบไพ่ให้คุณ 1 ใบ แล้วคุณสามารถเลือกที่จะใช้ไพ่ใน hand ทันที
+ช่วงท้าย Action Phase ของพันธมิตรใดก็ได้: หากพวกเขาไม่ได้สร้าง DMG ใน phase นี้ พวกเขาสามารถเลือกที่จะมอบไพ่ให้คุณ 1 ใบ แล้วคุณสามารถเลือกที่จะใช้ไพ่ในมือทันที
 
 > End of any ally's Action Phase: If they dealt no DMG this phase, they may give you 1 card, then, you may immediately use a hand card.
 
@@ -114,7 +114,7 @@ Discard Phase: เมื่อไพ่เข้าสู่ discard pile ให
 
 **Ambush Tactics** — ยุทธวิธีซุ่มโจมตี
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะวางไพ่ใน hand 1 ใบบน General Card ใบนี้เป็นไพ่ [Ambush] เมื่อผู้เล่นอื่นใช้ไพ่ คุณสามารถเลือกที่จะลบไพ่ [Ambush] 1 ใบที่มีชื่อเดียวกันเพื่อยกเลิกผลของไพ่นั้น
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะวางไพ่ในมือ 1 ใบบน General Card ใบนี้เป็นไพ่ [Ambush] เมื่อผู้เล่นอื่นใช้ไพ่ คุณสามารถเลือกที่จะลบไพ่ [Ambush] 1 ใบที่มีชื่อเดียวกันเพื่อยกเลิกผลของไพ่นั้น
 
 Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่า 2 ใบ ให้ลบไพ่ [Ambush] จนเหลือ 2 ใบ
 
@@ -122,10 +122,10 @@ Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่
 
 **Raise Warriors** — ระดมกองทัพ
 
-หลังจากที่คุณได้รับ DMG หากคุณมีไพ่ใน hand มากกว่าผู้สร้าง DMG คุณสามารถเลือกที่จะทิ้งไพ่ใน hand X ใบ (X = จำนวนไพ่ใน hand ของพวกเขา + 1) เพื่อสร้าง DMG 1 หน่วยให้พวกเขา; หากคุณมีไพ่ใน hand น้อยกว่าพวกเขา คุณสามารถเลือก:
+หลังจากที่คุณได้รับ DMG หากคุณมีไพ่ในมือมากกว่าผู้สร้าง DMG คุณสามารถเลือกที่จะทิ้งไพ่ในมือ X ใบ (X = จำนวนไพ่ในมือของพวกเขา + 1) เพื่อสร้าง DMG 1 หน่วยให้พวกเขา; หากคุณมีไพ่ในมือน้อยกว่าพวกเขา คุณสามารถเลือก:
 
-1. จั่ว (สูงสุด 5) จนมีไพ่ใน hand เท่ากับพวกเขา
-2. บังคับให้พวกเขาทิ้งไพ่ใน hand (สูงสุด 5) จนมีไพ่ใน hand เท่ากับคุณ
+1. จั่ว (สูงสุด 5) จนมีไพ่ในมือเท่ากับพวกเขา
+2. บังคับให้พวกเขาทิ้งไพ่ในมือ (สูงสุด 5) จนมีไพ่ในมือเท่ากับคุณ
 
 > After you take DMG, if you have more hand cards than the DMG dealer, you may discard X hand cards (X = Their # of hand cards + 1) to deal 1 DMG to them; if you have less hand cards than them, you may choose: 1) Draw (max. 5) until you have as many hand cards as them. 2) Force them to discard hand cards (max. 5) until they have as many hand cards as you.
 
@@ -137,13 +137,13 @@ Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่
 
 **Simple Virtues** — คุณธรรมอันเรียบง่าย
 
-ช่วงเริ่มต้น Draw Phase: หากคุณเป็นหนึ่งในผู้เล่นที่มีไพ่ใน hand น้อยที่สุด คุณสามารถเลือกที่จะสั่งให้พันธมิตรทั้งหมดจั่วไพ่คนละ 1 ใบ
+ช่วงเริ่มต้น Draw Phase: หากคุณเป็นหนึ่งในผู้เล่นที่มีไพ่ในมือน้อยที่สุด คุณสามารถเลือกที่จะสั่งให้พันธมิตรทั้งหมดจั่วไพ่คนละ 1 ใบ
 
 > Start of Draw Phase: If you're one of the players with the least hand cards, you may order all allies to draw 1 card each.
 
 **Risky Alliance** — พันธมิตรเสี่ยงภัย
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอีกคนที่มีไพ่ใน hand หากทำเช่นนั้น ให้ได้รับไพ่จาก hand ของพวกเขาได้สูงสุด X ใบ (X = HP ปัจจุบันของคุณ) แล้วมอบไพ่ใน hand จำนวนเท่ากันให้พวกเขา จากนั้น คุณสามารถเลือกที่จะสั่งให้พวกเขาได้รับทักษะ <Risky Alliance (Fleeting)> จนจบเทิร์นถัดไปของพวกเขา
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอีกคนที่มีไพ่ในมือหากทำเช่นนั้น ให้ได้รับไพ่จากมือของพวกเขาได้สูงสุด X ใบ (X = HP ปัจจุบันของคุณ) แล้วมอบไพ่ในมือจำนวนเท่ากันให้พวกเขา จากนั้น คุณสามารถเลือกที่จะสั่งให้พวกเขาได้รับทักษะ <Risky Alliance (Fleeting)> จนจบเทิร์นถัดไปของพวกเขา
 
 > Once per Action Phase: You may target another player with hand cards. If you do, obtain up to X cards from their hand (X = Your current HP), then give them the same # of hand cards. Then, you may order them to receive the skill <Risky Alliance (Fleeting)> until the end of their next turn.
 
@@ -159,7 +159,7 @@ Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่
 
 **Plan to Advance** — วางแผนรุกคืบ
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะมอบไพ่ใน hand 1 ใบให้ผู้เล่นที่ได้รับ DMG ในเทิร์นนี้เพื่อให้พวกเขาปฏิบัติ [Military Order] แล้วขอให้พวกเขาทำตาม หากพวกเขาทำ จั่วไพ่ 1 ใบ มิฉะนั้น คุณจั่วจนมีไพ่ใน hand เท่ากับผู้เล่นที่มีไพ่ใน hand มากที่สุด
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะมอบไพ่ในมือ 1 ใบให้ผู้เล่นที่ได้รับ DMG ในเทิร์นนี้เพื่อให้พวกเขาปฏิบัติ [Military Order] แล้วขอให้พวกเขาทำตาม หากพวกเขาทำ จั่วไพ่ 1 ใบ มิฉะนั้น คุณจั่วจนมีไพ่ในมือเท่ากับผู้เล่นที่มีไพ่ในมือมากที่สุด
 
 > Once per Action Phase: You may give 1 hand card to a player who took DMG this turn to execute a [Military Order], then request them to follow it. If they do, draw 1 card. Else, you draw until you have as many hand cards as the player with the most hand cards.
 
@@ -179,14 +179,14 @@ Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่
 
 หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่น แล้วเลือก:
 
-1. สั่งให้พวกเขาจั่วไพ่ 1 ใบ แล้วทิ้งไพ่ใน hand จำนวนเท่ากับครึ่งหนึ่งของจำนวนไพ่ใน hand ของพวกเขา (ปัดลง สูงสุด 5)
-2. สั่งให้พวกเขาทิ้งไพ่ 1 ใบ แล้วจั่วไพ่จำนวนเท่ากับครึ่งหนึ่งของจำนวนไพ่ใน hand ของพวกเขา (ปัดลง สูงสุด 5)
+1. สั่งให้พวกเขาจั่วไพ่ 1 ใบ แล้วทิ้งไพ่ในมือจำนวนเท่ากับครึ่งหนึ่งของจำนวนไพ่ในมือของพวกเขา (ปัดลง สูงสุด 5)
+2. สั่งให้พวกเขาทิ้งไพ่ 1 ใบ แล้วจั่วไพ่จำนวนเท่ากับครึ่งหนึ่งของจำนวนไพ่ในมือของพวกเขา (ปัดลง สูงสุด 5)
 
 > Once per Action Phase: You may target a player, then choose: 1) Order them to draw 1 card, then discard hand cards equal to half the # of cards in their hand (rounded down, max. 5). 2) Order them to discard 1 card, then draw cards equal to half the # of cards in their hand (rounded down, max. 5).
 
 **Changing Times** — ยุคสมัยที่เปลี่ยนแปลง
 
-สองครั้งต่อเทิร์นของผู้เล่นใดก็ได้: หลังจากที่เลือกผู้เล่นอื่นเป็นเป้าหมายของ [Strike] หรือ Scroll Card หากไพ่นี้เป็นไพ่ใบที่ X ที่คุณใช้ในเทิร์นนี้ คุณสามารถเลือกที่จะสร้าง DMG 1 หน่วยให้หนึ่งในเป้าหมายของไพ่นี้ (X = จำนวนไพ่ใน hand ของคุณ)
+สองครั้งต่อเทิร์นของผู้เล่นใดก็ได้: หลังจากที่เลือกผู้เล่นอื่นเป็นเป้าหมายของ [Strike] หรือ Scroll Card หากไพ่นี้เป็นไพ่ใบที่ X ที่คุณใช้ในเทิร์นนี้ คุณสามารถเลือกที่จะสร้าง DMG 1 หน่วยให้หนึ่งในเป้าหมายของไพ่นี้ (X = จำนวนไพ่ในมือของคุณ)
 
 > Twice per any player's turn: After choosing other player(s) as target(s) for a [Strike] or a scroll card, if this card is the Xth card you've used this turn, you may deal 1 DMG to 1 of this card's target(s). (X = The # of cards in your hand).
 
@@ -200,14 +200,14 @@ Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่
 
 หนึ่งครั้งต่อเทิร์นของผู้เล่นใดก็ได้: หลังจากที่คุณกลายเป็นเป้าหมายของไพ่สีดำที่ศัตรูใช้ คุณสามารถเลือกที่จะเสีย HP 1 หน่วย แล้วเลือก:
 
-1. บังคับให้ผู้ใช้ทิ้งไพ่ใน hand X ใบ (X = HP สูงสุดของพวกเขา)
+1. บังคับให้ผู้ใช้ทิ้งไพ่ในมือ X ใบ (X = HP สูงสุดของพวกเขา)
 2. บังคับให้พวกเขาเสีย HP จนกว่า HP ของพวกเขาจะเท่ากับของคุณ
 
 > Once per any player's turn: After you become a target of a black card used by an enemy, you may lose 1 HP, then choose: 1) Force the user to discard X hand cards. (X = Their max HP) 2) Force them to lose HP until their HP is equal to yours.
 
 **Rebuttal** — การโต้แย้ง
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่น สั่งให้พวกเขาจั่วจนมีไพ่ใน hand เท่ากับ HP สูงสุดของพวกเขา พวกเขาไม่สามารถใช้/เล่นไพ่ใน hand ในเทิร์นนี้ จากนั้น คุณสามารถเลือกที่จะสั่งให้พวกเขาได้รับทักษะ <Rebuttal (Fleeting)> จนจบเทิร์นถัดไปของพวกเขา
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่น สั่งให้พวกเขาจั่วจนมีไพ่ในมือเท่ากับ HP สูงสุดของพวกเขา พวกเขาไม่สามารถใช้/เล่นไพ่ในมือในเทิร์นนี้ จากนั้น คุณสามารถเลือกที่จะสั่งให้พวกเขาได้รับทักษะ <Rebuttal (Fleeting)> จนจบเทิร์นถัดไปของพวกเขา
 
 > Once per Action Phase: You may target a player, order them to draw until they have as many hand cards as their max HP, they cannot use/play hand cards this turn. Then, you may order them to gain the skill <Rebuttal (Fleeting)> till the end of their next turn.
 
@@ -223,7 +223,7 @@ Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่
 
 **Hoarder of Oddities** — ผู้สะสมของประหลาด
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ใน hand ทั้งหมดของคุณ หากมีไพ่สีต่างกันอยู่ในไพ่ที่เปิดเผย ให้เลือกสีหนึ่ง แล้วทิ้งไพ่ใน hand ทั้งหมดของสีนั้น หากทำเช่นนั้น เล็งผู้เล่นอื่นได้ตามจำนวนไพ่ที่ถูกทิ้งด้วยวิธีนี้ แล้วรับไพ่ของเป้าหมายแต่ละคน 1 ใบ หากทำเช่นนั้น เปิดเผยไพ่ทั้งหมดที่ได้รับด้วยวิธีนี้ แล้ววางไพ่ Equipment ทั้งหมดที่เปิดเผยบน General Card ใบนี้เป็นไพ่ [Curio] คุณสามารถใช้/เล่นไพ่ [Curio] ราวกับว่าเป็นไพ่ใน hand
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือทั้งหมดของคุณ หากมีไพ่สีต่างกันอยู่ในไพ่ที่เปิดเผย ให้เลือกสีหนึ่ง แล้วทิ้งไพ่ในมือทั้งหมดของสีนั้น หากทำเช่นนั้น เล็งผู้เล่นอื่นได้ตามจำนวนไพ่ที่ถูกทิ้งด้วยวิธีนี้ แล้วรับไพ่ของเป้าหมายแต่ละคน 1 ใบ หากทำเช่นนั้น เปิดเผยไพ่ทั้งหมดที่ได้รับด้วยวิธีนี้ แล้ววางไพ่ Equipment ทั้งหมดที่เปิดเผยบน General Card ใบนี้เป็นไพ่ [Curio] คุณสามารถใช้/เล่นไพ่ [Curio] ราวกับว่าเป็นไพ่ในมือ
 
 > Once per Action Phase: You may reveal all of your hand cards. If there's cards of different colors amongst the cards revealed, choose a color, then discard all hand cards of that color. If you do, target other players up to the # of cards discarded this way, then obtain 1 of each target's cards. If you do, reveal all cards obtained this way, then, place all equipment cards revealed on this hero as [Curio] cards. You may use/play [Curio] cards as if they're hand cards.
 
@@ -271,7 +271,7 @@ Commander Skill หลังจากที่พันธมิตรอีก�
 
 **Righteous Words** — คำพูดอันชอบธรรม
 
-End Phase: คุณสามารถเลือกดอกไพ่หนึ่งดอกและเล็งผู้เล่นที่มีไพ่ใน hand ทิ้งไพ่ใน hand ของพวกเขา 1 ใบ หากดอกที่เลือกต่างจากดอกของไพ่ที่ถูกทิ้ง คุณทิ้งไพ่ 1 ใบ มิฉะนั้น คุณเปิดใช้งานผลหนึ่งอย่างตามดอกที่เลือก: โพแดง: ฟื้นฟู HP 1 หน่วย ดอกจิก: เป้าหมายมอบไพ่ให้คุณ 1 ใบ ข้าวหลามตัด: จั่วไพ่ 1 ใบ แล้วปลด chain ตัวเอง โพดำ: เป้าหมายเสีย HP 1 หน่วย
+End Phase: คุณสามารถเลือกดอกไพ่หนึ่งดอกและเล็งผู้เล่นที่มีไพ่ในมือทิ้งไพ่ในมือของพวกเขา 1 ใบ หากดอกที่เลือกต่างจากดอกของไพ่ที่ถูกทิ้ง คุณทิ้งไพ่ 1 ใบ มิฉะนั้น คุณเปิดใช้งานผลหนึ่งอย่างตามดอกที่เลือก: โพแดง: ฟื้นฟู HP 1 หน่วย ดอกจิก: เป้าหมายมอบไพ่ให้คุณ 1 ใบ ข้าวหลามตัด: จั่วไพ่ 1 ใบ แล้วปลด chain ตัวเอง โพดำ: เป้าหมายเสีย HP 1 หน่วย
 
 > End Phase: You may choose a suit and target a player with hand card(s), discard 1 of their hand cards. If the chosen suit is different from the discarded card's suit, you discard 1 card. Else, you activate one of these effects based on the chosen suit: ♥: Heal 1 HP. ♣: The target gives you 1 card. ♦: Draw 1 card, then unchain yourself. ♠: The target loses 1 HP.
 
@@ -291,7 +291,7 @@ End Phase: คุณสามารถเลือกดอกไพ่หนึ
 
 หลังจากที่ผู้เล่นอีกคนใช้ [Strike] สีดำหรือ Scroll Card มาตรฐานเป็นครั้งแรกใน Action Phase ของพวกเขา หากไพ่นั้นเล็งผู้เล่นเพียง 1 คน:
 
-- หากพวกเขามีไพ่ใน hand น้อยกว่า HP ปัจจุบันของพวกเขา คุณสามารถเลือกที่จะสั่งให้พวกเขาจั่วจนมีไพ่ใน hand เท่ากับ HP สูงสุดของพวกเขา พวกเขาไม่สามารถใช้ไพ่ใน hand ได้ในช่วงที่เหลือของเทิร์นนี้
+- หากพวกเขามีไพ่ในมือน้อยกว่า HP ปัจจุบันของพวกเขา คุณสามารถเลือกที่จะสั่งให้พวกเขาจั่วจนมีไพ่ในมือเท่ากับ HP สูงสุดของพวกเขา พวกเขาไม่สามารถใช้ไพ่ในมือได้ในช่วงที่เหลือของเทิร์นนี้
 - หากทั้งคุณและพวกเขาไม่มี General Card ซ่อนอยู่ คุณสามารถเลือกที่จะคว่ำ General Card หนึ่งใบของผู้เล่นแต่ละคน General Card เหล่านี้ไม่สามารถถูกเปิดเผยในเทิร์นนี้
 
 > After another player uses a black [Strike] or standard scroll card for the first time in their Action Phase, if that card targeted only 1 player: - If they have less hand cards than their current HP, you may order them to draw until they have as many hand cards as their max HP. They cannot use hand cards for the rest of this turn. - If both you and them have no hidden heroes, you may flip 1 hero of each player face-down. These heroes cannot be revealed this turn.
@@ -316,13 +316,13 @@ Preparation Phase ของผู้เล่นอีกคน: คุณสา
 
 **Faux Honesty** — ความซื่อสัตย์ลวงๆ
 
-หลังจากที่ไพ่ใน hand ของคุณย้ายไปยัง hand ของผู้เล่นอีกคน หากคุณมีไพ่ใน hand น้อยกว่า HP ปัจจุบันของคุณ คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ
+หลังจากที่ไพ่ในมือของคุณย้ายไปยัง มือของผู้เล่นอีกคน หากคุณมีไพ่ในมือน้อยกว่า HP ปัจจุบันของคุณ คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ
 
 > After your hand card(s) move to another player's hand, if you have less hand cards than your current HP, you may draw 1 card.
 
 **Steal The Letter** — ขโมยจดหมาย
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกดอกไพ่หนึ่งดอก แล้วเล็งผู้เล่นอีกคนที่มีไพ่ใน hand รับไพ่ใน hand ของพวกเขา 1 ใบและเปิดเผยมัน หากดอกของมันเหมือนดอกที่คุณเลือก สร้าง DMG 1 หน่วยให้พวกเขา แล้วเพิ่มจำนวนการใช้ของทักษะนี้ขึ้น 1 ในช่วงนี้ มิฉะนั้น มอบไพ่ใน hand 1 ใบที่มีดอกต่างจากไพ่ที่คุณได้รับให้พวกเขา หากคุณทำไม่ได้ ให้เปิดเผยไพ่ใน hand ทั้งหมดของคุณ
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกดอกไพ่หนึ่งดอก แล้วเล็งผู้เล่นอีกคนที่มีไพ่ในมือรับไพ่ในมือของพวกเขา 1 ใบและเปิดเผยมัน หากดอกของมันเหมือนดอกที่คุณเลือก สร้าง DMG 1 หน่วยให้พวกเขา แล้วเพิ่มจำนวนการใช้ของทักษะนี้ขึ้น 1 ในช่วงนี้ มิฉะนั้น มอบไพ่ในมือ 1 ใบที่มีดอกต่างจากไพ่ที่คุณได้รับให้พวกเขา หากคุณทำไม่ได้ ให้เปิดเผยไพ่ในมือทั้งหมดของคุณ
 
 > Once per Action Phase: You may choose a suit, then target another player with hand card(s), obtain 1 of their hand cards and reveal it. If its suit is the same as your chosen suit, deal 1 DMG to them, then increase this skill's use limit by 1 this phase. Else, give them 1 hand card with a different suit than the card you obtained, if you can't, reveal all of your hand cards.
 
@@ -358,7 +358,7 @@ Limited Skill นอกเทิร์นของคุณ เมื่อค�
 
 **Prepare For Hardship** — เตรียมพร้อมรับความลำบาก
 
-Draw Phase: หากไม่มีไพ่ [Rations] บน General Card ใบนี้ คุณสามารถเลือกที่จะจั่วไพ่เพิ่มอีก 2 ใบ หากทำเช่นนั้น คุณไม่สามารถใช้ [Strike] ได้ในเทิร์นนี้ จากนั้น เมื่อจบ Draw Phase นี้ ให้วางไพ่ใน hand 1 หรือ 2 ใบบน General Card ใบนี้เป็นไพ่ [Rations]
+Draw Phase: หากไม่มีไพ่ [Rations] บน General Card ใบนี้ คุณสามารถเลือกที่จะจั่วไพ่เพิ่มอีก 2 ใบ หากทำเช่นนั้น คุณไม่สามารถใช้ [Strike] ได้ในเทิร์นนี้ จากนั้น เมื่อจบ Draw Phase นี้ ให้วางไพ่ในมือ 1 หรือ 2 ใบบน General Card ใบนี้เป็นไพ่ [Rations]
 
 > Draw Phase: If there's no [Rations] cards on this hero, you may draw 2 additional cards. If you do, you cannot use [Strike] this turn. Then, at the end of this Draw Phase, place 1 or 2 hand cards on this hero as [Rations] cards.
 
@@ -418,7 +418,7 @@ End Phase: ในเทิร์นนี้ หากคุณได้ใช�
 
 **Warrior Maiden** — หญิงสาวนักรบ
 
-ช่วงเริ่มต้น Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ใน hand ทั้งหมดเพื่อเปิดใช้งานผลต่อไปนี้ตามจำนวนประเภทไพ่ที่เปิดเผย:
+ช่วงเริ่มต้น Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือทั้งหมดเพื่อเปิดใช้งานผลต่อไปนี้ตามจำนวนประเภทไพ่ที่เปิดเผย:
 
 - 1+: ได้รับ [Strike] จาก discard pile
 - 2+: ใน Action Phase นี้ ไพ่ที่คุณใช้มีระยะไม่จำกัด
@@ -434,7 +434,7 @@ End Phase: ในเทิร์นนี้ หากคุณได้ใช�
 
 **Deific Might** — พลังอันศักดิ์สิทธิ์ · Commander Skill / Enforced Skill
 
-Commander Skill / Enforced Skill ได้รับขนาด hand สูงสุดเพิ่ม 2 ใบ Draw Phase: หากคุณเป็นหนึ่งในผู้เล่นที่มี HP สูงสุด จั่วไพ่เพิ่ม 2 ใบ
+Commander Skill / Enforced Skill ได้รับจำนวนไพ่ในมือสูงสุดเพิ่ม 2 ใบ Draw Phase: หากคุณเป็นหนึ่งในผู้เล่นที่มี HP สูงสุด จั่วไพ่เพิ่ม 2 ใบ
 
 > Commander Skill / Enforced Skill Gain 2 max hand size. Draw Phase: If you're one of the players with the highest HP, draw 2 additional cards.
 
@@ -459,7 +459,7 @@ Commander Skill / Enforced Skill ได้รับขนาด hand สูง�
 
 จนกว่า General Card ใบนี้จะถูกคว่ำหรือลบออก:
 
-- หลังจากที่เป้าหมายสร้าง DMG 1 หน่วย คุณจั่วไพ่ 1 ใบ หลังจากที่พวกเขาได้รับ DMG 1 หน่วย คุณทิ้งไพ่ใน hand สุ่ม 1 ใบ
+- หลังจากที่เป้าหมายสร้าง DMG 1 หน่วย คุณจั่วไพ่ 1 ใบ หลังจากที่พวกเขาได้รับ DMG 1 หน่วย คุณทิ้งไพ่ในมือสุ่ม 1 ใบ
 - Discard Phase: หลังจากที่คุณทิ้งไพ่ในช่วงนี้ สั่งให้พวกเขาได้รับไพ่เหล่านั้น
 - เมื่อพวกเขาตาย หากคุณไม่มี General Card ซ่อนอยู่ ให้คว่ำ General Card ใบนี้
 
@@ -473,7 +473,7 @@ Commander Skill / Enforced Skill ได้รับขนาด hand สูง�
 
 **Foster Alliance** — พันธมิตรอุปถัมภ์
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ใน hand โพดำใดก็ได้ เป็น [Alliance] หรือ [Cooperation]
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ในมือโพดำใดก็ได้ เป็น [Alliance] หรือ [Cooperation]
 
 > Once per Action Phase: You may use any ♠ hand card as [Alliance] or [Cooperation].
 
@@ -530,7 +530,7 @@ Enforced Skill Preparation Phase: หากมีไพ่ [Letter] บน Gener
 
 **Precarious Predicament** — สถานการณ์อันตราย
 
-หลังจากที่ผู้เล่นกลายเป็นเป้าหมายเพียงคนเดียวของไพ่ หากคุณเป็นผู้ใช้หรือเป้าหมาย และผู้ใช้มีไพ่ใน hand มากกว่าเป้าหมาย ผู้ใช้สามารถเลือกที่จะสั่งให้คุณทิ้งไพ่ของผู้เล่นทั้งสองคนคนละ 1 ใบ หากพวกเขาทำเช่นนั้น ให้เพิ่ม DMG ที่ไพ่ที่กำลังใช้นั้นจะสร้างขึ้น 1 หน่วย
+หลังจากที่ผู้เล่นกลายเป็นเป้าหมายเพียงคนเดียวของไพ่ หากคุณเป็นผู้ใช้หรือเป้าหมาย และผู้ใช้มีไพ่ในมือมากกว่าเป้าหมาย ผู้ใช้สามารถเลือกที่จะสั่งให้คุณทิ้งไพ่ของผู้เล่นทั้งสองคนคนละ 1 ใบ หากพวกเขาทำเช่นนั้น ให้เพิ่ม DMG ที่ไพ่ที่กำลังใช้นั้นจะสร้างขึ้น 1 หน่วย
 
 > After a player becomes the sole target of a card: If you're either the user or the target, and the user has more hand cards than the target, the user may order you to discard 1 of both players' cards. If they do, increase the DMG the card being used would deal by 1.
 
@@ -544,13 +544,13 @@ Enforced Skill Preparation Phase: หากมีไพ่ [Letter] บน Gener
 
 Enforced Skill ระหว่างเทิร์นของคุณ: ไพ่ที่คุณใช้มีระยะไม่จำกัดและไม่จำกัดการใช้
 
-ช่วงเริ่มต้น Discard Phase: หากคุณได้ใช้ไพ่ในเทิร์นนี้แต่ไม่ได้สร้าง DMG ใดๆ ให้ลดขนาด hand สูงสุดของคุณลง 1; หากคุณไม่ได้ใช้ไพ่ในเทิร์นนี้ ให้เพิ่มขนาด hand สูงสุดของคุณขึ้น 1
+ช่วงเริ่มต้น Discard Phase: หากคุณได้ใช้ไพ่ในเทิร์นนี้แต่ไม่ได้สร้าง DMG ใดๆ ให้ลดจำนวนไพ่ในมือสูงสุดของคุณลง 1; หากคุณไม่ได้ใช้ไพ่ในเทิร์นนี้ ให้เพิ่มจำนวนไพ่ในมือสูงสุดของคุณขึ้น 1
 
 > Enforced Skill During your turn, cards you use have unlimited range and ignores use limit. / Start of Discard Phase: If you have used cards this turn but didn't deal any DMG, reduce your max hand size by 1; if you haven't used cards this turn, increase your max hand size by 1.
 
 **Sharp Tongue** — ลิ้นคม
 
-หลังจากที่คุณกลายเป็นเป้าหมายเพียงคนเดียวของไพ่ที่ผู้เล่นอื่นใช้ หากไม่มีใครอยู่ใน Death's Door คุณสามารถเลือกที่จะทิ้งไพ่ใน hand ทั้งหมด (ขั้นต่ำ 1 ใบ) เพื่อเลือก:
+หลังจากที่คุณกลายเป็นเป้าหมายเพียงคนเดียวของไพ่ที่ผู้เล่นอื่นใช้ หากไม่มีใครอยู่ใน Death's Door คุณสามารถเลือกที่จะทิ้งไพ่ในมือทั้งหมด (ขั้นต่ำ 1 ใบ) เพื่อเลือก:
 
 1. ทิ้งไพ่ของผู้ใช้จำนวนเท่ากับจำนวนไพ่ที่คุณทิ้งด้วยวิธีนี้
 2. สร้าง DMG 1 หน่วยให้ผู้ใช้
@@ -635,7 +635,7 @@ Deputy Skill ช่วงเริ่มต้นเทิร์น: คุณ�
 
 **Hidden Education** — การศึกษาลับ · Commander Skill
 
-Commander Skill ช่วงท้าย End Phase ของผู้เล่นใดก็ได้: ระหว่าง hand, Equipment Zone และ Judgement Zone ของคุณ สำหรับแต่ละ zone ที่สูญเสียไพ่ทั้งหมดในนั้นอย่างน้อยหนึ่งครั้งในเทิร์นนี้ คุณสามารถเลือกที่จะได้รับไพ่ 1 ใบที่เข้าสู่ discard pile ในเทิร์นนี้ ยกเว้น [Puppet Emperor]
+Commander Skill ช่วงท้าย End Phase ของผู้เล่นใดก็ได้: ระหว่าง มือ, Equipment Zone และ Judgement Zone ของคุณ สำหรับแต่ละ zone ที่สูญเสียไพ่ทั้งหมดในนั้นอย่างน้อยหนึ่งครั้งในเทิร์นนี้ คุณสามารถเลือกที่จะได้รับไพ่ 1 ใบที่เข้าสู่ discard pile ในเทิร์นนี้ ยกเว้น [Puppet Emperor]
 
 > Commander Skill Any player's End Phase: Between your hand, equipment zone & judgement zone, for each zone that have lost all cards in it at least once this turn, you may obtain 1 card that entered the discard pile this turn, except for [Puppet Emperor].
 
@@ -693,7 +693,7 @@ Enforced Skill Scroll Card ที่คุณไม่ได้แปลงม�
 
 **Transparent** — โปร่งใส
 
-หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะเปิดเผยไพ่ใน hand แล้วสลับไพ่ใน hand กับผู้เล่นอีกคนที่ไม่มีไพ่ใน hand มากกว่าคุณ
+หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือแล้วสลับไพ่ในมือกับผู้เล่นอีกคนที่ไม่มีไพ่ในมือมากกว่าคุณ
 
 > After you take DMG, you may reveal your hand, then swap hand cards with another player who doesn't have more hand cards than you.
 
@@ -707,7 +707,7 @@ Enforced Skill Scroll Card ที่คุณไม่ได้แปลงม�
 
 ช่วงท้าย End Phase ของเทิร์นผู้เล่นใดก็ได้: หากจำนวนไพ่ทั้งหมดที่พวกเขาทิ้งจากผู้เล่นในเทิร์นนี้สูงกว่า HP ปัจจุบันของคุณ:
 
-- หากเป็นเทิร์นของคุณ คุณสามารถเลือกที่จะสั่งให้พันธมิตรจั่วจนมีไพ่ใน hand เท่ากับ HP สูงสุดของพวกเขา
+- หากเป็นเทิร์นของคุณ คุณสามารถเลือกที่จะสั่งให้พันธมิตรจั่วจนมีไพ่ในมือเท่ากับ HP สูงสุดของพวกเขา
 - หากเป็นเทิร์นของผู้เล่นอื่น พวกเขาสามารถเลือกที่จะทิ้งไพ่ของคุณ 1 ใบหรือสั่งให้คุณฟื้นฟู HP 1 หน่วย
 
 > End Phase of any player's turn: If the total # of cards they've discarded from players this turn is higher than your current HP: - If this is your turn, you may order an ally to draw until they have as many hand cards as their max HP. - If this is another player's turn, they may choose to discard 1 of your cards or order you to heal 1 HP.
@@ -746,7 +746,7 @@ Preparation Phase: หากมีไพ่ [Carcass] บน General Card ใบ
 
 **Retaliating Slash** — ฟันตอบโต้
 
-ก่อนจบเทิร์นของผู้เล่นใดก็ได้: ในเทิร์นนี้ หากคุณได้ป้องกัน DMG ของ [Strike] ด้วย [Dodge] หรือเสียไพ่ใน hand ใบสุดท้าย คุณสามารถเลือก:
+ก่อนจบเทิร์นของผู้เล่นใดก็ได้: ในเทิร์นนี้ หากคุณได้ป้องกัน DMG ของ [Strike] ด้วย [Dodge] หรือเสียไพ่ในมือใบสุดท้าย คุณสามารถเลือก:
 
 1. บังคับให้ผู้เล่นปัจจุบันมอบไพ่ให้คุณ 1 ใบ
 2. คุณจะถูกถือว่าเป็นการใช้ [Strike] ที่เล็งผู้เล่นปัจจุบัน โดยไม่สนระยะ หากทำเช่นนั้น ให้ลบล้างผลของไพ่ Equipment ทั้งหมดของเป้าหมายจนกว่า [Strike] นี้จะสรุปผล
@@ -764,8 +764,8 @@ Preparation Phase: หากมีไพ่ [Carcass] บน General Card ใบ
 Enforced Skill เปิดใช้งานผลต่อไปนี้ตามจำนวนฝ่ายที่มีผู้เล่นบาดเจ็บในเกม:
 
 - 1+: คุณมีทักษะ <Reverent Aura> (ลิเตียน)
-- 2+: หลังจากที่คุณได้รับ DMG ระหว่างคุณกับผู้สร้าง DMG ผู้เล่นที่มีไพ่ใน hand น้อยกว่าจั่วไพ่ 1 ใบ
-- 3+: ช่วงเริ่มต้น Discard Phase: ได้รับขนาด hand สูงสุด 4 ใบในเทิร์นนี้
+- 2+: หลังจากที่คุณได้รับ DMG ระหว่างคุณกับผู้สร้าง DMG ผู้เล่นที่มีไพ่ในมือน้อยกว่าจั่วไพ่ 1 ใบ
+- 3+: ช่วงเริ่มต้น Discard Phase: ได้รับจำนวนไพ่ในมือสูงสุด 4 ใบในเทิร์นนี้
 - 4+: เมื่อไพ่ใน Equipment Zone ของคุณออก ให้จั่วไพ่ 1 ใบ
 
 > Enforced Skill Activate the following effect(s) based on the # of faction(s) with wounded players in play: - 1+: You have the skill <Reverent Aura> (Li Dian). - 2+: After you take DMG, between you and the DMG dealer, the player with less hand cards draws 1 card. - 3+: Start of Discard Phase: Gain 4 max hand size this turn. - 4+: When card(s) leave your equipment zone, draw 1 card.
@@ -789,7 +789,7 @@ Enforced Skill เปิดใช้งานผลต่อไปนี้ต�
 
 **Stash Up** — สะสมไว้ · Deputy Skill
 
-Deputy Skill เมื่อคุณได้รับไพ่ในช่วงนอกเทิร์นของคุณ คุณสามารถเลือกที่จะเก็บไพ่เหล่านี้เปิดเผยไว้ใน hand เป็นไพ่ [Gold]
+Deputy Skill เมื่อคุณได้รับไพ่ในช่วงนอกเทิร์นของคุณ คุณสามารถเลือกที่จะเก็บไพ่เหล่านี้เปิดเผยไว้ในมือเป็นไพ่ [Gold]
 
 ช่วงเริ่มต้น Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ [Gold] จำนวนเท่าใดก็ได้เพื่อสั่งให้ผู้เล่นที่บาดเจ็บที่มี HP ไม่สูงกว่าจำนวนไพ่ [Gold] ที่ทิ้ง ฟื้นฟู HP 1 หน่วย
 
@@ -873,8 +873,8 @@ Action Phase: คุณสามารถเลือกที่จะมอบ
 ช่วงเริ่มต้น Action Phase ของผู้เล่นอีกคน: หากผู้เล่นปัจจุบันมีโทเค็น [Berserk] พวกเขาลบมัน แล้วสุ่มเปิดใช้งานผล 1 อย่างต่อไปนี้:
 
 1. พวกเขาได้รับ DMG 1 หน่วยจากคุณ และไม่สามารถเลือกคุณเป็นเป้าหมายของ [Strike] ในเทิร์นนี้
-2. พวกเขาเสีย HP 1 หน่วย และลดขนาด hand สูงสุดของพวกเขาลง 1 ในเทิร์นนี้
-3. คุณสุ่มรับไพ่จาก hand และ Equipment Zone ของพวกเขาอย่างละ 1 ใบ
+2. พวกเขาเสีย HP 1 หน่วย และลดจำนวนไพ่ในมือสูงสุดของพวกเขาลง 1 ในเทิร์นนี้
+3. คุณสุ่มรับไพ่จากมือและ Equipment Zone ของพวกเขาอย่างละ 1 ใบ
 
 > The first time this hero is revealed, gain 3 [Berserk] tokens. / Action Phase: You may give 1 [Berserk] token to an enemy without a [Berserk] token. Once per player per turn: When you deal DMG to another player with a [Berserk] token, increase the DMG dealt by 1. / Start of another player's Action Phase: If the current player has a [Berserk] token, they remove it, then randomly activate 1 of the following effects: 1) They take 1 DMG from you, and cannot choose you as a target for [Strike] this turn. 2) They lose 1 HP, and reduce their max hand size by 1 this turn. 3) You randomly obtain 1 card each from their hand and equipment zone.
 
@@ -919,7 +919,7 @@ Enforced Skill หลังจากที่คุณได้รับ DMG ห
 หนึ่งครั้งต่อเทิร์นของผู้เล่นใดก็ได้: เมื่อพันธมิตรสร้าง DMG ให้ผู้เล่นที่ไม่ใช่ตัวเอง คุณสามารถเลือกที่จะเพิ่ม DMG เป็นสองเท่า หากทำเช่นนั้น หากผู้เล่นที่ได้รับ DMG:
 
 - ไม่มี General Card ซ่อนอยู่: เสีย HP 1 หน่วยและสูญเสียทักษะนี้
-- มี General Card ซ่อนอยู่ 1 ใบ: ทิ้งไพ่ใน hand 2 ใบ
+- มี General Card ซ่อนอยู่ 1 ใบ: ทิ้งไพ่ในมือ 2 ใบ
 
 > Once per any player's turn: When an ally deals DMG to a player other than themselves, you may double the DMG dealt. If you do, if the player who took DMG: - Has no hidden heroes: Lose 1 HP and lose this skill. - Has 1 hidden hero: Discard 2 hand cards.
 
@@ -969,7 +969,7 @@ X ครั้งต่อเทิร์นของผู้เล่นใด
 
 **Clean Slash** — ฟันสะอาด
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งศัตรู เมื่อจบเทิร์นถัดไปของพวกเขา หากพวกเขามีไพ่ใน hand น้อยกว่าคุณ สร้าง DMG 1 หน่วยให้พวกเขา แล้วรับไพ่ใน hand ของพวกเขา 1 ใบ หากพวกเขามีไพ่ใน hand มากกว่าคุณ จั่วจนมีไพ่ใน hand เท่ากับพวกเขา
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งศัตรู เมื่อจบเทิร์นถัดไปของพวกเขา หากพวกเขามีไพ่ในมือน้อยกว่าคุณ สร้าง DMG 1 หน่วยให้พวกเขา แล้วรับไพ่ในมือของพวกเขา 1 ใบ หากพวกเขามีไพ่ในมือมากกว่าคุณ จั่วจนมีไพ่ในมือเท่ากับพวกเขา
 
 > Once per Action Phase: You may target an enemy. At the end of their next turn, if they have less hand cards than you, deal 1 DMG to them, then obtain 1 of their hand cards, if they have more hand cards than you, draw until you have as many hand cards as them.
 
@@ -990,7 +990,7 @@ X ครั้งต่อเทิร์นของผู้เล่นใด
 จบเทิร์น: คุณสามารถเลือกที่จะเล็งผู้เล่นได้สูงสุด 2 คน แล้วมอบโทเค็น [Pursuit] คนละประเภทให้แต่ละคน ("Damage" หรือ "Discard") โดยซ่อนประเภทโทเค็น หลังจากที่ผู้เล่นที่มีโทเค็น [Pursuit] ได้รับ DMG พวกเขาเปิดเผยและลบโทเค็นนั้น หากโทเค็นที่ถูกลบเป็น:
 
 - "Damage": พวกเขาสร้าง DMG 1 หน่วยให้ผู้ที่ทำให้เกิด DMG
-- "Discard": ผู้ที่ทำให้เกิด DMG ทิ้งไพ่ใน hand 2 ใบ
+- "Discard": ผู้ที่ทำให้เกิด DMG ทิ้งไพ่ในมือ 2 ใบ
 
 ช่วงเริ่มต้นเทิร์น: ลบโทเค็น [Pursuit] ทั้งหมดในเกม
 
@@ -1006,8 +1006,8 @@ X ครั้งต่อเทิร์นของผู้เล่นใด
 
 หนึ่งครั้งต่อเทิร์นของผู้เล่นใดก็ได้: หลังจากที่พันธมิตรเสียไพ่ในช่วงนอกเทิร์นของพวกเขา นอกเหนือจากการใช้/เล่นมัน คุณสามารถเลือก:
 
-1. มอบไพ่ใน hand 1 ใบให้พวกเขา
-2. บังคับให้ผู้เล่นปัจจุบันทิ้งไพ่ใน hand 1 ใบ
+1. มอบไพ่ในมือ 1 ใบให้พวกเขา
+2. บังคับให้ผู้เล่นปัจจุบันทิ้งไพ่ในมือ 1 ใบ
 
 จากนั้น หากจำนวนโทเค็น [Yin-Yang Fish] ที่คุณมีต่ำกว่า HP สูงสุดของคุณ ให้ได้รับโทเค็น [Yin-Yang Fish] 1 อัน
 
@@ -1051,7 +1051,7 @@ X ครั้งต่อเทิร์นของผู้เล่นใด
 
 หนึ่งครั้งต่อ Action Phase ของพันธมิตรใดก็ได้: เมื่อพวกเขาเล็งผู้เล่นที่ไม่ใช่ตัวเองเป็นเป้าหมายเพียงคนเดียวของไพ่ คุณสามารถเลือกที่จะลบผู้เล่นคนนั้นออกจากเป้าหมาย แล้วผู้เล่นปัจจุบันเลือก:
 
-1. จั่วจนมีไพ่ใน hand X ใบ (X = HP ปัจจุบันของพวกเขา) ในช่วงที่เหลือของ phase นี้ ไพ่ที่พวกเขาใช้ไม่สามารถเล็งผู้เล่นอื่นนอกจากตัวเองได้
+1. จั่วจนมีไพ่ในมือ X ใบ (X = HP ปัจจุบันของพวกเขา) ในช่วงที่เหลือของ phase นี้ ไพ่ที่พวกเขาใช้ไม่สามารถเล็งผู้เล่นอื่นนอกจากตัวเองได้
 2. หากไม่มีใครอยู่ใน Death's Door เป้าหมายเริ่มต้นจะถูกถือว่าเป็นการใช้ [Duel] ที่เล็งผู้เล่นปัจจุบัน ให้เพิ่ม DMG ของ [Duel] นี้ขึ้น 1 หน่วย
 
 > Once per any ally's Action Phase: When they target a player other than themselves as the sole target of a card, you may remove that player as a target, then the current player chooses: 1) Draw until they have X hand cards (X = Their current HP). For the rest of this phase, cards they use cannot target players other than themselves. 2) If no one's at death's door, the initial target is treated as using a [Duel] targeting the current player. Increase the DMG of this [Duel] by 1.
@@ -1064,13 +1064,13 @@ X ครั้งต่อเทิร์นของผู้เล่นใด
 
 **Scheme for Power** — อุบายเพื่ออำนาจ
 
-หนึ่งครั้งต่อเงื่อนไขการเปิดใช้งานต่อเทิร์น: หลังจากที่คุณสร้างหรือได้รับ DMG คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ แล้ววางไพ่ 1 ใบบน General Card ใบนี้แบบหงายหน้าเป็นไพ่ [Power] ขนาด hand สูงสุดของคุณเพิ่มขึ้น 1 สำหรับไพ่ [Power] แต่ละใบบน General Card ใบนี้
+หนึ่งครั้งต่อเงื่อนไขการเปิดใช้งานต่อเทิร์น: หลังจากที่คุณสร้างหรือได้รับ DMG คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ แล้ววางไพ่ 1 ใบบน General Card ใบนี้แบบหงายหน้าเป็นไพ่ [Power] จำนวนไพ่ในมือสูงสุดของคุณเพิ่มขึ้น 1 สำหรับไพ่ [Power] แต่ละใบบน General Card ใบนี้
 
 > Once per activation condition per turn: After you deal or take DMG, you may draw 1 card, then place 1 card on this hero, face-up, as a [Power] card. Your max hand size limit is increased by 1 for each [Power] card on this hero.
 
 **Eliminate Rivals** — กำจัดคู่แข่ง
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะลบไพ่ [Power] 1 ใบเพื่อสั่งให้ผู้เล่นจั่วไพ่จำนวนเท่ากับจำนวนไพ่ [Power] ที่เหลือ (สูงสุด 7) จากนั้น หากพวกเขามีไพ่ใน hand มากกว่าคุณ สร้าง DMG 1 หน่วยให้พวกเขา
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะลบไพ่ [Power] 1 ใบเพื่อสั่งให้ผู้เล่นจั่วไพ่จำนวนเท่ากับจำนวนไพ่ [Power] ที่เหลือ (สูงสุด 7) จากนั้น หากพวกเขามีไพ่ในมือมากกว่าคุณ สร้าง DMG 1 หน่วยให้พวกเขา
 
 > Once per Action Phase: You may remove 1 [Power] card to order a player to draw as many cards as the # of [Power] cards remaining (max. 7). Then, if they have more hand cards than you, deal 1 DMG to them.
 
@@ -1084,7 +1084,7 @@ X ครั้งต่อเทิร์นของผู้เล่นใด
 
 ช่วงเริ่มต้น Discard Phase: คุณสามารถเลือกที่จะเสีย HP 1 หน่วย หากทำเช่นนั้น เมื่อจบ phase นี้ หากคุณได้ทิ้งไพ่ในช่วงนี้ ให้บังคับให้ผู้เล่นอื่นทั้งหมดเลือก:
 
-1. ส่งไพ่ใน hand ไปยัง discard pile จำนวนเท่ากับจำนวนไพ่ที่คุณทิ้งในช่วงนี้
+1. ส่งไพ่ในมือไปยัง discard pile จำนวนเท่ากับจำนวนไพ่ที่คุณทิ้งในช่วงนี้
 2. คุณสร้าง DMG 1 หน่วยให้พวกเขา
 
 เมื่อคุณฆ่าพันธมิตร ให้ข้ามบทลงโทษการฆ่า
@@ -1093,7 +1093,7 @@ X ครั้งต่อเทิร์นของผู้เล่นใด
 
 **Scale Armor** — เกราะเกล็ด · Tactical Skill
 
-Tactical Skill คุณและพันธมิตรทั้งหมดที่อยู่ใน (Besieging) formation กับคุณได้รับขนาด hand สูงสุดเพิ่ม 1 ขณะที่ผู้เล่นที่ถูกล้อมเสียขนาด hand สูงสุด 1
+Tactical Skill คุณและพันธมิตรทั้งหมดที่อยู่ใน (Besieging) formation กับคุณได้รับจำนวนไพ่ในมือสูงสุดเพิ่ม 1 ขณะที่ผู้เล่นที่ถูกล้อมเสียจำนวนไพ่ในมือสูงสุด 1
 
 ช่วงท้าย End Phase: หากคุณถูกล้อม คุณจะถูกถือว่าเป็นการใช้ [Strike] ที่เล็งผู้เล่นที่กำลังล้อมคุณ
 
@@ -1133,7 +1133,7 @@ Limited Skill Action Phase: คุณสามารถเลือกที่�
 
 Enforced Skill Preparation Phase: หากมีไพ่ [Bandana] บน General Card ใบนี้ ให้เลือก:
 
-1. ลบไพ่ [Bandana] ทั้งหมด แล้วจั่วจนมีไพ่ใน hand เท่ากับ HP สูงสุดของคุณ
+1. ลบไพ่ [Bandana] ทั้งหมด แล้วจั่วจนมีไพ่ในมือเท่ากับ HP สูงสุดของคุณ
 2. มอบไพ่ [Bandana] ทั้งหมดให้ผู้เล่นอีกคนที่มี HP ไม่สูงกว่าคุณ แล้วสั่งให้พวกเขาฟื้นฟู HP 1 หน่วย แล้วจั่วไพ่เท่ากับจำนวนไพ่ [Bandana] ที่มอบให้
 
 > Enforced Skill Preparation Phase: If there's [Bandana] card(s) on this hero, choose: 1) Remove all [Bandana] cards, then draw until you have as many hand cards as your max HP. 2) Give all [Bandana] cards to another player whose HP is not higher than you. Then order them to heal 1 HP, then draw cards equal to the # of [Bandana] cards given.
