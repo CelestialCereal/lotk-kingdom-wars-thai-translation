@@ -147,7 +147,9 @@ Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่
 
 > Once per Action Phase: You may target another player with hand cards. If you do, obtain up to X cards from their hand (X = Your current HP), then give them the same # of hand cards. Then, you may order them to receive the skill \<Risky Alliance (Fleeting)\> until the end of their next turn.
 
-แก้ไข: 'X = Your current HP' ⇒ 'X = 1'
+**Risky Alliance (Fleeting)** — พันธมิตรเสี่ยงภัย (ชั่วคราว)
+
+แก้ไข: 'X = HP ปัจจุบันของคุณ' ⇒ 'X = 1'
 
 > Modify: 'X = Your current HP' ⇒ 'X = 1'.
 
@@ -211,7 +213,9 @@ Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่
 
 > Once per Action Phase: You may target a player, order them to draw until they have as many hand cards as their max HP, they cannot use/play hand cards this turn. Then, you may order them to gain the skill \<Rebuttal (Fleeting)\> till the end of their next turn.
 
-แก้ไข: ลบ 'order them to draw until they have as many hand cards as their max HP'
+**Rebuttal (Fleeting)** — การโต้แย้ง (ชั่วคราว)
+
+แก้ไข: ลบ 'สั่งให้พวกเขาจั่วจนมีไพ่ในมือเท่ากับ HP สูงสุดของพวกเขา'
 
 > Modify: Remove 'order them to draw until they have as many hand cards as their max HP'.
 
@@ -247,7 +251,7 @@ Enforced Skill Action Phase: หลังจากที่คุณใช้ [S
 
 **Swallows' Flight** — การบินของนางนวล · Tactical Skill + Enforced Skill
 
-Tactical Skill Enforced Skill ผู้เล่นทั้งหมดที่อยู่ใน (Lineup) formation กับคุณ มองผู้เล่นที่ไม่ใช่ตัวเองว่าอยู่ใกล้ขึ้น X ระยะห่าง (X = จำนวนผู้เล่นอื่นใน (Lineup) formation กับคุณ)
+Tactical Skill Enforced Skill ผู้เล่นทั้งหมดที่อยู่ใน (ไลน์อัพ) กับคุณ มองผู้เล่นที่ไม่ใช่ตัวเองว่าอยู่ใกล้ขึ้น X ระยะห่าง (X = จำนวนผู้เล่นอื่นใน (ไลน์อัพ) กับคุณ)
 
 > Tactical Skill Enforced Skill All players in a (Lineup) formation with you see players other than them as X distance closer to them. (X = The # of other players in a (Lineup) formation with you.)
 
@@ -475,7 +479,7 @@ Commander Skill (-0.5 HP) / Enforced Skill ได้รับจำนวนไ�
 
 หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ในมือโพแดงใดก็ได้เป็น [Alliance] หรือ [Cooperation]
 
-> Once per Action Phase: You may use any ♠ hand card as [Alliance] or [Cooperation].
+> Once per Action Phase: You may use any ♥ hand card as [Alliance] or [Cooperation].
 
 **Recruit Barbarians** — รับคนป่าเผ่า
 
@@ -500,7 +504,7 @@ Enforced Skill คุณมองผู้เล่นอื่นว่าอ�
 
 **Noble Cavalry** — ทหารม้าผู้สูงศักดิ์
 
-เมื่อคุณใช้ [Strike] คุณสามารถเลือกที่จะเปลี่ยน [Strike] นี้ให้กลายเป็น [Duel] หากทำเช่นนั้น X ครั้งแรกที่คุณต้องเล่น [Strike] สำหรับ [Duel] นี้ คุณสามารถถือว่าเป็นการที่คุณเล่น [Strike] (X = จำนวน General Card ในเกมที่มี \<Horsemanship\>)
+เมื่อคุณใช้ [Strike] คุณสามารถเลือกที่จะเปลี่ยน [Strike] นี้ให้กลายเป็น [Duel] หากทำเช่นนั้น X ครั้งแรกที่คุณต้องเล่น [Strike] สำหรับ [Duel] นี้ คุณสามารถถือว่าไพ่ใบใดก็เป็นการที่คุณเล่น [Strike] (X = จำนวน General Card ในเกมที่มี \<Horsemanship\>)
 
 > When you use a [Strike]: You may convert this [Strike] into a [Duel]. If you do, the first X times you have to play [Strike] for this [Duel], you may treat it as you playing a [Strike]. (X = The # of heroes in play with \<Horsemanship\>)
 
@@ -691,7 +695,7 @@ Enforced Skill Scroll Card ที่คุณไม่ได้แปลงม�
 
 > Enforced Skill Your unconverted scroll cards have unlimited range. / During your turn: - When you deal DMG with [Strike] or [Duel], increase the DMG dealt by 1. - When you use an unconverted scroll card, draw 1 card. - After another player's card(s) get discarded, obtain 1 of their cards. / After the 3 effects above activated a total of 3 times during a turn, nullify this skill for this turn. / End of turn: Gain the skill \<Retaliation\> (Sima Yi) until the start of your next turn.
 
-**Transparent** — โปร่งใส
+**Transparent Ambition** — ความทะเยอทะยานที่โปร่งใส
 
 หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือ แล้วสลับไพ่ในมือกับผู้เล่นอีกคนที่ไม่มีไพ่ในมือมากกว่าคุณ
 
@@ -818,13 +822,13 @@ Deputy Skill (-0.5 HP) เมื่อคุณได้รับไพ่ใน
 
 **Safe Return** — กลับอย่างปลอดภัย
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ Equipment ใดก็ได้เป็น [Diversion] แล้วจั่วไพ่เท่ากับจำนวนพันธมิตรที่อยู่ใน (Lineup) formation กับคุณ
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ Equipment ใดก็ได้เป็น [Diversion] แล้วจั่วไพ่เท่ากับจำนวนพันธมิตรที่อยู่ใน (ไลน์อัพ) กับคุณ
 
 > Once per Action Phase: You may use any equipment card as [Diversion]. Then, draw cards equal to the # of allies in a (Lineup) formation with you.
 
 **High Winds** — ลมแรง · Tactical Skill
 
-Tactical Skill ศัตรูไม่สามารถได้รับหรือทิ้งไพ่ใน Equipment Zone ของพันธมิตรทั้งหมดที่อยู่ใน (Lineup) formation กับคุณ
+Tactical Skill ศัตรูไม่สามารถได้รับหรือทิ้งไพ่ใน Equipment Zone ของพันธมิตรทั้งหมดที่อยู่ใน (ไลน์อัพ) กับคุณ
 
 > Tactical Skill Enemies cannot obtain or discard cards in the equipment zones of all allies in a (Lineup) formation with you.
 
@@ -846,7 +850,7 @@ Enforced Skill ช่วงเริ่มต้น Action Phase: บังค�
 
 ![](../images/generals_advance_cards/Xu_Gong__7614.jpg)
 
-**Summoning** — การอัญเชิญ
+**Summoning Notice** — คำประกาศอัญเชิญ
 
 หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอื่น 2 คนที่มีฝ่ายต่างกัน คุณจะถูกถือว่าเป็นการใช้ [Know Thy Enemy] บนเป้าหมายแรก จากนั้น มอบไพ่ 1 ใบให้เป้าหมายที่สอง แล้วจั่วไพ่ 1 ใบ
 
@@ -876,7 +880,7 @@ Action Phase: คุณสามารถเลือกที่จะมอบ
 2. พวกเขาเสีย HP 1 หน่วย และลดจำนวนไพ่ในมือสูงสุดของพวกเขาลง 1 ในเทิร์นนี้
 3. คุณสุ่มรับไพ่จากมือ และ Equipment Zone ของพวกเขาอย่างละ 1 ใบ
 
-> The first time this hero is revealed, gain 3 [Berserk] tokens. / Action Phase: You may give 1 [Berserk] token to an enemy without a [Berserk] token. Once per player per turn: When you deal DMG to another player with a [Berserk] token, increase the DMG dealt by 1. / Start of another player's Action Phase: If the current player has a [Berserk] token, they remove it, then randomly activate 1 of the following effects: 1) They take 1 DMG from you, and cannot choose you as a target for [Strike] this turn. 2) They lose 1 HP, and reduce their max hand size by 1 this turn. 3) You randomly obtain 1 card each from their hand and equipment zone.
+> The first time this hero is revealed, gain 3 [Berserk] tokens. / Action Phase: You may give 1 [Berserk] token to an enemy without a [Berserk] token. Once per player per turn: When you deal DMG to another player with a [Berserk] token, increase the DMG dealt by 1. / Start of another player's Action Phase: If the current player has a [Berserk] token, they remove it, then randomly activate 1 of the following effects: 1) They take 1 Fire DMG from you, and cannot choose you as a target for [Strike] this turn. 2) They lose 1 HP, and reduce their max hand size by 1 this turn. 3) You randomly obtain 1 card each from their hand and equipment zone.
 
 ---
 
@@ -908,9 +912,9 @@ Enforced Skill หลังจากที่คุณได้รับ DMG ห
 
 > Once per Action Phase: You may point duel with another player. If you win, they give you 2 cards from their play area. Else, give 1 card to them. Then, you may order them to gain the skill \<Intercept Intel (Fleeting)\> until the end of their next turn.
 
-**Intercept Intel** (Modify) — แก้ไขทักษะ
+**Intercept Intel (Fleeting)** — สกัดข่าวกรอง (ชั่วคราว)
 
-แก้ไข: "2 cards" → "1 card"
+แก้ไข: "2 ใบ" → "1 ใบ"
 
 > Modify: "2 cards" → "1 card".
 
@@ -1093,7 +1097,7 @@ X ครั้งต่อเทิร์นของผู้เล่นใด
 
 **Scale Armor** — เกราะเกล็ด · Tactical Skill
 
-Tactical Skill คุณและพันธมิตรทั้งหมดที่อยู่ใน (Besieging) formation กับคุณได้รับจำนวนไพ่ในมือสูงสุดเพิ่ม 1 ขณะที่ผู้เล่นที่ถูกล้อมเสียจำนวนไพ่ในมือสูงสุด 1
+Tactical Skill คุณและพันธมิตรทั้งหมดที่อยู่ใน (ล้อม) กับคุณได้รับจำนวนไพ่ในมือสูงสุดเพิ่ม 1 ขณะที่ผู้เล่นที่ถูกล้อมเสียจำนวนไพ่ในมือสูงสุด 1
 
 ช่วงท้าย End Phase: หากคุณถูกล้อม คุณจะถูกถือว่าเป็นการใช้ [Strike] ที่เล็งผู้เล่นที่กำลังล้อมคุณ
 

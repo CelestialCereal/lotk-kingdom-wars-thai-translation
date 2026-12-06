@@ -270,7 +270,7 @@ Deputy Skill (-0.5 HP) หาก Commander ของคุณมีทักษ�
 
 **Overturn Heaven** — ผกพลิกฟ้า · Commander Skill / Tactical Skill
 
-Commander Skill / Tactical Skill: ในระหว่างเทิร์นของพันธมิตรที่อยู่ใน (Lineup) formation กับคุณ คุณจะมีทักษะ \<Insight\> (จูกัดเหลียง)
+Commander Skill / Tactical Skill: ในระหว่างเทิร์นของพันธมิตรที่อยู่ใน (ไลน์อัพ) กับคุณ คุณจะมีทักษะ \<Insight\> (จูกัดเหลียง)
 
 > Tactical Skill: During the turn of an ally in a (Lineup) formation with you, you have the skill \<Insight\> (Kong Ming).
 
@@ -979,7 +979,7 @@ Enforced Skill ขณะที่คุณไม่มีไพ่ในมื�
 
 ![](../images/generals_easy_cards/Zou_Shi__9452.jpg)
 
-**Bewitching** — มนตร์เสน่ห์ · Enforced Skill
+**Bewitching Allure** — มนตร์เสน่ห์ · Enforced Skill
 
 Enforced Skill ในระหว่างเทิร์นของคุณ ผู้เล่นคนอื่นไม่สามารถเปิดเผย General Card ของตนได้ หลังจากที่คุณเล็งผู้เล่นด้วยไพ่ หากพวกเขาเป็นศัตรูที่มี General Card ซ่อนอยู่ไม่น้อยกว่า 1 ใบ พวกเขาไม่สามารถใช้หรือเล่น [Dodge] เพื่อตอบโต้ไพ่นั้น
 

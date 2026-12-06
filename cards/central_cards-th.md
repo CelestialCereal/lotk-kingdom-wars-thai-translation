@@ -136,7 +136,7 @@ Variants (3): 3 of Spades, Jack of Clubs, Queen of Hearts
 
 ใช้เวลา: Action Phase
 ระยะ: Unlimited
-เป้าหมาย: ผู้เล่นคนถัดไป และผู้เล่นทั้งหมดที่ไม่ใช่พวกเขาใน (Lineup) formation กับพวกเขา
+เป้าหมาย: ผู้เล่นคนถัดไป และผู้เล่นทั้งหมดที่ไม่ใช่พวกเขาใน (ไลน์อัพ) กับพวกเขา
 สร้าง DMG 1 หน่วยให้แต่ละเป้าหมาย
 
 > Use Time: Action Phase / Range: Unlimited / Target: The next player, and all players other than them in a (Lineup) formation with them. / Deal 1 DMG to each target.
@@ -638,7 +638,7 @@ Attack Range: 5
 
 Enforced Skill หากคุณไม่มีทักษะ \<Balance of Power\> (ซุนกวน) คุณจะถูกถือว่ามีทักษะนั้น มิฉะนั้น ให้แก้ไข \<Balance of Power\> ของคุณ:
 
-แก้ไข: "up to X cards" → "any # of cards" ("สูงสุด X ใบ" → "จำนวนเท่าใดก็ได้")
+แก้ไข: "สูงสุด X ใบ" → "จำนวนใบเท่าใดก็ได้"
 
 > Enforced Skill If you don't have the skill \<Balance of Power\> (Sun Quan), you are treated as having that skill. Else, modify your \<Balance of Power\>: Modify: "up to X cards" → "any # of cards".
 

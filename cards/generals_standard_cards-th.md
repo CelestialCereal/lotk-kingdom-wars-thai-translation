@@ -39,7 +39,7 @@ End Phase: คุณสามารถเลือก:
 
 **Wings of a Crane** — ปีกนกกระเรียน · Tactical Skill
 
-Tactical Skill พันธมิตรทั้งหมดที่อยู่ใน (Lineup) formation กับคุณจะได้รับทักษะ \<Afterimage\>
+Tactical Skill พันธมิตรทั้งหมดที่อยู่ใน (ไลน์อัพ) กับคุณจะได้รับทักษะ \<Afterimage\>
 
 > Tactical Skill All allies in a (Lineup) formation with you gain the skill \<Afterimage\>.
 
@@ -61,7 +61,7 @@ Enforced Skill ผู้เล่นอื่นมองคุณว่าอ�
 
 > Once per Action Phase: You may chain X unchained players, then chain yourself. (X = Your missing HP)
 
-**Cut Short** — ตัดตอน
+**Lives Cut Short** — ตัดชีวิต
 
 End Phase: หากคุณอยู่ในสถานะ Chained คุณสามารถเลือกที่จะทิ้งไพ่ของผู้เล่นที่ Chained แต่ละคนคนละ 1 ใบ
 
@@ -82,7 +82,7 @@ End Phase: หากคุณอยู่ในสถานะ Chained คุณ
 
 > Start of Action Phase: You may choose: 1) Target a factionless player. This turn, until they reveal hero(es), cards you use targeting them have unlimited range and ignores use limit. 2) Target another player with a faction, then give them 1 basic card. Then, they must choose to give you 2 basic cards or 1 non-basic card.
 
-**Welcome** — ต้อนรับ · Limited Skill
+**Welcome Emperor** — ต้อนรับจักรพรรดิ · Limited Skill
 
 Limited Skill คุณสามารถเลือกที่จะใช้ไพ่ในมือทั้งหมดเป็น [Puppet Emperor] (โดยไม่สนเงื่อนไขฝ่ายหลัก) แล้วสั่งให้พันธมิตรทั้งหมดจั่วไพ่จนเท่ากับ HP สูงสุดของตน
 
@@ -313,7 +313,7 @@ Limited Skill เมื่อคุณเข้าสู่ Death's Door คุ�
 
 **Soaring Avian** — ปักษาทะยาน · Tactical Skill
 
-Tactical Skill เมื่อคุณหรือพันธมิตรที่อยู่ใน (Besieging) formation กับคุณเล็งหนึ่งในผู้เล่นที่ถูกล้อมด้วย [Strike] หรือเมื่อคุณเล็งผู้เล่นที่อยู่ติดกับคุณด้วย [Strike] และพวกเขาไม่ได้อยู่ใน formation ใดๆ กับผู้เล่นอื่น เป้าหมายของ [Strike] นั้นต้องใช้ [Dodge] 2 ใบเพื่อตอบโต้ [Strike] นั้นจึงจะป้องกัน DMG ได้
+Tactical Skill เมื่อคุณหรือพันธมิตรที่อยู่ใน (ล้อม) กับคุณเล็งหนึ่งในผู้เล่นที่ถูกล้อมด้วย [Strike] หรือเมื่อคุณเล็งผู้เล่นที่อยู่ติดกับคุณด้วย [Strike] และพวกเขาไม่ได้อยู่ใน (ไลน์อัพ) หรือ (ล้อม) กับผู้เล่นอื่น เป้าหมายของ [Strike] นั้นต้องใช้ [Dodge] 2 ใบเพื่อตอบโต้ [Strike] นั้นจึงจะป้องกัน DMG ได้
 
 > Tactical Skill When you or an ally in a (Besieging) formation with you target one of the besieged players with [Strike], or when you target a player next to you with [Strike] and they aren't in any formation with any other player, the target of the [Strike] must use 2 [Dodge]s in response to that [Strike] to prevent its DMG.
 
@@ -499,7 +499,7 @@ Action Phase: คุณสามารถเลือกที่จะใช้
 
 ![](../images/generals_standard_cards/Lu_Kang__9504.jpg)
 
-**Promise Kept** — รักษาสัจจะ
+**A Promise Kept** — รักษาสัจจะ
 
 เมื่อคุณได้รับ DMG คุณสามารถเลือกที่จะทิ้งไพ่สีเดียวกัน 2 ใบเพื่อลด DMG ที่ได้รับลง 1 หน่วย จากนั้น หากไม่มีพันธมิตรอื่นที่ยังมีชีวิต คุณสามารถเลือกที่จะทำ Judgement หากผล Judgement เป็นสีแดง จั่วไพ่ 1 ใบ
 
@@ -870,7 +870,7 @@ Action Phase: หลังจากที่คุณสร้าง DMG ให�
 
 **Sharpened Arrows** — ธนูลับคม · Tactical Skill
 
-Tactical Skill เมื่อคุณหรือพันธมิตรที่อยู่ใน (Besieging) formation กับคุณเล็งหนึ่งในผู้เล่นที่ถูกล้อมด้วย [Strike] คุณสามารถเลือกที่จะบังคับให้เป้าหมายทิ้งไพ่ 1 ใบใน Equipment Zone ของตน
+Tactical Skill เมื่อคุณหรือพันธมิตรที่อยู่ใน (ล้อม) กับคุณเล็งหนึ่งในผู้เล่นที่ถูกล้อมด้วย [Strike] คุณสามารถเลือกที่จะบังคับให้เป้าหมายทิ้งไพ่ 1 ใบใน Equipment Zone ของตน
 
 > Tactical Skill When you or an ally in a (Besieging) formation with you target one of the besieged players with a [Strike], you may force the target to discard 1 card in their equipment zone.
 
