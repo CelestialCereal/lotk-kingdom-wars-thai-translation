@@ -18,9 +18,9 @@ OCR-verified against card images (embedded below each entry).
 
 **Selflessness** — ความไม่เห็นแก่ตัว
 
-หลังจากที่พันธมิตรกลายเป็นเป้าหมายของ [Strike] คุณสามารถเลือกที่จะลบ General Card ใบนี้ แล้วสั่งให้ผู้เล่นหนึ่งคนได้รับความสามารถ <Afterimage> หากผู้เล่นที่เลือกไม่ใช่คุณ พวกเขาฟื้นฟู HP 1 หน่วย แล้วปลด chain ตัวเอง
+หลังจากที่พันธมิตรกลายเป็นเป้าหมายของ [Strike] คุณสามารถเลือกที่จะลบ General Card ใบนี้ แล้วสั่งให้ผู้เล่นหนึ่งคนได้รับความสามารถ \<Afterimage\> หากผู้เล่นที่เลือกไม่ใช่คุณ พวกเขาฟื้นฟู HP 1 หน่วย แล้วปลด chain ตัวเอง
 
-> After an ally becomes a target of [Strike], you may remove this hero, then order a player to gain the ability <Afterimage>. If the chosen player wasn't you, they heal 1 HP, then unchain themselves.
+> After an ally becomes a target of [Strike], you may remove this hero, then order a player to gain the ability \<Afterimage\>. If the chosen player wasn't you, they heal 1 HP, then unchain themselves.
 
 **Afterimage** — ภาพสะท้อน · Enforced Skill
 
@@ -143,9 +143,9 @@ Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่
 
 **Risky Alliance** — พันธมิตรเสี่ยงภัย
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอีกคนที่มีไพ่ในมือหากทำเช่นนั้น ให้ได้รับไพ่จากมือของพวกเขาได้สูงสุด X ใบ (X = HP ปัจจุบันของคุณ) แล้วมอบไพ่ในมือจำนวนเท่ากันให้พวกเขา จากนั้น คุณสามารถเลือกที่จะสั่งให้พวกเขาได้รับทักษะ <Risky Alliance (Fleeting)> จนจบเทิร์นถัดไปของพวกเขา
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอีกคนที่มีไพ่ในมือ หากทำเช่นนั้น ให้ได้รับไพ่จากมือของพวกเขาได้สูงสุด X ใบ (X = HP ปัจจุบันของคุณ) แล้วมอบไพ่ในมือจำนวนเท่ากันให้พวกเขา จากนั้น คุณสามารถเลือกที่จะสั่งให้พวกเขาได้รับทักษะ \<Risky Alliance (Fleeting)\> จนจบเทิร์นถัดไปของพวกเขา
 
-> Once per Action Phase: You may target another player with hand cards. If you do, obtain up to X cards from their hand (X = Your current HP), then give them the same # of hand cards. Then, you may order them to receive the skill <Risky Alliance (Fleeting)> until the end of their next turn.
+> Once per Action Phase: You may target another player with hand cards. If you do, obtain up to X cards from their hand (X = Your current HP), then give them the same # of hand cards. Then, you may order them to receive the skill \<Risky Alliance (Fleeting)\> until the end of their next turn.
 
 แก้ไข: 'X = Your current HP' ⇒ 'X = 1'
 
@@ -207,9 +207,9 @@ Preparation Phase: หากคุณมีไพ่ [Ambush] มากกว่
 
 **Rebuttal** — การโต้แย้ง
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่น สั่งให้พวกเขาจั่วจนมีไพ่ในมือเท่ากับ HP สูงสุดของพวกเขา พวกเขาไม่สามารถใช้/เล่นไพ่ในมือในเทิร์นนี้ จากนั้น คุณสามารถเลือกที่จะสั่งให้พวกเขาได้รับทักษะ <Rebuttal (Fleeting)> จนจบเทิร์นถัดไปของพวกเขา
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่น สั่งให้พวกเขาจั่วจนมีไพ่ในมือเท่ากับ HP สูงสุดของพวกเขา พวกเขาไม่สามารถใช้/เล่นไพ่ในมือในเทิร์นนี้ จากนั้น คุณสามารถเลือกที่จะสั่งให้พวกเขาได้รับทักษะ \<Rebuttal (Fleeting)\> จนจบเทิร์นถัดไปของพวกเขา
 
-> Once per Action Phase: You may target a player, order them to draw until they have as many hand cards as their max HP, they cannot use/play hand cards this turn. Then, you may order them to gain the skill <Rebuttal (Fleeting)> till the end of their next turn.
+> Once per Action Phase: You may target a player, order them to draw until they have as many hand cards as their max HP, they cannot use/play hand cards this turn. Then, you may order them to gain the skill \<Rebuttal (Fleeting)\> till the end of their next turn.
 
 แก้ไข: ลบ 'order them to draw until they have as many hand cards as their max HP'
 
@@ -253,7 +253,7 @@ Tactical Skill Enforced Skill ผู้เล่นทั้งหมดที�
 
 **Righteous Followers** — ผู้ติดตามอันชอบธรรม · Commander Skill
 
-Commander Skill หลังจากที่พันธมิตรอีกคนใช้ [Strike] หาก DMG ของ [Strike] นั้นถูกป้องกันด้วย [Dodge] พวกเขาสามารถเลือกที่จะสั่งให้คุณรับ [Strike] นั้น
+Commander Skill (-0.5 HP) หลังจากที่พันธมิตรอีกคนใช้ [Strike] หาก DMG ของ [Strike] นั้นถูกป้องกันด้วย [Dodge] พวกเขาสามารถเลือกที่จะสั่งให้คุณรับ [Strike] นั้น
 
 > Commander Skill After another ally uses a [Strike], if the DMG of that [Strike] was prevented by a [Dodge], they may order you to obtain that [Strike].
 
@@ -271,7 +271,7 @@ Commander Skill หลังจากที่พันธมิตรอีก�
 
 **Righteous Words** — คำพูดอันชอบธรรม
 
-End Phase: คุณสามารถเลือกดอกไพ่หนึ่งดอกและเล็งผู้เล่นที่มีไพ่ในมือทิ้งไพ่ในมือของพวกเขา 1 ใบ หากดอกที่เลือกต่างจากดอกของไพ่ที่ถูกทิ้ง คุณทิ้งไพ่ 1 ใบ มิฉะนั้น คุณเปิดใช้งานผลหนึ่งอย่างตามดอกที่เลือก: โพแดง: ฟื้นฟู HP 1 หน่วย ดอกจิก: เป้าหมายมอบไพ่ให้คุณ 1 ใบ ข้าวหลามตัด: จั่วไพ่ 1 ใบ แล้วปลด chain ตัวเอง โพดำ: เป้าหมายเสีย HP 1 หน่วย
+End Phase: คุณสามารถเลือกดอกไพ่หนึ่งดอกและเล็งผู้เล่นที่มีไพ่ในมือ ทิ้งไพ่ในมือของพวกเขา 1 ใบ หากดอกที่เลือกต่างจากดอกของไพ่ที่ถูกทิ้ง คุณทิ้งไพ่ 1 ใบ มิฉะนั้น คุณเปิดใช้งานผลหนึ่งอย่างตามดอกที่เลือก: โพแดง: ฟื้นฟู HP 1 หน่วย ดอกจิก: เป้าหมายมอบไพ่ให้คุณ 1 ใบ ข้าวหลามตัด: จั่วไพ่ 1 ใบ แล้วปลด chain ตัวเอง โพดำ: เป้าหมายเสีย HP 1 หน่วย
 
 > End Phase: You may choose a suit and target a player with hand card(s), discard 1 of their hand cards. If the chosen suit is different from the discarded card's suit, you discard 1 card. Else, you activate one of these effects based on the chosen suit: ♥: Heal 1 HP. ♣: The target gives you 1 card. ♦: Draw 1 card, then unchain yourself. ♠: The target loses 1 HP.
 
@@ -316,13 +316,13 @@ Preparation Phase ของผู้เล่นอีกคน: คุณสา
 
 **Faux Honesty** — ความซื่อสัตย์ลวงๆ
 
-หลังจากที่ไพ่ในมือของคุณย้ายไปยัง มือของผู้เล่นอีกคน หากคุณมีไพ่ในมือน้อยกว่า HP ปัจจุบันของคุณ คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ
+หลังจากที่ไพ่ในมือของคุณย้ายไปยังมือของผู้เล่นอีกคน หากคุณมีไพ่ในมือน้อยกว่า HP ปัจจุบันของคุณ คุณสามารถเลือกที่จะจั่วไพ่ 1 ใบ
 
 > After your hand card(s) move to another player's hand, if you have less hand cards than your current HP, you may draw 1 card.
 
 **Steal The Letter** — ขโมยจดหมาย
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกดอกไพ่หนึ่งดอก แล้วเล็งผู้เล่นอีกคนที่มีไพ่ในมือรับไพ่ในมือของพวกเขา 1 ใบและเปิดเผยมัน หากดอกของมันเหมือนดอกที่คุณเลือก สร้าง DMG 1 หน่วยให้พวกเขา แล้วเพิ่มจำนวนการใช้ของทักษะนี้ขึ้น 1 ในช่วงนี้ มิฉะนั้น มอบไพ่ในมือ 1 ใบที่มีดอกต่างจากไพ่ที่คุณได้รับให้พวกเขา หากคุณทำไม่ได้ ให้เปิดเผยไพ่ในมือทั้งหมดของคุณ
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกดอกไพ่หนึ่งดอก แล้วเล็งผู้เล่นอีกคนที่มีไพ่ในมือ รับไพ่ในมือของพวกเขา 1 ใบและเปิดเผยมัน หากดอกของมันเหมือนดอกที่คุณเลือก สร้าง DMG 1 หน่วยให้พวกเขา แล้วเพิ่มจำนวนการใช้ของทักษะนี้ขึ้น 1 ในช่วงนี้ มิฉะนั้น มอบไพ่ในมือ 1 ใบที่มีดอกต่างจากไพ่ที่คุณได้รับให้พวกเขา หากคุณทำไม่ได้ ให้เปิดเผยไพ่ในมือทั้งหมดของคุณ
 
 > Once per Action Phase: You may choose a suit, then target another player with hand card(s), obtain 1 of their hand cards and reveal it. If its suit is the same as your chosen suit, deal 1 DMG to them, then increase this skill's use limit by 1 this phase. Else, give them 1 hand card with a different suit than the card you obtained, if you can't, reveal all of your hand cards.
 
@@ -382,15 +382,15 @@ End Phase ของพันธมิตรอีกคน: หากระย�
 
 **Construction Leader** — ผู้นำการก่อสร้าง · Commander Skill
 
-Commander Skill เมื่อคุณปฏิบัติ [Military Order] ก่อนที่จะเลือกคำสั่ง คุณสามารถเลือกที่จะจั่ว [Military Order] ใหม่หนึ่งครั้ง เมื่อคุณถูก chain หรือเมื่อ General Card ของคุณซ้อนกัน คุณสามารถเลือกที่จะสั่งให้พันธมิตรฟื้นฟู HP 1 หน่วย
+Commander Skill (-0.5 HP) เมื่อคุณปฏิบัติ [Military Order] ก่อนที่จะเลือกคำสั่ง คุณสามารถเลือกที่จะจั่ว [Military Order] ใหม่หนึ่งครั้ง เมื่อคุณถูก chain หรือเมื่อ General Card ของคุณซ้อนกัน คุณสามารถเลือกที่จะสั่งให้พันธมิตรฟื้นฟู HP 1 หน่วย
 
 > Commander Skill When you execute a [Military Order], before choosing an order, you may redraw the [Military Order]s once. When you become chained or when your heroes become stacked, you may order an ally to heal 1 HP.
 
 **Lead The Mounts** — นำพาหนะ · Deputy Skill
 
-Deputy Skill หลังจากที่คุณเปิดเผย General Card ใบนี้เป็นครั้งแรก ให้ทำการอัญเชิญฝ่าย (Faction Summon) พันธมิตรทั้งหมดที่เปิดเผย General Card เพราะผลนี้ไม่สามารถกลายเป็นผู้ใฝ่สูงได้ จากนั้น พันธมิตรทั้งหมดจั่วไพ่ 1 ใบ และหากพันธมิตรที่มีทักษะ <Benevolence> (เล่าปี่) ยังมีชีวิต พวกเขาจะได้รับทักษะ <War & Order> และ <Grant Weaponry> (จักรพรรดิเล่าปี่)
+Deputy Skill หลังจากที่คุณเปิดเผย General Card ใบนี้เป็นครั้งแรก ให้ทำการอัญเชิญฝ่าย (Faction Summon) พันธมิตรทั้งหมดที่เปิดเผย General Card เพราะผลนี้ไม่สามารถกลายเป็นผู้ใฝ่สูงได้ จากนั้น พันธมิตรทั้งหมดจั่วไพ่ 1 ใบ และหากพันธมิตรที่มีทักษะ \<Benevolence\> (เล่าปี่) ยังมีชีวิต พวกเขาจะได้รับทักษะ \<War & Order\> และ \<Grant Weaponry\> (จักรพรรดิเล่าปี่)
 
-> Deputy Skill After you reveal this hero for the first time, [allies?] perform a faction summon. All allies who reveals hero(es) due to this effect cannot become aspirants. Then, all allies draw 1 card, and if an ally with the skill <Benevolence> (Liu Bei) is alive, they gain the skills <War & Order> and <Grant Weaponry> (Emperor Liu Bei).
+> Deputy Skill After you reveal this hero for the first time, [allies?] perform a faction summon. All allies who reveals hero(es) due to this effect cannot become aspirants. Then, all allies draw 1 card, and if an ally with the skill \<Benevolence\> (Liu Bei) is alive, they gain the skills \<War & Order\> and \<Grant Weaponry\> (Emperor Liu Bei).
 
 ---
 
@@ -428,13 +428,13 @@ End Phase: ในเทิร์นนี้ หากคุณได้ใช�
 
 **Accessorized Arsenal** — อาวุธประดับ
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะทิ้ง Scroll Card 1 ใบเพื่อได้รับทักษะ <Without Equal> (ลิโป้) จนจบ Action Phase นี้
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะทิ้ง Scroll Card 1 ใบเพื่อได้รับทักษะ \<Without Equal\> (ลิโป้) จนจบ Action Phase นี้
 
-> Once per Action Phase: You may discard 1 scroll card to gain the skill <Without Equal> (Lu Bu) until the end of this Action Phase.
+> Once per Action Phase: You may discard 1 scroll card to gain the skill \<Without Equal\> (Lu Bu) until the end of this Action Phase.
 
 **Deific Might** — พลังอันศักดิ์สิทธิ์ · Commander Skill / Enforced Skill
 
-Commander Skill / Enforced Skill ได้รับจำนวนไพ่ในมือสูงสุดเพิ่ม 2 ใบ Draw Phase: หากคุณเป็นหนึ่งในผู้เล่นที่มี HP สูงสุด จั่วไพ่เพิ่ม 2 ใบ
+Commander Skill (-0.5 HP) / Enforced Skill ได้รับจำนวนไพ่ในมือสูงสุดเพิ่ม 2 ใบ Draw Phase: หากคุณเป็นหนึ่งในผู้เล่นที่มี HP สูงสุด จั่วไพ่เพิ่ม 2 ใบ
 
 > Commander Skill / Enforced Skill Gain 2 max hand size. Draw Phase: If you're one of the players with the highest HP, draw 2 additional cards.
 
@@ -473,7 +473,7 @@ Commander Skill / Enforced Skill ได้รับจำนวนไพ่ใ�
 
 **Foster Alliance** — พันธมิตรอุปถัมภ์
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ในมือโพดำใดก็ได้ เป็น [Alliance] หรือ [Cooperation]
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ในมือโพแดงใดก็ได้เป็น [Alliance] หรือ [Cooperation]
 
 > Once per Action Phase: You may use any ♠ hand card as [Alliance] or [Cooperation].
 
@@ -500,9 +500,9 @@ Enforced Skill คุณมองผู้เล่นอื่นว่าอ�
 
 **Noble Cavalry** — ทหารม้าผู้สูงศักดิ์
 
-เมื่อคุณใช้ [Strike] คุณสามารถเลือกที่จะเปลี่ยน [Strike] นี้ให้กลายเป็น [Duel] หากทำเช่นนั้น X ครั้งแรกที่คุณต้องเล่น [Strike] สำหรับ [Duel] นี้ คุณสามารถถือว่าเป็นการที่คุณเล่น [Strike] (X = จำนวน General Card ในเกมที่มี <Horsemanship>)
+เมื่อคุณใช้ [Strike] คุณสามารถเลือกที่จะเปลี่ยน [Strike] นี้ให้กลายเป็น [Duel] หากทำเช่นนั้น X ครั้งแรกที่คุณต้องเล่น [Strike] สำหรับ [Duel] นี้ คุณสามารถถือว่าเป็นการที่คุณเล่น [Strike] (X = จำนวน General Card ในเกมที่มี \<Horsemanship\>)
 
-> When you use a [Strike]: You may convert this [Strike] into a [Duel]. If you do, the first X times you have to play [Strike] for this [Duel], you may treat it as you playing a [Strike]. (X = The # of heroes in play with <Horsemanship>)
+> When you use a [Strike]: You may convert this [Strike] into a [Duel]. If you do, the first X times you have to play [Strike] for this [Duel], you may treat it as you playing a [Strike]. (X = The # of heroes in play with \<Horsemanship\>)
 
 ---
 
@@ -635,7 +635,7 @@ Deputy Skill ช่วงเริ่มต้นเทิร์น: คุณ�
 
 **Hidden Education** — การศึกษาลับ · Commander Skill
 
-Commander Skill ช่วงท้าย End Phase ของผู้เล่นใดก็ได้: ระหว่าง มือ, Equipment Zone และ Judgement Zone ของคุณ สำหรับแต่ละ zone ที่สูญเสียไพ่ทั้งหมดในนั้นอย่างน้อยหนึ่งครั้งในเทิร์นนี้ คุณสามารถเลือกที่จะได้รับไพ่ 1 ใบที่เข้าสู่ discard pile ในเทิร์นนี้ ยกเว้น [Puppet Emperor]
+Commander Skill (-0.5 HP) ช่วงท้าย End Phase ของผู้เล่นใดก็ได้: ระหว่างมือ, Equipment Zone และ Judgement Zone ของคุณ สำหรับแต่ละ zone ที่สูญเสียไพ่ทั้งหมดในนั้นอย่างน้อยหนึ่งครั้งในเทิร์นนี้ คุณสามารถเลือกที่จะได้รับไพ่ 1 ใบที่เข้าสู่ discard pile ในเทิร์นนี้ ยกเว้น [Puppet Emperor]
 
 > Commander Skill Any player's End Phase: Between your hand, equipment zone & judgement zone, for each zone that have lost all cards in it at least once this turn, you may obtain 1 card that entered the discard pile this turn, except for [Puppet Emperor].
 
@@ -687,13 +687,13 @@ Enforced Skill Scroll Card ที่คุณไม่ได้แปลงม�
 
 หลังจากที่ผล 3 อย่างข้างต้นทำงานรวมกัน 3 ครั้งในระหว่างเทิร์น ให้ลบล้างทักษะนี้สำหรับเทิร์นนี้
 
-จบเทิร์น: ได้รับทักษะ <Retaliation> (สุมาอี้) จนถึงช่วงเริ่มต้นเทิร์นถัดไปของคุณ
+จบเทิร์น: ได้รับทักษะ \<Retaliation\> (สุมาอี้) จนถึงช่วงเริ่มต้นเทิร์นถัดไปของคุณ
 
-> Enforced Skill Your unconverted scroll cards have unlimited range. / During your turn: - When you deal DMG with [Strike] or [Duel], increase the DMG dealt by 1. - When you use an unconverted scroll card, draw 1 card. - After another player's card(s) get discarded, obtain 1 of their cards. / After the 3 effects above activated a total of 3 times during a turn, nullify this skill for this turn. / End of turn: Gain the skill <Retaliation> (Sima Yi) until the start of your next turn.
+> Enforced Skill Your unconverted scroll cards have unlimited range. / During your turn: - When you deal DMG with [Strike] or [Duel], increase the DMG dealt by 1. - When you use an unconverted scroll card, draw 1 card. - After another player's card(s) get discarded, obtain 1 of their cards. / After the 3 effects above activated a total of 3 times during a turn, nullify this skill for this turn. / End of turn: Gain the skill \<Retaliation\> (Sima Yi) until the start of your next turn.
 
 **Transparent** — โปร่งใส
 
-หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือแล้วสลับไพ่ในมือกับผู้เล่นอีกคนที่ไม่มีไพ่ในมือมากกว่าคุณ
+หลังจากที่คุณได้รับ DMG คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือ แล้วสลับไพ่ในมือกับผู้เล่นอีกคนที่ไม่มีไพ่ในมือมากกว่าคุณ
 
 > After you take DMG, you may reveal your hand, then swap hand cards with another player who doesn't have more hand cards than you.
 
@@ -763,12 +763,12 @@ Preparation Phase: หากมีไพ่ [Carcass] บน General Card ใบ
 
 Enforced Skill เปิดใช้งานผลต่อไปนี้ตามจำนวนฝ่ายที่มีผู้เล่นบาดเจ็บในเกม:
 
-- 1+: คุณมีทักษะ <Reverent Aura> (ลิเตียน)
+- 1+: คุณมีทักษะ \<Reverent Aura\> (ลิเตียน)
 - 2+: หลังจากที่คุณได้รับ DMG ระหว่างคุณกับผู้สร้าง DMG ผู้เล่นที่มีไพ่ในมือน้อยกว่าจั่วไพ่ 1 ใบ
 - 3+: ช่วงเริ่มต้น Discard Phase: ได้รับจำนวนไพ่ในมือสูงสุด 4 ใบในเทิร์นนี้
 - 4+: เมื่อไพ่ใน Equipment Zone ของคุณออก ให้จั่วไพ่ 1 ใบ
 
-> Enforced Skill Activate the following effect(s) based on the # of faction(s) with wounded players in play: - 1+: You have the skill <Reverent Aura> (Li Dian). - 2+: After you take DMG, between you and the DMG dealer, the player with less hand cards draws 1 card. - 3+: Start of Discard Phase: Gain 4 max hand size this turn. - 4+: When card(s) leave your equipment zone, draw 1 card.
+> Enforced Skill Activate the following effect(s) based on the # of faction(s) with wounded players in play: - 1+: You have the skill \<Reverent Aura\> (Li Dian). - 2+: After you take DMG, between you and the DMG dealer, the player with less hand cards draws 1 card. - 3+: Start of Discard Phase: Gain 4 max hand size this turn. - 4+: When card(s) leave your equipment zone, draw 1 card.
 
 ---
 
@@ -789,7 +789,7 @@ Enforced Skill เปิดใช้งานผลต่อไปนี้ต�
 
 **Stash Up** — สะสมไว้ · Deputy Skill
 
-Deputy Skill เมื่อคุณได้รับไพ่ในช่วงนอกเทิร์นของคุณ คุณสามารถเลือกที่จะเก็บไพ่เหล่านี้เปิดเผยไว้ในมือเป็นไพ่ [Gold]
+Deputy Skill (-0.5 HP) เมื่อคุณได้รับไพ่ในช่วงนอกเทิร์นของคุณ คุณสามารถเลือกที่จะเก็บไพ่เหล่านี้เปิดเผยไว้ในมือเป็นไพ่ [Gold]
 
 ช่วงเริ่มต้น Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ [Gold] จำนวนเท่าใดก็ได้เพื่อสั่งให้ผู้เล่นที่บาดเจ็บที่มี HP ไม่สูงกว่าจำนวนไพ่ [Gold] ที่ทิ้ง ฟื้นฟู HP 1 หน่วย
 
@@ -806,9 +806,9 @@ Deputy Skill เมื่อคุณได้รับไพ่ในช่ว�
 หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ 1 ใบเพื่อเล็งผู้เล่นที่มีไพ่ พวกเขาเลือก:
 
 1. สั่งให้คุณได้รับไพ่ของพวกเขา 1 ใบ
-2. มอบไพ่ Equipment ให้คุณ 1 ใบ หากไพ่นั้นเป็นข้าวหลามตัด พวกเขาสามารถเลือกที่จะถือว่าเป็นการที่พวกเขาใช้ [Strike] ที่เล็งคุณ
+2. มอบไพ่ Equipment ให้คุณ 1 ใบ หากไพ่นั้นเป็นโพดำ พวกเขาสามารถเลือกที่จะถือว่าเป็นการที่พวกเขาใช้ [Strike] ที่เล็งคุณ
 
-> Once per Action Phase: You may discard 1 card to target a player with card(s). They choose: 1) Order you to obtain 1 of their cards. 2) Give you 1 equipment card. If that card was ♦, they may treat this as them using a [Strike] targeting you.
+> Once per Action Phase: You may discard 1 card to target a player with card(s). They choose: 1) Order you to obtain 1 of their cards. 2) Give you 1 equipment card. If that card was ♠, they may treat this as them using a [Strike] targeting you.
 
 ---
 
@@ -872,9 +872,9 @@ Action Phase: คุณสามารถเลือกที่จะมอบ
 
 ช่วงเริ่มต้น Action Phase ของผู้เล่นอีกคน: หากผู้เล่นปัจจุบันมีโทเค็น [Berserk] พวกเขาลบมัน แล้วสุ่มเปิดใช้งานผล 1 อย่างต่อไปนี้:
 
-1. พวกเขาได้รับ DMG 1 หน่วยจากคุณ และไม่สามารถเลือกคุณเป็นเป้าหมายของ [Strike] ในเทิร์นนี้
+1. พวกเขาได้รับ DMG ธาตุไฟ 1 หน่วยจากคุณ และไม่สามารถเลือกคุณเป็นเป้าหมายของ [Strike] ในเทิร์นนี้
 2. พวกเขาเสีย HP 1 หน่วย และลดจำนวนไพ่ในมือสูงสุดของพวกเขาลง 1 ในเทิร์นนี้
-3. คุณสุ่มรับไพ่จากมือและ Equipment Zone ของพวกเขาอย่างละ 1 ใบ
+3. คุณสุ่มรับไพ่จากมือ และ Equipment Zone ของพวกเขาอย่างละ 1 ใบ
 
 > The first time this hero is revealed, gain 3 [Berserk] tokens. / Action Phase: You may give 1 [Berserk] token to an enemy without a [Berserk] token. Once per player per turn: When you deal DMG to another player with a [Berserk] token, increase the DMG dealt by 1. / Start of another player's Action Phase: If the current player has a [Berserk] token, they remove it, then randomly activate 1 of the following effects: 1) They take 1 DMG from you, and cannot choose you as a target for [Strike] this turn. 2) They lose 1 HP, and reduce their max hand size by 1 this turn. 3) You randomly obtain 1 card each from their hand and equipment zone.
 
@@ -904,9 +904,9 @@ Enforced Skill หลังจากที่คุณได้รับ DMG ห
 
 **Intercept Intel** — สกัดข่าวกรอง
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะ Points Duel กับผู้เล่นอีกคนหนึ่ง หากคุณชนะ พวกเขามอบไพ่จาก play area ของพวกเขาให้คุณ 2 ใบ มิฉะนั้น มอบไพ่ 1 ใบให้พวกเขา จากนั้น คุณสามารถเลือกที่จะสั่งให้พวกเขาได้รับทักษะ <Intercept Intel (Fleeting)> จนจบเทิร์นถัดไปของพวกเขา
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะ Points Duel กับผู้เล่นอีกคนหนึ่ง หากคุณชนะ พวกเขามอบไพ่จาก play area ของพวกเขาให้คุณ 2 ใบ มิฉะนั้น มอบไพ่ 1 ใบให้พวกเขา จากนั้น คุณสามารถเลือกที่จะสั่งให้พวกเขาได้รับทักษะ \<Intercept Intel (Fleeting)\> จนจบเทิร์นถัดไปของพวกเขา
 
-> Once per Action Phase: You may point duel with another player. If you win, they give you 2 cards from their play area. Else, give 1 card to them. Then, you may order them to gain the skill <Intercept Intel (Fleeting)> until the end of their next turn.
+> Once per Action Phase: You may point duel with another player. If you win, they give you 2 cards from their play area. Else, give 1 card to them. Then, you may order them to gain the skill \<Intercept Intel (Fleeting)\> until the end of their next turn.
 
 **Intercept Intel** (Modify) — แก้ไขทักษะ
 
@@ -1015,9 +1015,9 @@ X ครั้งต่อเทิร์นของผู้เล่นใด
 
 **Emergency Support** — การสนับสนุนฉุกเฉิน
 
-เมื่อผู้เล่นเข้าสู่ Death's Door หรือหลังจากที่ผู้เล่นที่ได้รับการสนับสนุนได้รับไพ่จากคุณด้วยผลของ <Confident Repartee> คุณสามารถเลือกที่จะสั่งให้พวกเขาจั่วไพ่ 1 ใบ
+เมื่อผู้เล่นเข้าสู่ Death's Door หรือหลังจากที่ผู้เล่นที่ได้รับการสนับสนุนได้รับไพ่จากคุณด้วยผลของ \<Confident Repartee\> คุณสามารถเลือกที่จะสั่งให้พวกเขาจั่วไพ่ 1 ใบ
 
-> When a player enters death's door, or after a support player receives a card from you by the effect of <Confident Repartee>, you may order them to draw 1 card.
+> When a player enters death's door, or after a support player receives a card from you by the effect of \<Confident Repartee\>, you may order them to draw 1 card.
 
 ---
 

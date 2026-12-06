@@ -5,6 +5,8 @@ Game cards from the **central_deck** (TTS: Legends of the Three Kingdoms: Kingdo
 
 ---
 
+---
+
 ## Basic Card
 
 ### Dodge — Basic Card
@@ -36,21 +38,6 @@ Variants (12): 2 of Diamonds, 2 of Diamonds, 3 of Diamonds, 4 of Hearts, 6 of He
 
 ---
 
-### Strike — Basic Card
-
-Variants (30): 2 of Clubs, 3 of Clubs, 4 of Clubs, 4 of Clubs, 4 of Spades, 5 of Clubs, 5 of Diamonds, 6 of Clubs, 7 of Clubs, 7 of Spades, 7 of Spades, 8 of Clubs, 8 of Clubs, 8 of Spades, 8 of Spades, 8 of Spades, 9 of Clubs, 9 of Spades, 10 of Clubs, 10 of Diamonds, 10 of Hearts, 10 of Hearts, 10 of Spades, Jack of Clubs, Jack of Clubs, Jack of Diamonds, Jack of Hearts, Jack of Spades, Queen of Diamonds, Queen of Hearts
-
-![](../images/central_cards/Strike__115.jpg)
-
-ใช้เวลา: Action Phase
-เป้าหมาย: ผู้เล่นอื่นใดก็ได้ที่อยู่ใน Attack Range ของคุณ
-ผล: สร้าง DMG 1 หน่วยให้ผู้เล่นเป้าหมาย
-หมายเหตุ: ใช้ [Strike] ได้เพียงครั้งเดียวในแต่ละ Action Phase เว้นแต่จะระบุไว้เป็นอย่างอื่น
-
-> Timing: Action Phase / Target: Any other player within your attack range / Effect: Deals 1 DMG to the target player. / Notes: You can only use 1 [Strike] during each Action Phase unless otherwise specified.
-
----
-
 ### Strike (Fire) — Basic Card
 
 Variants (5): 4 of Diamonds, 4 of Hearts, 5 of Diamonds, 8 of Diamonds, 9 of Diamonds
@@ -78,6 +65,21 @@ Variants (9): 9 of Spades, 10 of Spades, Jack of Spades, 5 of Clubs, 6 of Clubs,
 หมายเหตุ: ใช้ [Strike] ได้เพียงครั้งเดียวในแต่ละ Action Phase เว้นแต่จะระบุไว้เป็นอย่างอื่น
 
 > Timing: Action Phase / Target: Any other player within your attack range / Effect: Deals 1 DMG of the Lightning element to the target player. / Notes: You can only use 1 [Strike] during each Action Phase unless otherwise specified.
+
+---
+
+### Strike — Basic Card
+
+Variants (30): 2 of Clubs, 3 of Clubs, 4 of Clubs, 4 of Clubs, 4 of Spades, 5 of Clubs, 5 of Diamonds, 6 of Clubs, 7 of Clubs, 7 of Spades, 7 of Spades, 8 of Clubs, 8 of Clubs, 8 of Spades, 8 of Spades, 8 of Spades, 9 of Clubs, 9 of Spades, 10 of Clubs, 10 of Diamonds, 10 of Hearts, 10 of Hearts, 10 of Spades, Jack of Clubs, Jack of Clubs, Jack of Diamonds, Jack of Hearts, Jack of Spades, Queen of Diamonds, Queen of Hearts
+
+![](../images/central_cards/Strike__115.jpg)
+
+ใช้เวลา: Action Phase
+เป้าหมาย: ผู้เล่นอื่นใดก็ได้ที่อยู่ใน Attack Range ของคุณ
+ผล: สร้าง DMG 1 หน่วยให้ผู้เล่นเป้าหมาย
+หมายเหตุ: ใช้ [Strike] ได้เพียงครั้งเดียวในแต่ละ Action Phase เว้นแต่จะระบุไว้เป็นอย่างอื่น
+
+> Timing: Action Phase / Target: Any other player within your attack range / Effect: Deals 1 DMG to the target player. / Notes: You can only use 1 [Strike] during each Action Phase unless otherwise specified.
 
 ---
 
@@ -212,9 +214,9 @@ Variants (3): King of Clubs, Queen of Clubs, Queen of Spades
 ระยะ: Unlimited
 เป้าหมาย: ผู้เล่นได้สูงสุด 2 คน
 สำหรับแต่ละเป้าหมาย เลือกที่จะ chain พวกเขาหรือปลด chain พวกเขา
-<Reforge> Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใบนี้ แล้วจั่วไพ่ 1 ใบ
+\<Reforge\> Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใบนี้ แล้วจั่วไพ่ 1 ใบ
 
-> Use Time: Action Phase / Range: Unlimited / Target: Up to 2 players / For each target, choose to chain them or unchain them. / <Reforge> Action Phase: You may discard this card, then draw 1 card.
+> Use Time: Action Phase / Range: Unlimited / Target: Up to 2 players / For each target, choose to chain them or unchain them. / \<Reforge\> Action Phase: You may discard this card, then draw 1 card.
 
 ---
 
@@ -243,9 +245,9 @@ Variants (2): 10 of Clubs, Queen of Spades
 ระยะ: Unlimited
 เป้าหมาย: ผู้เล่นทั้งหมดในฝ่ายหลักทั้งหมดหรือฝ่ายรองทั้งหมด
 สั่งให้เป้าหมายที่ถูก chain แต่ละคนจั่วไพ่ 1 ใบ จากนั้น chain เป้าหมายทั้งหมด
-<Reforge> Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใบนี้ แล้วจั่วไพ่ 1 ใบ
+\<Reforge\> Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใบนี้ แล้วจั่วไพ่ 1 ใบ
 
-> Use Time: Action Phase / Range: Unlimited / Target: All players in all major factions or all minor factions / Order each chained target to draw 1 card. Then, chain all targets. / <Reforge> Action Phase: You may discard this card, then draw 1 card.
+> Use Time: Action Phase / Range: Unlimited / Target: All players in all major factions or all minor factions / Order each chained target to draw 1 card. Then, chain all targets. / \<Reforge\> Action Phase: You may discard this card, then draw 1 card.
 
 ---
 
@@ -350,9 +352,9 @@ Variants (2): 3 of Clubs, 4 of Clubs
 ระยะ: Unlimited
 เป้าหมาย: ผู้เล่นอีกคน
 เลือกที่จะดู General Card ซ่อนอยู่ 1 ใบของเป้าหมายหรือดูไพ่ในมือทั้งหมดของพวกเขา
-<Reforge> Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใบนี้ แล้วจั่วไพ่ 1 ใบ
+\<Reforge\> Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ใบนี้ แล้วจั่วไพ่ 1 ใบ
 
-> Use Time: Action Phase / Range: Unlimited / Target: Another player / Choose to look at 1 of the target's hidden heroes or look at all of their hand cards. / <Reforge> Action Phase: You may discard this card, then draw 1 card.
+> Use Time: Action Phase / Range: Unlimited / Target: Another player / Choose to look at 1 of the target's hidden heroes or look at all of their hand cards. / \<Reforge\> Action Phase: You may discard this card, then draw 1 card.
 
 ---
 
@@ -461,22 +463,6 @@ Variant: Ace of Hearts
 
 ---
 
-### Ward (การป้องกัน) — Scroll
-
-Variants (2): Jack of Spades, King of Spades
-
-![](../images/central_cards/Ward__307.jpg)
-
-ใช้เวลา: เมื่อผู้เล่นกำลังจะทำตามผลของ Scroll Card
-ระยะ: Unlimited
-เป้าหมาย: ไม่มี
-ใช้ไพ่ใบนี้เพื่อตอบโต้ Scroll Card นั้น ลบล้างผลของ Scroll Card นั้นต่อผู้เล่นนั้น
-ไพ่ใบนี้ยังสามารถใช้เพื่อตอบโต้ [Ward] เพื่อยกเลิกผลของมันได้
-
-> Use Time: When a player would follow a scroll card's effect / Range: Unlimited / Target: None / This card is used in response to that scroll card. Nullify that scroll card's effects on that player. This card can also be used in response to a [Ward] to nullify its effects.
-
----
-
 ### Ward (Kingdom) (การป้องกัน (ราชอาณาจักร)) — Scroll
 
 Variants (4): Jack of Diamonds, King of Clubs, King of Clubs, Queen of Diamonds
@@ -490,6 +476,22 @@ Variants (4): Jack of Diamonds, King of Clubs, King of Clubs, Queen of Diamonds
 ไพ่ใบนี้ยังสามารถใช้เพื่อตอบโต้ [Ward] เพื่อยกเลิกผลของมันได้
 
 > Use Time: When a player would follow a scroll card's effect / Range: Unlimited / Target: None / This card is used in response to that scroll card. Nullify that scroll card's effects on that player or all players in that player's faction. This card can also be used in response to a [Ward] to nullify its effects.
+
+---
+
+### Ward (การป้องกัน) — Scroll
+
+Variants (2): Jack of Spades, King of Spades
+
+![](../images/central_cards/Ward__307.jpg)
+
+ใช้เวลา: เมื่อผู้เล่นกำลังจะทำตามผลของ Scroll Card
+ระยะ: Unlimited
+เป้าหมาย: ไม่มี
+ใช้ไพ่ใบนี้เพื่อตอบโต้ Scroll Card นั้น ลบล้างผลของ Scroll Card นั้นต่อผู้เล่นนั้น
+ไพ่ใบนี้ยังสามารถใช้เพื่อตอบโต้ [Ward] เพื่อยกเลิกผลของมันได้
+
+> Use Time: When a player would follow a scroll card's effect / Range: Unlimited / Target: None / This card is used in response to that scroll card. Nullify that scroll card's effects on that player. This card can also be used in response to a [Ward] to nullify its effects.
 
 ## Equipment Card
 
@@ -604,10 +606,6 @@ Variant: 3 of Clubs
 
 ---
 
-**Equipment Cards**
-
----
-
 ### Jade Seal (ตราหยก · Ace of Clubs) — Relic
 
 ![](../images/central_cards/Jade_Seal__245.jpg)
@@ -638,11 +636,11 @@ Attack Range: 5
 
 ![](../images/central_cards/Luminous_Pearl_of_Order__246.jpg)
 
-Enforced Skill หากคุณไม่มีทักษะ <Balance of Power> (ซุนกวน) คุณจะถูกถือว่ามีทักษะนั้น มิฉะนั้น ให้แก้ไข <Balance of Power> ของคุณ:
+Enforced Skill หากคุณไม่มีทักษะ \<Balance of Power\> (ซุนกวน) คุณจะถูกถือว่ามีทักษะนั้น มิฉะนั้น ให้แก้ไข \<Balance of Power\> ของคุณ:
 
 แก้ไข: "up to X cards" → "any # of cards" ("สูงสุด X ใบ" → "จำนวนเท่าใดก็ได้")
 
-> Enforced Skill If you don't have the skill <Balance of Power> (Sun Quan), you are treated as having that skill. Else, modify your <Balance of Power>: Modify: "up to X cards" → "any # of cards".
+> Enforced Skill If you don't have the skill \<Balance of Power\> (Sun Quan), you are treated as having that skill. Else, modify your \<Balance of Power\>: Modify: "up to X cards" → "any # of cards".
 
 ---
 
@@ -877,4 +875,3 @@ Attack Range: 1
 Enforced Skill [Strike] ที่คุณใช้ไม่จำกัดการใช้
 
 > Attack Range: 1 / Enforced Skill [Strike]s you use ignore use limit.
-

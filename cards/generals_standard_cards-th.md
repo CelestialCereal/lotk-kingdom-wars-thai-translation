@@ -39,9 +39,9 @@ End Phase: คุณสามารถเลือก:
 
 **Wings of a Crane** — ปีกนกกระเรียน · Tactical Skill
 
-Tactical Skill พันธมิตรทั้งหมดที่อยู่ใน (Lineup) formation กับคุณจะได้รับทักษะ <Afterimage>
+Tactical Skill พันธมิตรทั้งหมดที่อยู่ใน (Lineup) formation กับคุณจะได้รับทักษะ \<Afterimage\>
 
-> Tactical Skill All allies in a (Lineup) formation with you gain the skill <Afterimage>.
+> Tactical Skill All allies in a (Lineup) formation with you gain the skill \<Afterimage\>.
 
 **Afterimage** — ภาพสะท้อน · Enforced Skill
 
@@ -132,15 +132,15 @@ End Phase ของผู้เล่นใดก็ได้: หากคุ�
 
 **Overtaxation** — รีดภาษีหนัก
 
-ช่วงเริ่มต้น Draw Phase: หาก HP ของคุณเป็น 1 หรือคุณไม่มีไพ่ในมือคุณสามารถเลือกที่จะรับไพ่ 1 ใบจาก play area ของผู้เล่นอื่นแต่ละคนแทนการจั่วไพ่
+ช่วงเริ่มต้น Draw Phase: หาก HP ของคุณเป็น 1 หรือคุณไม่มีไพ่ในมือ คุณสามารถเลือกที่จะรับไพ่ 1 ใบจาก play area ของผู้เล่นอื่นแต่ละคนแทนการจั่วไพ่
 
 > Start of Draw Phase: If your HP is 1 or if you have no hand cards, you may obtain 1 card from each other players' play area instead of drawing cards.
 
 **Tyrant** — ทรราช · Commander Skill / Enforced Skill
 
-Commander Skill Enforced Skill ช่วงท้าย Action Phase: หากคุณมี Deputy ให้ลบ Deputy ของคุณออก จากนั้นหากทำเช่นนั้น ให้เพิ่ม HP สูงสุดของคุณขึ้น 3 หน่วย ฟื้นฟู HP 3 หน่วย แล้วได้รับทักษะ <Collapse>
+Commander Skill Enforced Skill ช่วงท้าย Action Phase: หากคุณมี Deputy ให้ลบ Deputy ของคุณออก จากนั้นหากทำเช่นนั้น ให้เพิ่ม HP สูงสุดของคุณขึ้น 3 หน่วย ฟื้นฟู HP 3 หน่วย แล้วได้รับทักษะ \<Collapse\>
 
-> Commander Skill Enforced Skill End of Action Phase: If you have a deputy, remove your deputy, then if you do, increase your max HP by 3, heal 3 HP, then gain the skill <Collapse>.
+> Commander Skill Enforced Skill End of Action Phase: If you have a deputy, remove your deputy, then if you do, increase your max HP by 3, heal 3 HP, then gain the skill \<Collapse\>.
 
 **Collapse** — ล่มสลาย · Enforced Skill
 
@@ -205,16 +205,16 @@ Enforced Skill หลังจากที่คุณกลายเป็น�
 
 หนึ่งครั้งต่อ Action Phase ของพันธมิตรอีกคน: พวกเขาสามารถเลือกที่จะมอบไพ่ในมือ 1 ใบให้คุณ แล้วทิ้งไพ่ 1 ใบ จากนั้นเลือกที่จะได้รับทักษะ 1 อย่างต่อไปนี้จนจบเทิร์น:
 
-- <Warrior Saint> (กวนอู)
-- <Warcry> (เตียวหุย)
-- <Dragon's Heart> (จูล่ง)
-- <Iron Cavalry> (ม้าเฉียว)
-- <Fearsome Archer> (ฮองตง)
-- <Insanity Streak> (อุยเอี๋ยน)
+- \<Warrior Saint\> (กวนอู)
+- \<Warcry\> (เตียวหุย)
+- \<Dragon's Heart\> (จูล่ง)
+- \<Iron Cavalry\> (ม้าเฉียว)
+- \<Fearsome Archer\> (ฮองตง)
+- \<Insanity Streak\> (อุยเอี๋ยน)
 
 ทักษะที่ได้รับด้วยวิธีนี้จะถูกลบล้างหากและเมื่อทักษะเดียวกันนั้นอยู่ในเกม
 
-> Once per another ally's Action Phase: They may give you 1 hand card, then discard 1 card, then choose to gain 1 of the following skills until the end of the turn: <Warrior Saint> (Guan Yu), <Warcry> (Zhang Fei), <Dragon's Heart> (Zhao Yun), <Iron Cavalry> (Ma Chao), <Fearsome Archer> (Huang Zhong), <Insanity Streak> (Wei Yan). Skills gained this way gets nullified if and when the same skill is in play.
+> Once per another ally's Action Phase: They may give you 1 hand card, then discard 1 card, then choose to gain 1 of the following skills until the end of the turn: \<Warrior Saint\> (Guan Yu), \<Warcry\> (Zhang Fei), \<Dragon's Heart\> (Zhao Yun), \<Iron Cavalry\> (Ma Chao), \<Fearsome Archer\> (Huang Zhong), \<Insanity Streak\> (Wei Yan). Skills gained this way gets nullified if and when the same skill is in play.
 
 ---
 
@@ -277,9 +277,9 @@ Limited Skill หลังจากที่คุณสร้าง DMG หา�
 
 **Righteous Bravery** — ความกล้าหาญอันชอบธรรม · Enforced Skill
 
-Enforced Skill หลังจากที่คุณได้รับ DMG จากไพ่ หาก <Military Glory> ยังไม่ถูกใช้และไพ่นั้นไม่ใช่สีแดง ให้จั่วไพ่ 1 ใบ; หาก <Military Glory> ถูกใช้แล้วและไพ่นั้นไม่ใช่สีดำ ผู้ที่ทำให้เกิด DMG จั่วไพ่ 1 ใบ
+Enforced Skill หลังจากที่คุณได้รับ DMG จากไพ่ หาก \<Military Glory\> ยังไม่ถูกใช้และไพ่นั้นไม่ใช่สีแดง ให้จั่วไพ่ 1 ใบ; หาก \<Military Glory\> ถูกใช้แล้วและไพ่นั้นไม่ใช่สีดำ ผู้ที่ทำให้เกิด DMG จั่วไพ่ 1 ใบ
 
-> Enforced Skill After you take DMG from a card, if <Military Glory> is unused and the card is not red, draw 1 card; if <Military Glory> has been used and the card is not black, the DMG dealer draws 1 card.
+> Enforced Skill After you take DMG from a card, if \<Military Glory\> is unused and the card is not red, draw 1 card; if \<Military Glory\> has been used and the card is not black, the DMG dealer draws 1 card.
 
 ---
 
@@ -349,9 +349,9 @@ Enforced Skill ช่วงเริ่มต้น Discard Phase ของพ�
 
 **Surviving Heirs** — สืบสานทายาท
 
-Action Phase: คุณสามารถเลือกที่จะลบ General Card ใบนี้ หากทำเช่นนั้น เล็งผู้เล่นคนหนึ่ง พวกเขาจะได้รับทักษะ <Bravery> หากคุณเล็งผู้เล่นอีกคน พวกเขาจั่วไพ่ 2 ใบ
+Action Phase: คุณสามารถเลือกที่จะลบ General Card ใบนี้ หากทำเช่นนั้น เล็งผู้เล่นคนหนึ่ง พวกเขาจะได้รับทักษะ \<Bravery\> หากคุณเล็งผู้เล่นอีกคน พวกเขาจั่วไพ่ 2 ใบ
 
-> Action Phase: You may remove this hero. If you do, target a player, they gain the skill <Bravery>. If you targeted another player, they draw 2 cards.
+> Action Phase: You may remove this hero. If you do, target a player, they gain the skill \<Bravery\>. If you targeted another player, they draw 2 cards.
 
 **Bravery** — ความกล้าหาญ
 
@@ -461,7 +461,7 @@ Limited Skill Action Phase: คุณสามารถเลือกที่�
 
 **Elimination Plan** — แผนการกำจัด
 
-หลังจากที่เลือกเป้าหมายด้วยไพ่ที่ไม่ใช่ไพ่ Equipment คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือของคุณ หากทำเช่นนั้นและคุณไม่มี Basic Card ในมือให้จั่วไพ่เท่ากับจำนวนเป้าหมายของไพ่นั้น
+หลังจากที่เลือกเป้าหมายด้วยไพ่ที่ไม่ใช่ไพ่ Equipment คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือของคุณ หากทำเช่นนั้นและคุณไม่มี Basic Card ในมือ ให้จั่วไพ่เท่ากับจำนวนเป้าหมายของไพ่นั้น
 
 > After choosing target(s) with a non-equipment card, you may reveal your hand. If you do, and you have no basic cards in hand, draw cards equal to the # of targets of that card.
 
@@ -600,9 +600,9 @@ Preparation Phase: คุณสามารถเลือกที่จะจ�
 
 **Untimely Demise** — สิ้นชีพก่อนวัยอันควร · Deputy Skill
 
-Deputy Skill (-0.5 HP) Preparation Phase: หาก HP ของคุณเป็น 1 ให้ได้รับทักษะ <Dashing Hero> (จิวยี่) และ <Warrior's Spirit> (ซุนเกี๋ยน) จนจบเทิร์นนี้
+Deputy Skill (-0.5 HP) Preparation Phase: หาก HP ของคุณเป็น 1 ให้ได้รับทักษะ \<Dashing Hero\> (จิวยี่) และ \<Warrior's Spirit\> (ซุนเกี๋ยน) จนจบเทิร์นนี้
 
-> Deputy Skill (-0.5 HP) Preparation Phase: If your HP is 1, gain the skills <Dashing Hero> (Zhou Yu) and <Warrior's Spirit> (Sun Jian) until the end of this turn.
+> Deputy Skill (-0.5 HP) Preparation Phase: If your HP is 1, gain the skills \<Dashing Hero\> (Zhou Yu) and \<Warrior's Spirit\> (Sun Jian) until the end of this turn.
 
 ---
 
@@ -643,9 +643,9 @@ Enforced Skill เมื่อผู้เล่นอีกคนจะทิ�
 
 **Advancement** — รุกคืบ
 
-End Phase: คุณสามารถเลือกที่จะจั่วไพ่ 2 ใบ จากนั้น ทิ้งไพ่ในมือจนกว่าคุณจะมีไพ่ในมือไม่เกิน X ใบ (X = จำนวนครั้งที่คุณเปิดใช้งาน <Unorthodox Policy> ในเทิร์นนี้)
+End Phase: คุณสามารถเลือกที่จะจั่วไพ่ 2 ใบ จากนั้น ทิ้งไพ่ในมือจนกว่าคุณจะมีไพ่ในมือไม่เกิน X ใบ (X = จำนวนครั้งที่คุณเปิดใช้งาน \<Unorthodox Policy\> ในเทิร์นนี้)
 
-> End Phase: You may draw 2 cards. Then, discard hand cards until you have at most X hand cards. (X = The # of times you've activated <Unorthodox Policy> this turn).
+> End Phase: You may draw 2 cards. Then, discard hand cards until you have at most X hand cards. (X = The # of times you've activated \<Unorthodox Policy\> this turn).
 
 ---
 
@@ -697,15 +697,15 @@ Limited Skill Action Phase: คุณสามารถเลือกที่�
 
 **Survey** — สำรวจตรวจสอบ
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือของคุณ หากไพ่ที่เปิดเผยทั้งหมดมีดอกต่างกัน ให้จั่วไพ่ 2 ใบ แล้วเปิดเผยไพ่ในมือของคุณอีกครั้ง หาก มือของคุณมีครบทั้ง 4 ดอกจากการจั่วด้วยวิธีนี้ (โดยที่ก่อนหน้านี้ยังไม่มี) ให้ข้าม Discard Phase ของคุณในเทิร์นนี้
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเปิดเผยไพ่ในมือของคุณ หากไพ่ที่เปิดเผยทั้งหมดมีดอกต่างกัน ให้จั่วไพ่ 2 ใบ แล้วเปิดเผยไพ่ในมือของคุณอีกครั้ง หากมือของคุณมีครบทั้ง 4 ดอกจากการจั่วด้วยวิธีนี้ (โดยที่ก่อนหน้านี้ยังไม่มี) ให้ข้าม Discard Phase ของคุณในเทิร์นนี้
 
 > Once per Action Phase: You may reveal your hand. If all revealed cards are of different suits, draw 2 cards, then reveal your hand again. If your hand now contains all 4 suits due to drawing this way (while it didn't before), skip your Discard Phase this turn.
 
 **Right One's Wrongs** — แก้ไขความผิดพลาด
 
-หนึ่งครั้งต่อเทิร์นของผู้เล่นใดก็ได้: หลังจากที่คุณกลายเป็นเป้าหมายของ [Strike] หรือ Scroll Card มาตรฐาน หากผู้ใช้เป็นผู้เล่นอีกคน คุณสามารถเลือกที่จะ <Reforge> ไพ่ 2 ใบ หากไพ่ทั้ง 2 ใบนี้มีประเภทต่างจากไพ่ที่กำลังใช้อยู่ หลังจากที่ไพ่นั้นสรุปผล ให้คุณรับมัน
+หนึ่งครั้งต่อเทิร์นของผู้เล่นใดก็ได้: หลังจากที่คุณกลายเป็นเป้าหมายของ [Strike] หรือ Scroll Card มาตรฐาน หากผู้ใช้เป็นผู้เล่นอีกคน คุณสามารถเลือกที่จะ \<Reforge\> ไพ่ 2 ใบ หากไพ่ทั้ง 2 ใบนี้มีประเภทต่างจากไพ่ที่กำลังใช้อยู่ หลังจากที่ไพ่นั้นสรุปผล ให้คุณรับมัน
 
-> Once per any player's turn: After you become the target of a [Strike] or a standard scroll card, if the user is another player, you may <Reforge> 2 cards. If these 2 cards are both of different types than the card being used, after that card resolves, you obtain it.
+> Once per any player's turn: After you become the target of a [Strike] or a standard scroll card, if the user is another player, you may \<Reforge\> 2 cards. If these 2 cards are both of different types than the card being used, after that card resolves, you obtain it.
 
 ---
 
@@ -926,15 +926,15 @@ Action Phase ของผู้เล่นใดก็ได้: หลัง�
 
 **End All Sorrows** — ยุติความโศกเศร้าทั้งปวง
 
-ช่วงท้าย Action Phase: หากคุณมีไพ่ในมือคุณสามารถเลือกที่จะทิ้งไพ่ในมือทั้งหมด แล้วจั่วไพ่จนมีไพ่ในมือเท่ากับ HP สูงสุดของคุณ
+ช่วงท้าย Action Phase: หากคุณมีไพ่ในมือ คุณสามารถเลือกที่จะทิ้งไพ่ในมือทั้งหมด แล้วจั่วไพ่จนมีไพ่ในมือเท่ากับ HP สูงสุดของคุณ
 
 > End of Action Phase: If you have hand card(s), you may discard all hand cards, then draw until you have as many hand cards as your max HP.
 
 **Lotus Blessing** — พรแห่งดอกบัว
 
-เมื่อคุณตาย คุณสามารถเลือกที่จะสั่งให้ผู้เล่นอีกคนได้รับความสามารถ <Raise The Flames>
+เมื่อคุณตาย คุณสามารถเลือกที่จะสั่งให้ผู้เล่นอีกคนได้รับความสามารถ \<Raise The Flames\>
 
-> When you die, you may order another player to gain the ability <Raise The Flames>.
+> When you die, you may order another player to gain the ability \<Raise The Flames\>.
 
 **Raise The Flames** — โหมเปลวเพลิง · Enforced Skill
 

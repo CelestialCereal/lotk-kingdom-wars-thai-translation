@@ -70,7 +70,7 @@ End Phase: คุณสามารถเลือกที่จะจั่ว
 
 **Renowned Beauty** — ความงามอันเลื่องชื่อ
 
-Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ใดก็ได้เป็น [Apathy]
+Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ข้าวหลามตัดใดก็ได้เป็น [Apathy]
 
 > Action Phase: You may use any card as [Apathy].
 
@@ -181,7 +181,7 @@ Action Phase: คุณสามารถเลือกที่จะใช้
 
 **Warrior Saint** — นักบุญนักรบ
 
-คุณสามารถเลือกที่จะใช้/เล่นไพ่สีแดงใดก็ได้เป็น [Strike] [Strike] ที่คุณใช้มีระยะไม่จำกัด
+คุณสามารถเลือกที่จะใช้/เล่นไพ่สีแดงใดก็ได้เป็น [Strike] [Strike] ข้าวหลามตัดที่คุณใช้มีระยะไม่จำกัด
 
 > You may use/play any red card as [Strike]. / [Strike]s you use have unlimited range.
 
@@ -199,7 +199,7 @@ Action Phase: คุณสามารถเลือกที่จะใช้
 
 **Exfoliation** — การขัดผิว
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอื่นได้สูงสุด 3 คนที่มีไพ่ ทิ้งไพ่ของคุณเองและของเป้าหมายแต่ละคนคนละ 1 ใบ (คุณไม่สามารถเล็งผู้เล่น 2 คนขึ้นไปจากฝ่ายเดียวกันด้วยผลนี้) จากนั้น ผู้เล่นแต่ละคนที่ถูกทิ้งไพ่จะจั่วไพ่ 1 ใบ
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอื่นได้สูงสุด 3 คนที่มีไพ่ ทิ้งไพ่ของคุณเองและของเป้าหมายแต่ละคนคนละ 1 ใบ (คุณไม่สามารถเล็งผู้เล่น 2 คนขึ้นไปจากฝ่ายเดียวกันด้วยผลนี้) จากนั้น ผู้เล่นแต่ละคนที่ถูกทิ้งไพ่โพดำจะจั่วไพ่ 1 ใบ
 
 > Once per Action Phase: You may target up to 3 other players who has card(s), discard 1 card of yourself and each of the targets (You cannot target 2 or more people from the same faction with this effect). Then, each player who had a card discarded draws 1 card.
 
@@ -264,15 +264,15 @@ Enforced Skill Scroll Card ของคุณมีระยะไม่จำ�
 
 **Continue Legacy** — สืบทอดความรุ่งโรจน์ · Deputy Skill
 
-Deputy Skill หาก Commander ของคุณมีทักษะ <Stargazing> ให้แก้ไขให้เป็น: "X = จำนวนผู้เล่นที่ยังมีชีวิต สูงสุด 5" → "X = 5" มิฉะนั้นให้ได้รับทักษะ <Stargazing> (จูกัดเหลียง)
+Deputy Skill (-0.5 HP) หาก Commander ของคุณมีทักษะ \<Stargazing\> ให้แก้ไขให้เป็น: "X = จำนวนผู้เล่นที่ยังมีชีวิต สูงสุด 5" → "X = 5" มิฉะนั้นให้ได้รับทักษะ \<Stargazing\> (จูกัดเหลียง)
 
-> Deputy Skill: If your commander has the skill <Stargazing>, modify it: "X is the # of players alive, max. 5" → "X = 5". Otherwise, gain the skill <Stargazing> (Zhuge Liang).
+> Deputy Skill: If your commander has the skill \<Stargazing\>, modify it: "X is the # of players alive, max. 5" → "X = 5". Otherwise, gain the skill \<Stargazing\> (Zhuge Liang).
 
 **Overturn Heaven** — ผกพลิกฟ้า · Commander Skill / Tactical Skill
 
-Commander Skill / Tactical Skill: ในระหว่างเทิร์นของพันธมิตรที่อยู่ใน (Lineup) formation กับคุณ คุณจะมีทักษะ <Insight> (จูกัดเหลียง)
+Commander Skill / Tactical Skill: ในระหว่างเทิร์นของพันธมิตรที่อยู่ใน (Lineup) formation กับคุณ คุณจะมีทักษะ \<Insight\> (จูกัดเหลียง)
 
-> Tactical Skill: During the turn of an ally in a (Lineup) formation with you, you have the skill <Insight> (Kong Ming).
+> Tactical Skill: During the turn of an ally in a (Lineup) formation with you, you have the skill \<Insight\> (Kong Ming).
 
 ---
 
@@ -364,7 +364,7 @@ Enforced Skill เมื่อคุณได้รับ DMG หากผู้
 
 **Prudent Kindness** — ความเมตตาอันรอบคอบ
 
-เมื่อคุณฟื้นฟู HP 1 หน่วย คุณสามารถเลือกที่จะสั่งให้ผู้เล่นอีกคนจั่วไพ่ 1 ใบ หากพวกเขาไม่มีไพ่ในมือพวกเขาจะจั่วไพ่ 2 ใบแทน
+เมื่อคุณฟื้นฟู HP 1 หน่วย คุณสามารถเลือกที่จะสั่งให้ผู้เล่นอีกคนจั่วไพ่ 1 ใบ หากพวกเขาไม่มีไพ่ในมือ พวกเขาจะจั่วไพ่ 2 ใบแทน
 
 > When you heal 1 HP, you may order another player to draw 1 card. If they had no hand cards, they draw 2 cards instead.
 
@@ -416,7 +416,7 @@ Referred Skill เมื่อคุณเล็งผู้เล่นด้�
 
 **Self-Discipline** — วินัยตนเอง · Enforced Skill
 
-ช่วงเริ่มต้น Discard Phase: หากคุณไม่ได้ใช้ไพ่ 2 ใบที่มีสีต่างกันในเทิร์นนี้ ให้เพิ่มจำนวนไพ่ในมือสูงสุดของคุณขึ้น 4 จนจบเทิร์น
+Enforced Skill ช่วงเริ่มต้น Discard Phase: หากคุณไม่ได้ใช้ไพ่ 2 ใบที่มีสีต่างกันในเทิร์นนี้ ให้เพิ่มจำนวนไพ่ในมือสูงสุดของคุณขึ้น 4 จนจบเทิร์น
 
 > Start of Discard Phase: If you haven't used 2 cards with different colors this turn, increase your max hand size by 4 until the end of the turn.
 
@@ -452,7 +452,7 @@ Draw Phase: คุณสามารถเลือกที่จะจั่�
 
 **Modesty** — ความถ่อมตน · Enforced Skill
 
-เมื่อคุณกลายเป็นเป้าหมายของ [Snatch] หรือ [Apathy] ให้นำตัวเองออกจากการเป็นเป้าหมาย
+Enforced Skill เมื่อคุณกลายเป็นเป้าหมายของ [Snatch] หรือ [Apathy] ให้นำตัวเองออกจากการเป็นเป้าหมาย
 
 > When you become a target of [Snatch] or [Apathy], remove yourself as a target.
 
@@ -497,7 +497,7 @@ Enforced Skill คุณถือว่าผู้เล่นคนอื่�
 
 **Foreign Power** — อำนาจต่างถิ่น · Limited Skill
 
-Action Phase: คุณสามารถเลือกที่จะสั่งให้พันธมิตรทั้งหมดจั่วไพ่ 3 ใบ จากนั้น หากฝ่ายของคุณเป็นฝ่ายที่มีผู้เล่นน้อยที่สุด ให้ฟื้นฟู HP 1 หน่วย
+Limited Skill Action Phase: คุณสามารถเลือกที่จะสั่งให้พันธมิตรทั้งหมดจั่วไพ่ 3 ใบ จากนั้น หากฝ่ายของคุณเป็นฝ่ายที่มีผู้เล่นน้อยที่สุด ให้ฟื้นฟู HP 1 หน่วย
 
 > Action Phase: You may order all allies to draw 3 cards. Then, if your faction is one of those with the least players, you heal 1 HP.
 
@@ -808,9 +808,9 @@ Draw Phase: คุณสามารถเลือกที่จะทำ Judg
 
 **Chaotic Assault** — การบุกโกลาหล
 
-Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ในมือใดก็ได้ 2 ใบเป็น [Thousand Arrows] เมื่อพันธมิตรอีกคนตอบโต้ [Thousand Arrows] นี้ด้วย [Dodge] พวกเขาสามารถเลือกที่จะจั่วไพ่ 1 ใบ ไพ่ทั้งหมดที่มีดอกเดียวกับไพ่ที่ใช้สำหรับ <Chaotic Assault> ไม่สามารถใช้สำหรับ <Chaotic Assault> ได้จนจบเทิร์น
+Action Phase: คุณสามารถเลือกที่จะใช้ไพ่ในมือใดก็ได้ 2 ใบเป็น [Thousand Arrows] เมื่อพันธมิตรอีกคนตอบโต้ [Thousand Arrows] นี้ด้วย [Dodge] พวกเขาสามารถเลือกที่จะจั่วไพ่ 1 ใบ ไพ่ทั้งหมดที่มีดอกเดียวกับไพ่ที่ใช้สำหรับ \<Chaotic Assault\> ไม่สามารถใช้สำหรับ \<Chaotic Assault\> ได้จนจบเทิร์น
 
-> Action Phase: You may use any 2 hand cards as [Thousand Arrows]. When another ally responds to this [Thousand Arrows] with a [Dodge], they may draw 1 card. All cards with the same suit(s) as the cards used for <Chaotic Assault> cannot be used for <Chaotic Assault> until the end of the turn.
+> Action Phase: You may use any 2 hand cards as [Thousand Arrows]. When another ally responds to this [Thousand Arrows] with a [Dodge], they may draw 1 card. All cards with the same suit(s) as the cards used for \<Chaotic Assault\> cannot be used for \<Chaotic Assault\> until the end of the turn.
 
 ---
 
@@ -849,7 +849,7 @@ Enforced Skill [Strike] ที่คุณใช้จะไม่ถูกจ�
 
 คุณสามารถเลือกที่จะทิ้งไพ่ 1 ใบเพื่อข้ามช่วงใดก็ได้ในเทิร์นของคุณ ยกเว้น Preparation Phase และ End Phase จากนั้น หากช่วงที่คุณข้ามคือ:
 
-- Draw Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอื่นได้สูงสุด 2 คนด้วยไพ่ในมือแล้วรับไพ่ในมือ 1 ใบจากเป้าหมายแต่ละคน
+- Draw Phase: คุณสามารถเลือกที่จะเล็งผู้เล่นอื่นได้สูงสุด 2 คนด้วยไพ่ในมือ แล้วรับไพ่ในมือ 1 ใบจากเป้าหมายแต่ละคน
 - Action Phase: คุณสามารถเลือกที่จะย้ายไพ่ 1 ใบจาก Equipment Zone หรือ Judgement Zone ของผู้เล่นใดก็ได้ไปยัง zone ที่เหมาะสมใน play area ของผู้เล่นที่ไม่ใช่พวกเขา
 
 > You may discard 1 card to skip any phase during your turn, except for the Preparation Phase and the End Phase. Then, if the phase you skipped is the: - Draw Phase: You may target up to 2 other players with hand cards, then obtain 1 hand card from each target. - Action Phase: You may move 1 card from any player's equipment or judgement zone to a viable zone in the play area of a player other than them.
@@ -930,7 +930,7 @@ Enforced Skill เมื่อคุณเข้าสู่ Death's Door ให
 
 **Embolden** — เสริมพลัง
 
-End Phase ของผู้เล่นใดก็ได้: หากพวกเขาไม่มีไพ่ในมือคุณสามารถเลือกที่จะสั่งให้พวกเขาจั่วไพ่ 2 ใบ แล้วคุณเสีย HP 1 หน่วย
+End Phase ของผู้เล่นใดก็ได้: หากพวกเขาไม่มีไพ่ในมือ คุณสามารถเลือกที่จะสั่งให้พวกเขาจั่วไพ่ 2 ใบ แล้วคุณเสีย HP 1 หน่วย
 
 > Any player's End Phase: If they have no hand cards, you may order them to draw 2 cards, then you lose 1 HP.
 
@@ -969,7 +969,7 @@ Preparation Phase: คุณสามารถเลือกที่จะด�
 
 **Empty Town** — เมืองร้าง · Enforced Skill
 
-Enforced Skill ขณะที่คุณไม่มีไพ่ในมือเมื่อคุณกลายเป็นเป้าหมายของ [Strike] หรือ [Duel] ให้นำตัวเองออกจากการเป็นเป้าหมาย เมื่อคุณได้รับไพ่นอกเทิร์นของคุณ หากคุณไม่มีไพ่ในมือให้วางพวกมันบน General Card ใบนี้เป็นไพ่ [Guqin] ช่วงเริ่มต้น Draw Phase: รับไพ่ [Guqin] ทั้งหมดบน General Card ใบนี้
+Enforced Skill ขณะที่คุณไม่มีไพ่ในมือ เมื่อคุณกลายเป็นเป้าหมายของ [Strike] หรือ [Duel] ให้นำตัวเองออกจากการเป็นเป้าหมาย เมื่อคุณได้รับไพ่นอกเทิร์นของคุณ หากคุณไม่มีไพ่ในมือ ให้วางพวกมันบน General Card ใบนี้เป็นไพ่ [Guqin] ช่วงเริ่มต้น Draw Phase: รับไพ่ [Guqin] ทั้งหมดบน General Card ใบนี้
 
 > Enforced Skill While you have no hand cards, when you become a target of [Strike] or [Duel], remove yourself as a target. When you receive cards outside your turn, if you have no hand cards, place them on this hero as [Guqin] cards. Start of Draw Phase: Obtain all [Guqin] cards on this hero.
 

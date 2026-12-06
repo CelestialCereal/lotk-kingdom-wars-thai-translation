@@ -48,9 +48,9 @@ Emperor Skill Enforced Skill คุณมี [Great Ensign of The Tiger Quintet]
 
 **Royal Proclamation** — พระราชโองการ · Limited Skill
 
-Limited Skill เมื่อคุณเข้าสู่ Death's Door คุณสามารถเลือกที่จะจั่วไพ่จนมีไพ่ในมือเท่ากับ HP สูงสุดของคุณ ฟื้นฟูให้ HP กลับมาเป็น 2 หน่วย จากนั้นสูญเสียทักษะ <Grant Weaponry> และได้รับทักษะ <Benevolence> (เล่าปี่)
+Limited Skill เมื่อคุณเข้าสู่ Death's Door คุณสามารถเลือกที่จะจั่วไพ่จนมีไพ่ในมือเท่ากับ HP สูงสุดของคุณ ฟื้นฟูให้ HP กลับมาเป็น 2 หน่วย จากนั้นสูญเสียทักษะ \<Grant Weaponry\> และได้รับทักษะ \<Benevolence\> (เล่าปี่)
 
-> Limited Skill When you enter death's door, you may draw until you have as many hand cards as your max HP, heal to 2 HP, then lose the skill <Grant Weaponry> and gain the skill <Benevolence> (Liu Bei).
+> Limited Skill When you enter death's door, you may draw until you have as many hand cards as your max HP, heal to 2 HP, then lose the skill \<Grant Weaponry\> and gain the skill \<Benevolence\> (Liu Bei).
 
 ---
 
@@ -66,9 +66,9 @@ Emperor Skill Enforced Skill คุณมี [Beacon Map to The River of Fate]
 
 **Acquire Wealth** — สะสมความมั่งคั่ง
 
-หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ในมือ 1 ใบเพื่อเปิดเผยไพ่ X ใบบนสุดของ Deck จากนั้นรับไพ่ที่เปิดเผยทั้งหมดที่มีประเภทเดียวกับไพ่ที่ทิ้ง แล้วส่งไพ่ที่เหลือไปยัง discard pile จากนั้น หากคุณได้รับไพ่มากกว่า 3 ใบในครั้งเดียวด้วยวิธีนี้ ให้สูญเสียทักษะนี้และได้รับทักษะ <Balance of Power> (ซุนกวน) (X = จำนวนไพ่ [Beacon Fire] + จำนวนไพ่ทั้งหมดใน Equipment Zone ของพันธมิตรทุกคน)
+หนึ่งครั้งต่อ Action Phase: คุณสามารถเลือกที่จะทิ้งไพ่ในมือ 1 ใบเพื่อเปิดเผยไพ่ X ใบบนสุดของ Deck จากนั้นรับไพ่ที่เปิดเผยทั้งหมดที่มีประเภทเดียวกับไพ่ที่ทิ้ง แล้วส่งไพ่ที่เหลือไปยัง discard pile จากนั้น หากคุณได้รับไพ่มากกว่า 3 ใบในครั้งเดียวด้วยวิธีนี้ ให้สูญเสียทักษะนี้และได้รับทักษะ \<Balance of Power\> (ซุนกวน) (X = จำนวนไพ่ [Beacon Fire] + จำนวนไพ่ทั้งหมดใน Equipment Zone ของพันธมิตรทุกคน)
 
-> Once per Action Phase: You may discard 1 hand card to reveal X cards from the top of the deck, then obtain all revealed cards of the same type as the discarded card, then send the rest to the discard pile. Then, if you obtained more than 3 cards at once this way, lose this skill and gain the skill <Balance of Power> (Sun Quan). (X = The # of [Beacon Fire] cards + The total # of cards in all allies' equipment zones)
+> Once per Action Phase: You may discard 1 hand card to reveal X cards from the top of the deck, then obtain all revealed cards of the same type as the discarded card, then send the rest to the discard pile. Then, if you obtained more than 3 cards at once this way, lose this skill and gain the skill \<Balance of Power\> (Sun Quan). (X = The # of [Beacon Fire] cards + The total # of cards in all allies' equipment zones)
 
 **Personal Treasure** — สมบัติส่วนพระองค์ · Enforced Skill
 
@@ -171,10 +171,10 @@ Preparation Phase ของพันธมิตรใดก็ได้: ผู
 
 - **Warrior Saint** — นักบุญนักรบ (กวนอู): แก้ไข: "ไพ่สีแดงใดก็ได้" → "ไพ่ใดก็ได้"
 - **Warcry** — ร้องคำราม (เตียวหุย): เพิ่ม: "หลังจากที่คุณเลือกเป้าหมายด้วย [Strike] ให้ลบล้างผลของไพ่ป้องกันทั้งหมดของเป้าหมายจนกว่า [Strike] นี้จะสรุปผล"
-- **Dragon's Heart** — หัวใจมังกร (จูล่ง): เพิ่ม: "หลังจากที่ใช้ [Strike] หรือ [Dodge] โดยใช้ผลของ <Dragon's Heart> ให้จั่วไพ่ 1 ใบ"
+- **Dragon's Heart** — หัวใจมังกร (จูล่ง): เพิ่ม: "หลังจากที่ใช้ [Strike] หรือ [Dodge] โดยใช้ผลของ \<Dragon's Heart\> ให้จั่วไพ่ 1 ใบ"
 - **Fearsome Archer** — นักธนูผู้น่าเกรงขาม (ฮองตง): เพิ่ม: "เพิ่ม Attack Range ของคุณขึ้น 1"
 - **Iron Cavalry** — ทหารม้าเหล็ก (ม้าเฉียว): แก้ไข: "General Card ที่เปิดเผยอยู่ของเป้าหมาย 1 ใบ" → "General Card ที่เปิดเผยอยู่ทั้งหมดของเป้าหมาย"
 
-> Enhance the following skills on all allies: / Warrior Saint: Modify: "any red card" → "any card". / Warcry: Add: "After you choose targets with [Strike], nullify the effects of all targets' protection cards until this [Strike] resolves." / Dragon's Heart: Add: "After using a [Strike] or [Dodge] using the effects of <Dragon's Heart>, draw 1 card." / Fearsome Archer: Add: "Increase your attack range by 1." / Iron Cavalry: Modify: "one of the target's revealed heroes" → "all of the target's revealed heroes".
+> Enhance the following skills on all allies: / Warrior Saint: Modify: "any red card" → "any card". / Warcry: Add: "After you choose targets with [Strike], nullify the effects of all targets' protection cards until this [Strike] resolves." / Dragon's Heart: Add: "After using a [Strike] or [Dodge] using the effects of \<Dragon's Heart\>, draw 1 card." / Fearsome Archer: Add: "Increase your attack range by 1." / Iron Cavalry: Modify: "one of the target's revealed heroes" → "all of the target's revealed heroes".
 
 ---
