@@ -54,7 +54,7 @@
 
 เกมเริ่มต้นด้วยผู้เล่นเริ่มต้นและดำเนินไปในทิศทางทวนเข็มนาฬิกา ผู้เล่นแต่ละคนผลัดกันเล่น โดยเทิร์นของผู้เล่นแต่ละคนแบ่งออกเป็น 6 ช่วง:
 
-Preparation Phase  Judgement Phase  Draw Phase  Action Phase  Discard Phase  End Phase
+Preparation Phase -> Judgement Phase -> Draw Phase -> Action Phase -> Discard Phase -> End Phase
 
 ### Preparation Phase:
 

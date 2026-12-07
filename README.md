@@ -15,8 +15,8 @@ Thai translation of **Legends of the Three Kingdoms: Kingdom Wars** (TTS mod) ru
 | Deck | Cards | File |
 |---|---|---|
 | Easy | 58 | [generals_easy_cards-th.md](cards/generals_easy_cards-th.md) |
-| Advance | 56 | [generals_advance_cards-th.md](cards/generals_advance_cards-th.md) |
 | Standard | 57 | [generals_standard_cards-th.md](cards/generals_standard_cards-th.md) |
+| Advance | 56 | [generals_advance_cards-th.md](cards/generals_advance_cards-th.md) |
 | Leader — Basic | 4 | [generals_leader_basic_cards-th.md](cards/generals_leader_basic_cards-th.md) |
 | Leader — Emperor | 8 | [generals_leader_emperor_cards-th.md](cards/generals_leader_emperor_cards-th.md) |
 
