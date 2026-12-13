@@ -165,7 +165,7 @@ Enforced Skill เมื่อศัตรูใช้ไพ่ Equipment ให
 
 **Annihilate The Wu** — ปราบก๊กอู๋
 
-หนึ่งครั้งต่อเทิร์นของผู้เล่นใดก็ได้: คุณสามารถเลือกที่จะลบโทเค็น [Armament] 1 อันเพื่อใช้/เล่นไพ่ใดก็ได้ของคุณทันที ไพ่ใบนี้จะถูกถือว่าเป็น Basic Card หรือ Scroll Card ใดก็ได้ที่คุณเลือก และเมื่อมันสรุปผล ให้จั่วไพ่ 1 ใบ
+หนึ่งครั้งต่อเทิร์นของผู้เล่นใดก็ได้: คุณสามารถเลือกที่จะลบโทเค็น [Armament] 1 อันเพื่อใช้/เล่นไพ่ใดก็ได้ของคุณทันที ไพ่ใบนี้จะถูกถือว่าเป็น Basic Card หรือ Scroll Card ใดก็ได้ที่คุณเลือก (ยังคงต้องใช้ตามจังหวะเวลาปกติของไพ่ใบนั้น เช่น [Blaze] ใช้ได้เฉพาะใน Action Phase ของคุณ) และเมื่อมันสรุปผล ให้จั่วไพ่ 1 ใบ
 
 > Once per any player's turn: You may remove 1 [Armament] token to immediately use/play any of your cards. This card is treated as any basic or scroll card of your choosing, and when it resolves, draw 1 card.
 

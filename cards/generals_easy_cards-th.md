@@ -270,7 +270,7 @@ Deputy Skill (-0.5 HP) หาก Commander ของคุณมีทักษ�
 
 **Overturn Heaven** — ผกพลิกฟ้า · Commander Skill / Tactical Skill
 
-Commander Skill / Tactical Skill: ในระหว่างเทิร์นของพันธมิตรที่อยู่ใน (ไลน์อัพ) กับคุณ คุณจะมีทักษะ \<Insight\> (จูกัดเหลียง)
+Commander Skill / Tactical Skill: ในระหว่างเทิร์นของพันธมิตรที่อยู่ใน (ไลน์อัพ) กับคุณ คุณจะมีทักษะ \<Insight\> (ขงเบ้ง)
 
 > Tactical Skill: During the turn of an ally in a (Lineup) formation with you, you have the skill \<Insight\> (Kong Ming).
 
@@ -316,7 +316,7 @@ Enforced Skill เมื่อคุณกลายเป็นเป้าห�
 
 ---
 
-## Kong Ming (จูกัดเหลียง) — Shu
+## Kong Ming (ขงเบ้ง) — Shu
 
 ![](../images/generals_easy_cards/Kong_Ming__9440.jpg)
 
